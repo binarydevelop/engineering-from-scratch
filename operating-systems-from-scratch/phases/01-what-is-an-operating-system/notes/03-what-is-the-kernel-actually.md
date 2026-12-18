@@ -36,6 +36,24 @@ How does this file transition into running the entire computer?
 ---
 
 ## 3. Where Does the Kernel Live in Memory?
+The OS kernel lives in a dedicated, protected region of RAM (physical memory) known as kernel space, and it is also mapped into the top portion of every program's virtual address space.
+When you turn on your computer, the firmware (BIOS/UEFI) and bootloader load the kernel from your storage drive (SSD/HDD) into physical RAM, where it stays locked and active until you shut the system down.
+
+1. Physical Memory (RAM)
+
+• Fixed & Unswappable: Unlike regular apps that the OS can move around or temporarily push to the SSD (paging/swapping) when RAM gets full, the core kernel stays permanently pinned in physical RAM.
+• Hardware Protection: Using the CPU's Memory Management Unit (MMU) and page tables, the kernel marks its own memory pages as privileged (Ring 0 only). If a user program in Ring 3 tries to read or write to those addresses, the CPU triggers a page fault and crashes the offending app.
+
+2. Virtual Memory Layout (Kernel Space vs. User Space)
+
+Modern operating systems (Windows, Linux, macOS) divide the virtual address space into two distinct halves so that every running process has a consistent map:
+
+Memory Region	Typical Virtual Address Range (64-bit)	Who Can Access It	What Lives Here
+Kernel Space	Upper half (e.g., 0xFFFF800000000000 and up)	Ring 0 only	Kernel code, device drivers, process tables, page tables, and hardware buffers
+User Space	Lower half (e.g., 0x0000000000000000 to 0x00007FFFFFFFFFFF)	Ring 3 (and Ring 0)	Your web browser, games, documents, and app libraries
+
+• Why map the kernel into every app's virtual memory? When an app makes a system call (like asking to read a file), the CPU switches from Ring 3 to Ring 0 without having to completely flush and reload the entire memory map, making transitions much faster. (Note: Modern security mitigations like KPTI—Kernel Page-Table Isolation—hide most of the kernel's mappings while in Ring 3 to defend against side-channel attacks like Meltdown.)
+
 
 When an application runs, it doesn't get 100% of the virtual address space to itself. The OS splits every process's virtual memory map:
 

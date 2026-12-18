@@ -23,13 +23,13 @@ Imagine a computer with **no operating system** (like a raw microcontroller or e
 If you run software on bare metal:
 1. **No Concurrency**: Only one program runs at a time. If it enters an infinite loop `while(1);`, the physical computer is frozen forever until power-cycled.
 2. **No Memory Safety**: Your program accesses raw physical memory addresses (`0x0010_0000`). If Program B starts, whose data is at `0x0010_0000`? They overwrite each other. A single rogue pointer corrupts the entire machine.
-3. **No Hardware Abstraction**: To save a byte to disk, you must talk directly to the disk controller via Memory-Mapped I/O (MMIO), compute cylinder/head/sector geometry, wait for the platter to spin, and handle drive motor timeouts manually.
+3. **No Hardware Abstraction**: To save a byte to disk, you must talk directly to the disk controller via Memory-Mapped I/O ([MMIO](06.%20MMIO.md)), compute cylinder/head/sector geometry, wait for the platter to spin, and handle drive motor timeouts manually.
 
 ---
 
 ## 2. What an Operating System Actually Is
 
-An Operating System (OS) is not just "a piece of software." It is a **kernel running in privileged hardware mode** that does two fundamental things:
+An Operating System (OS) is not just "a piece of software." It is a **[Kernel](./03-what-is-the-kernel-actually.md) running in privileged hardware mode** that does two fundamental things:
 
 ### A. The Three Great Illusions (Virtualization)
 The OS creates three software illusions so programmers don't lose their sanity:

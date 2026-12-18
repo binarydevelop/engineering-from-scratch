@@ -49,6 +49,10 @@ A comprehensive, first-principles engineering academy covering systems, networki
 
 ## 🚀 Getting Started
 
+### Learn with ChatGPT
+
+Use the **[reusable repository learning prompts](prompts/README.md)** to study any subject folder here or another codebase. Start with the repository mentor, supply the relevant files, and work through interactive lessons, implementation exercises, debugging, design decisions, and staff engineering scenarios. Save a learning checkpoint to resume in a new conversation.
+
 Ensure you have Python 3.12, OpenJDK 27, and Docker installed:
 ```bash
 # Verify environment

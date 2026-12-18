@@ -38,3 +38,6 @@ bin/
 *.bak
 .git_sub_bak/
 
+
+# Claude Code worktrees (nested checkouts)
+.claude/worktrees/
