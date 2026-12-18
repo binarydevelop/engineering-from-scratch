@@ -34,7 +34,7 @@ test('the complete article keeps executable figures, anchors, source metadata, a
   assert.match(result, /href="#figure"/);
   assert.match(result, /marker-end="url\(#head\)"/);
   assert.match(result, /<link rel="canonical" href="https:\/\/rohitghumare.com\/blog\/example\/">/);
-  assert.match(result, /<meta property="og:url" content="https:\/\/aiengineeringfromscratch.com\/blog\/example\/">/);
+  assert.match(result, /<meta property="og:url" content="https:\/\/rohitghumare.com\/blog\/example\/">/);
   assert.match(result, /<meta property="og:site_name" content="AI Engineering from Scratch">/);
   assert.match(result, /class="byline">Rohit Ghumare/);
   assert.match(result, /class="n">Rohit Ghumare/);
@@ -124,10 +124,10 @@ test('absolute or versioned portfolio search is removed without removing unrelat
   assert.match(result, /src="https:\/\/example.org\/search.js"/);
 });
 
-test('social sharing uses the course URL and site name while the search canonical stays original', () => {
-  const result = mirrorArticle(fixture({ head: '<meta name="twitter:url" content="' + item.url + '"><meta property="og:site_name" content="Rohit Ghumare">' }), item, catalog);
-  assert.match(result, /name="twitter:url" content="https:\/\/aiengineeringfromscratch.com\/blog\/example\/"/);
-  assert.match(result, /property="og:url" content="https:\/\/aiengineeringfromscratch.com\/blog\/example\/"/);
+test('social sharing points at the canonical URL and names the course site', () => {
+  const result = mirrorArticle(fixture({ head: '<meta name="twitter:url" content="https://aiengineeringfromscratch.com/blog/example/"><meta property="og:site_name" content="Rohit Ghumare">' }), item, catalog);
+  assert.match(result, /name="twitter:url" content="https:\/\/rohitghumare.com\/blog\/example\/"/);
+  assert.match(result, /property="og:url" content="https:\/\/rohitghumare.com\/blog\/example\/"/);
   assert.match(result, /rel="canonical" href="https:\/\/rohitghumare.com\/blog\/example\/"/);
   assert.equal((result.match(/og:site_name/g) || []).length, 1);
   assert.match(result, /property="og:site_name" content="AI Engineering from Scratch"/);
@@ -170,4 +170,51 @@ test('malformed and non-breadcrumb JSON-LD stays intact and does not prevent ren
     assert.ok(result.includes(source));
     assert.match(result, /<h1>Example<\/h1>/);
   }
+});
+
+
+test('reader navigation sits outside the narrow article wrapper and preserves one theme control', () => {
+  for (const legacy of [false, true]) {
+    const result = mirrorArticle(fixture({ legacy }), item, catalog);
+    const headerStart = result.indexOf('<div class="aiefs-reader-header">');
+    const articleWrap = result.indexOf('<div class="wrap">');
+    assert.ok(headerStart > result.indexOf('<body>') && headerStart < articleWrap);
+    const header = result.slice(headerStart, articleWrap);
+    assert.equal((result.match(/id="theme"/g) || []).length, 1);
+    assert.ok(header.includes(theme));
+    assert.match(header, /href="\/catalog.html"/);
+    assert.match(header, /href="\/roadmap.html"/);
+    assert.match(header, /aria-current="location" href="\/blogs"/);
+    assert.doesNotMatch(result, /<nav class="nav"|<div class="topbar"/);
+  }
+});
+
+test('the agent note goes after the real body tag and never into a script, a comment or an attribute', () => {
+  const { agentDirectiveHtml } = require('../lib/agent-directive');
+  const note = agentDirectiveHtml({ markdown: false });
+  assert.doesNotMatch(note, /Markdown/);
+  const lookalikes = [
+    '<script>const shell = "<body class=x>"; document.title = shell.length;</script>',
+    '<!-- <body> -->',
+    '<meta name="description" content="How a <body> tag is parsed">',
+    '<style>/* <body> */ .wrap{margin:0}</style>',
+  ];
+  for (const bodyTag of ['<body>', '<body class="post" data-theme=dark>', '<BODY CLASS="X">', '<body\n  class="post"\n>']) {
+    for (const head of lookalikes.concat(lookalikes.join(''))) {
+      const source = fixture({ head }).replace('</head><body>', '</head>' + bodyTag);
+      const result = mirrorArticle(source, item, catalog);
+      assert.equal(result.split(note).length - 1, 1, bodyTag + head);
+      assert.ok(result.includes(head + '<meta property="og:site_name"'), 'the head is passed through: ' + head);
+      assert.ok(result.includes('</head>' + bodyTag + note + '<div class="aiefs-reader-header">'), bodyTag + head);
+      const plain = mirrorArticle(fixture().replace('</head><body>', '</head>' + bodyTag), item, catalog);
+      assert.equal(result.replace(head, ''), plain, 'a lookalike in the head changes nothing else: ' + head);
+    }
+  }
+  assert.equal(mirrorArticle(fixture({ body: note }), item, catalog).split('data-agent-directive').length - 1, 1, 'a source page that already carries the note gets no second one');
+  const footerOnly = fixture().replace('<footer>', '<footer>' + note);
+  assert.equal(mirrorArticle(footerOnly, item, catalog).split(note).length - 1, 1, 'a note that only sits in the replaced footer does not suppress the new one');
+  const navOnly = fixture().replace('<div class="links">', '<div class="links">' + note);
+  assert.equal(mirrorArticle(navOnly, item, catalog).split(note).length - 1, 1, 'a note that only sits in the replaced navigation does not suppress the new one');
+  assert.throws(() => mirrorArticle(fixture().replace('</head><body>', '</head>'), item, catalog), /body is missing/);
+  assert.match(mirrorArticle(fixture(), item, catalog), new RegExp('<link rel="canonical" href="' + item.url + '">'));
 });
