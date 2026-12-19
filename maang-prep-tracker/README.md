@@ -1,6 +1,6 @@
 # ⚡ MAANG 2027 Staff Tracker Web App
 
-A high-performance, full-stack Next.js web application designed to track, update, and manage your 27-week MAANG Senior & Staff interview preparation schedule. Pre-seeded with all **191 structured daily sessions** starting **Saturday, October 17, 2026**.
+A high-performance, full-stack Next.js web application designed to track, update, and manage your 27-week MAANG Senior & Staff interview preparation schedule. Pre-seeded with all **191 structured daily sessions** starting **Monday, December 21, 2026**.
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)
@@ -111,7 +111,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
-## 🗺️ Roadmap Architecture (Oct 17, 2026 – May 2027)
+## 🗺️ Roadmap Architecture (Dec 21, 2026 – Aug 2027)
 
 - **Sprint 1 (Weeks 1–4)**: Foundations Blitz — OS, Linux, Networking, SQL, Java Core, Striver Steps 1–5
 - **Sprint 2 (Weeks 5–8)**: Backend Engineering Core — Java Concurrency, Redis, Kafka, Docker, Striver Steps 6–8

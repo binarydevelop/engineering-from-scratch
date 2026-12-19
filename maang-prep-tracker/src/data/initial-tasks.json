@@ -1,9 +1,9 @@
 [
   {
-    "taskName": "Sat Oct 17: `os` 01–10 (what is OS, kernel space, pr...",
-    "date": "2026-10-17",
+    "taskName": "Mon Dec 21: `os` 01–10 (what is OS, kernel space, pr...",
+    "date": "2026-12-21",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 1 — Oct 17–23 | OS + Linux + Striver Steps 1–2",
+    "week": "Week 1 — Dec 21–27 | OS + Linux + Striver Steps 1–2",
     "phaseRepos": "`os` 01–10 (what is OS, kernel space, process lifecycle, fork, exec)",
     "dsaTrack": "Striver Step 1: TC, basic maths (GCD, prime sieve, power)",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 1: TC, basic maths (GCD, prime sieve, power) | Domain A (7:45-10:00 AM): `os` 01–10 (what is OS, kernel space, process lifecycle, fork, exec)",
@@ -13,10 +13,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Oct 18: `os` 11–20 (shell redirection, pipes, FD...",
-    "date": "2026-10-18",
+    "taskName": "Tue Dec 22: `os` 11–20 (shell redirection, pipes, FD...",
+    "date": "2026-12-22",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 1 — Oct 17–23 | OS + Linux + Striver Steps 1–2",
+    "week": "Week 1 — Dec 21–27 | OS + Linux + Striver Steps 1–2",
     "phaseRepos": "`os` 11–20 (shell redirection, pipes, FDs, syscalls, strace lab)",
     "dsaTrack": "Striver Step 1: Basic recursion (factorial, fibonacci, all subsets)",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 1: Basic recursion (factorial, fibonacci, all subsets) | Domain A (7:45-10:00 AM): `os` 11–20 (shell redirection, pipes, FDs, syscalls, strace lab)",
@@ -26,10 +26,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Oct 19: `os` 21–30 (threads, scheduling, context...",
-    "date": "2026-10-19",
+    "taskName": "Wed Dec 23: `os` 21–30 (threads, scheduling, context...",
+    "date": "2026-12-23",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 1 — Oct 17–23 | OS + Linux + Striver Steps 1–2",
+    "week": "Week 1 — Dec 21–27 | OS + Linux + Striver Steps 1–2",
     "phaseRepos": "`os` 21–30 (threads, scheduling, context switch, mutex, semaphore)",
     "dsaTrack": "Striver Step 2: Bubble, Selection, Insertion sort implementations",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 2: Bubble, Selection, Insertion sort implementations | Domain A (7:45-10:00 AM): `os` 21–30 (threads, scheduling, context switch, mutex, semaphore)",
@@ -39,10 +39,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Oct 20: `os` 31–40 (deadlock, memory layout, pag...",
-    "date": "2026-10-20",
+    "taskName": "Thu Dec 24: `os` 31–40 (deadlock, memory layout, pag...",
+    "date": "2026-12-24",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 1 — Oct 17–23 | OS + Linux + Striver Steps 1–2",
+    "week": "Week 1 — Dec 21–27 | OS + Linux + Striver Steps 1–2",
     "phaseRepos": "`os` 31–40 (deadlock, memory layout, paging, TLB, page faults)",
     "dsaTrack": "Striver Step 2: Merge Sort + Quick Sort recursive",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 2: Merge Sort + Quick Sort recursive | Domain A (7:45-10:00 AM): `os` 31–40 (deadlock, memory layout, paging, TLB, page faults)",
@@ -52,10 +52,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Oct 21: `os` 41–50 (demand paging, page replacem...",
-    "date": "2026-10-21",
+    "taskName": "Fri Dec 25: `os` 41–50 (demand paging, page replacem...",
+    "date": "2026-12-25",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 1 — Oct 17–23 | OS + Linux + Striver Steps 1–2",
+    "week": "Week 1 — Dec 21–27 | OS + Linux + Striver Steps 1–2",
     "phaseRepos": "`os` 41–50 (demand paging, page replacement, thrashing, mmap, CoW, malloc)",
     "dsaTrack": "Striver Step 3 Easy: Two Sum, Contains Duplicate, Missing Number",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 3 Easy: Two Sum, Contains Duplicate, Missing Number | Domain A (7:45-10:00 AM): `os` 41–50 (demand paging, page replacement, thrashing, mmap, CoW, malloc)",
@@ -65,10 +65,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Oct 22: **REVISION A:** Re-read weakest `os` pha...",
-    "date": "2026-10-22",
+    "taskName": "Sat Dec 26: **REVISION A:** Re-read weakest `os` pha...",
+    "date": "2026-12-26",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 1 — Oct 17–23 | OS + Linux + Striver Steps 1–2",
+    "week": "Week 1 — Dec 21–27 | OS + Linux + Striver Steps 1–2",
     "phaseRepos": "**REVISION A:** Re-read weakest `os` phases from the week",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Re-read weakest `os` phases from the week",
@@ -78,10 +78,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Oct 23: **REVISION C:** Redo `linux` phases you ...",
-    "date": "2026-10-23",
+    "taskName": "Sun Dec 27: **REVISION C:** Redo `linux` phases you ...",
+    "date": "2026-12-27",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 1 — Oct 17–23 | OS + Linux + Striver Steps 1–2",
+    "week": "Week 1 — Dec 21–27 | OS + Linux + Striver Steps 1–2",
     "phaseRepos": "**REVISION C:** Redo `linux` phases you skimmed",
     "dsaTrack": "Striver Step 3 Easy: Max Consecutive Ones, Largest Element, Second Largest",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 3 Easy: Max Consecutive Ones, Largest Element, Second Largest | Domain A (7:45-10:00 AM): **REVISION C:** Redo `linux` phases you skimmed",
@@ -91,10 +91,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Oct 24: `os` 51–62 (files, inodes, fsync, crash ...",
-    "date": "2026-10-24",
+    "taskName": "Mon Dec 28: `os` 51–62 (files, inodes, fsync, crash ...",
+    "date": "2026-12-28",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 2 — Oct 24–30 | OS Finish + Networking Start",
+    "week": "Week 2 — Dec 28 – Jan 3 | OS Finish + Networking Start",
     "phaseRepos": "`os` 51–62 (files, inodes, fsync, crash consistency, journaling, I/O stack)",
     "dsaTrack": "Striver Step 3 Medium: Sort Colors, Best Time Buy/Sell Stock I",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 3 Medium: Sort Colors, Best Time Buy/Sell Stock I | Domain A (7:45-10:00 AM): `os` 51–62 (files, inodes, fsync, crash consistency, journaling, I/O stack)",
@@ -104,10 +104,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Oct 25: `os` 63–74 (blocking/non-blocking I/O, s...",
-    "date": "2026-10-25",
+    "taskName": "Tue Dec 29: `os` 63–74 (blocking/non-blocking I/O, s...",
+    "date": "2026-12-29",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 2 — Oct 24–30 | OS Finish + Networking Start",
+    "week": "Week 2 — Dec 28 – Jan 3 | OS Finish + Networking Start",
     "phaseRepos": "`os` 63–74 (blocking/non-blocking I/O, select, poll, epoll, event loop)",
     "dsaTrack": "Striver Step 3 Medium: Rearrange +ve/-ve, Next Permutation",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 3 Medium: Rearrange +ve/-ve, Next Permutation | Domain A (7:45-10:00 AM): `os` 63–74 (blocking/non-blocking I/O, select, poll, epoll, event loop)",
@@ -117,10 +117,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Oct 26: `os` 75–86 (TCP server, sockets, signals...",
-    "date": "2026-10-26",
+    "taskName": "Wed Dec 30: `os` 75–86 (TCP server, sockets, signals...",
+    "date": "2026-12-30",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 2 — Oct 24–30 | OS Finish + Networking Start",
+    "week": "Week 2 — Dec 28 – Jan 3 | OS Finish + Networking Start",
     "phaseRepos": "`os` 75–86 (TCP server, sockets, signals, graceful shutdown, timers, interrupts)",
     "dsaTrack": "Striver Step 3 Medium: Set Matrix Zeroes, Rotate Matrix, Spiral Matrix",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 3 Medium: Set Matrix Zeroes, Rotate Matrix, Spiral Matrix | Domain A (7:45-10:00 AM): `os` 75–86 (TCP server, sockets, signals, graceful shutdown, timers, interrupts)",
@@ -130,10 +130,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Oct 27: `os` 87–99 (procfs, sysfs, resource limi...",
-    "date": "2026-10-27",
+    "taskName": "Thu Dec 31: `os` 87–99 (procfs, sysfs, resource limi...",
+    "date": "2026-12-31",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 2 — Oct 24–30 | OS Finish + Networking Start",
+    "week": "Week 2 — Dec 28 – Jan 3 | OS Finish + Networking Start",
     "phaseRepos": "`os` 87–99 (procfs, sysfs, resource limits, perf profiling, namespaces, cgroups)",
     "dsaTrack": "Striver Step 3 Hard: Pascal's Triangle, Majority Element I & II",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 3 Hard: Pascal's Triangle, Majority Element I & II | Domain A (7:45-10:00 AM): `os` 87–99 (procfs, sysfs, resource limits, perf profiling, namespaces, cgroups)",
@@ -143,10 +143,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Oct 28: `os` 100–116 (containers from OS, capabi...",
-    "date": "2026-10-28",
+    "taskName": "Fri Jan 1: `os` 100–116 (containers from OS, capabi...",
+    "date": "2027-01-01",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 2 — Oct 24–30 | OS Finish + Networking Start",
+    "week": "Week 2 — Dec 28 – Jan 3 | OS Finish + Networking Start",
     "phaseRepos": "`os` 100–116 (containers from OS, capabilities, VMs vs containers, boot, systemd, cache hierarchy, false sharing)",
     "dsaTrack": "Striver Step 3 Hard: 3Sum, 4Sum",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 3 Hard: 3Sum, 4Sum | Domain A (7:45-10:00 AM): `os` 100–116 (containers from OS, capabilities, VMs vs containers, boot, systemd, cache hierarchy, false sharing)",
@@ -156,10 +156,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Oct 29: **REVISION A:** `os` 117–132 (finish — b...",
-    "date": "2026-10-29",
+    "taskName": "Sat Jan 2: **REVISION A:** `os` 117–132 (finish — b...",
+    "date": "2027-01-02",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 2 — Oct 24–30 | OS Finish + Networking Start",
+    "week": "Week 2 — Dec 28 – Jan 3 | OS Finish + Networking Start",
     "phaseRepos": "**REVISION A:** `os` 117–132 (finish — broken labs, all capstones, OS in system design)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** `os` 117–132 (finish — broken labs, all capstones, OS in system design)",
@@ -169,10 +169,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Oct 30: **REVISION C:** Redo 3 `os` phases you f...",
-    "date": "2026-10-30",
+    "taskName": "Sun Jan 3: **REVISION C:** Redo 3 `os` phases you f...",
+    "date": "2027-01-03",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 2 — Oct 24–30 | OS Finish + Networking Start",
+    "week": "Week 2 — Dec 28 – Jan 3 | OS Finish + Networking Start",
     "phaseRepos": "**REVISION C:** Redo 3 `os` phases you found hardest",
     "dsaTrack": "Striver Step 3 Hard: Trapping Rainwater, Product Array Except Self",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 3 Hard: Trapping Rainwater, Product Array Except Self | Domain A (7:45-10:00 AM): **REVISION C:** Redo 3 `os` phases you found hardest",
@@ -182,10 +182,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Oct 31: `networking` 16–30 (ARP, IPv4, subnets, ...",
-    "date": "2026-10-31",
+    "taskName": "Mon Jan 4: `networking` 16–30 (ARP, IPv4, subnets, ...",
+    "date": "2027-01-04",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 3 — Nov 2 – Nov 8 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
+    "week": "Week 3 — Jan 4–10 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
     "phaseRepos": "`networking` 16–30 (ARP, IPv4, subnets, CIDR, routing tables, longest-prefix match)",
     "dsaTrack": "Striver Step 3 Hard: Merge Overlapping Intervals, Merge Two Sorted Arrays without extra space",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 3 Hard: Merge Overlapping Intervals, Merge Two Sorted Arrays without extra space | Domain A (7:45-10:00 AM): `networking` 16–30 (ARP, IPv4, subnets, CIDR, routing tables, longest-prefix match)",
@@ -195,10 +195,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Nov 01: `networking` 46–60 (TCP teardown, TIME_W...",
-    "date": "2026-11-01",
+    "taskName": "Tue Jan 5: `networking` 46–60 (TCP teardown, TIME_W...",
+    "date": "2027-01-05",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 3 — Nov 2 – Nov 8 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
+    "week": "Week 3 — Jan 4–10 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
     "phaseRepos": "`networking` 46–60 (TCP teardown, TIME_WAIT, UDP, DNS hierarchy, recursive resolver)",
     "dsaTrack": "Striver Step 3 Hard: Count Inversions, Reverse Pairs",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 3 Hard: Count Inversions, Reverse Pairs | Domain A (7:45-10:00 AM): `networking` 46–60 (TCP teardown, TIME_WAIT, UDP, DNS hierarchy, recursive resolver)",
@@ -208,10 +208,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Nov 02: `networking` 76–90 (NAT, firewalls, prox...",
-    "date": "2026-11-02",
+    "taskName": "Wed Jan 6: `networking` 76–90 (NAT, firewalls, prox...",
+    "date": "2027-01-06",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 3 — Nov 2 – Nov 8 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
+    "week": "Week 3 — Jan 4–10 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
     "phaseRepos": "`networking` 76–90 (NAT, firewalls, proxies, load balancing L4/L7, health checks, connection pooling)",
     "dsaTrack": "Striver Step 4: Binary Search on 1D — floor/ceil, first/last occurrence, count in sorted",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 4: Binary Search on 1D — floor/ceil, first/last occurrence, count in sorted | Domain A (7:45-10:00 AM): `networking` 76–90 (NAT, firewalls, proxies, load balancing L4/L7, health checks, connection pooling)",
@@ -221,10 +221,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Nov 03: `networking` 100–115 (performance: laten...",
-    "date": "2026-11-03",
+    "taskName": "Thu Jan 7: `networking` 100–115 (performance: laten...",
+    "date": "2027-01-07",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 3 — Nov 2 – Nov 8 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
+    "week": "Week 3 — Jan 4–10 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
     "phaseRepos": "`networking` 100–115 (performance: latency, throughput, loss, jitter; failure labs: DNS, routing, firewall)",
     "dsaTrack": "Striver Step 4: Search in Rotated Sorted, Min in Rotated, Find K-th element of two sorted arrays",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 4: Search in Rotated Sorted, Min in Rotated, Find K-th element of two sorted arrays | Domain A (7:45-10:00 AM): `networking` 100–115 (performance: latency, throughput, loss, jitter; failure labs: DNS, routing, firewall)",
@@ -234,10 +234,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Nov 04: `networking` 130–139 (finish: networking...",
-    "date": "2026-11-04",
+    "taskName": "Fri Jan 8: `networking` 130–139 (finish: networking...",
+    "date": "2027-01-08",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 3 — Nov 2 – Nov 8 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
+    "week": "Week 3 — Jan 4–10 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
     "phaseRepos": "`networking` 130–139 (finish: networking + Docker/K8s/AWS/SD final mental model)",
     "dsaTrack": "Striver Step 4: Koko Eating Bananas, Aggressive Cows, Book Allocation",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 4: Koko Eating Bananas, Aggressive Cows, Book Allocation | Domain A (7:45-10:00 AM): `networking` 130–139 (finish: networking + Docker/K8s/AWS/SD final mental model)",
@@ -247,10 +247,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Nov 05: **REVISION A:** Redraw OSI model from me...",
-    "date": "2026-11-05",
+    "taskName": "Sat Jan 9: **REVISION A:** Redraw OSI model from me...",
+    "date": "2027-01-09",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 3 — Nov 2 – Nov 8 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
+    "week": "Week 3 — Jan 4–10 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
     "phaseRepos": "**REVISION A:** Redraw OSI model from memory with real examples at each layer",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Redraw OSI model from memory with real examples at each layer",
@@ -260,10 +260,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Nov 06: **REVISION C:** Re-do hardest networking...",
-    "date": "2026-11-06",
+    "taskName": "Sun Jan 10: **REVISION C:** Re-do hardest networking...",
+    "date": "2027-01-10",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 3 — Nov 2 – Nov 8 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
+    "week": "Week 3 — Jan 4–10 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search",
     "phaseRepos": "**REVISION C:** Re-do hardest networking failure lab",
     "dsaTrack": "Striver Step 4: Median of Two Sorted Arrays, Find Peak Element, Matrix Median",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 4: Median of Two Sorted Arrays, Find Peak Element, Matrix Median | Domain A (7:45-10:00 AM): **REVISION C:** Re-do hardest networking failure lab",
@@ -273,10 +273,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Nov 07: `sql` 01–20 (relational model, SELECT, W...",
-    "date": "2026-11-07",
+    "taskName": "Mon Jan 11: `sql` 01–20 (relational model, SELECT, W...",
+    "date": "2027-01-11",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 4 — Nov 7–13 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
+    "week": "Week 4 — Jan 11–17 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
     "phaseRepos": "`sql` 01–20 (relational model, SELECT, WHERE, NULL logic, JOINs — inner/left/right/full)",
     "dsaTrack": "Striver Step 4: Search in 2D Matrix I & II, Find Peak in 2D, Row with Max 1s",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 4: Search in 2D Matrix I & II, Find Peak in 2D, Row with Max 1s | Domain A (7:45-10:00 AM): `sql` 01–20 (relational model, SELECT, WHERE, NULL logic, JOINs — inner/left/right/full)",
@@ -286,10 +286,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Nov 08: `sql` 21–47 (aggregates, GROUP BY, HAVIN...",
-    "date": "2026-11-08",
+    "taskName": "Tue Jan 12: `sql` 21–47 (aggregates, GROUP BY, HAVIN...",
+    "date": "2027-01-12",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 4 — Nov 7–13 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
+    "week": "Week 4 — Jan 11–17 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
     "phaseRepos": "`sql` 21–47 (aggregates, GROUP BY, HAVING, window functions — ROW_NUMBER, RANK, LAG/LEAD, running totals, frames)",
     "dsaTrack": "Striver Step 5 Strings: Reverse Words, Largest Odd Number, Longest Common Prefix",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 5 Strings: Reverse Words, Largest Odd Number, Longest Common Prefix | Domain A (7:45-10:00 AM): `sql` 21–47 (aggregates, GROUP BY, HAVING, window functions — ROW_NUMBER, RANK, LAG/LEAD, running totals, frames)",
@@ -299,10 +299,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Nov 09: `sql` 48–72 (indexes B-tree/composite/pa...",
-    "date": "2026-11-09",
+    "taskName": "Wed Jan 13: `sql` 48–72 (indexes B-tree/composite/pa...",
+    "date": "2027-01-13",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 4 — Nov 7–13 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
+    "week": "Week 4 — Jan 11–17 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
     "phaseRepos": "`sql` 48–72 (indexes B-tree/composite/partial, EXPLAIN ANALYZE, join algorithms, ACID, isolation levels, MVCC, deadlocks)",
     "dsaTrack": "Striver Step 5 Medium: Longest Substring Without Repeating, Longest Palindromic Substring",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 5 Medium: Longest Substring Without Repeating, Longest Palindromic Substring | Domain A (7:45-10:00 AM): `sql` 48–72 (indexes B-tree/composite/partial, EXPLAIN ANALYZE, join algorithms, ACID, isolation levels, MVCC, deadlocks)",
@@ -312,10 +312,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Nov 10: `sql` 73–90 (connection pools, partition...",
-    "date": "2026-11-10",
+    "taskName": "Thu Jan 14: `sql` 73–90 (connection pools, partition...",
+    "date": "2027-01-14",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 4 — Nov 7–13 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
+    "week": "Week 4 — Jan 11–17 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
     "phaseRepos": "`sql` 73–90 (connection pools, partitioning, replication, JSON/JSONB, ORM, N+1, migrations)",
     "dsaTrack": "Striver Step 5 Medium: Roman to Integer, Implement ATOI, Count and Say",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 5 Medium: Roman to Integer, Implement ATOI, Count and Say | Domain A (7:45-10:00 AM): `sql` 73–90 (connection pools, partitioning, replication, JSON/JSONB, ORM, N+1, migrations)",
@@ -325,10 +325,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Nov 11: `sql` 91–102 (finish: analytics projects...",
-    "date": "2026-11-11",
+    "taskName": "Fri Jan 15: `sql` 91–102 (finish: analytics projects...",
+    "date": "2027-01-15",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 4 — Nov 7–13 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
+    "week": "Week 4 — Jan 11–17 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
     "phaseRepos": "`sql` 91–102 (finish: analytics projects, query rewriting, DB anti-patterns, when SQL is wrong, mini relational DB build)",
     "dsaTrack": "Striver Step 5 Medium: Z-Algorithm, Anagram Groups",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 5 Medium: Z-Algorithm, Anagram Groups | Domain A (7:45-10:00 AM): `sql` 91–102 (finish: analytics projects, query rewriting, DB anti-patterns, when SQL is wrong, mini relational DB build)",
@@ -338,10 +338,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Nov 12: **REVISION A:** Solve 5 SQL query challe...",
-    "date": "2026-11-12",
+    "taskName": "Sat Jan 16: **REVISION A:** Solve 5 SQL query challe...",
+    "date": "2027-01-16",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 4 — Nov 7–13 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
+    "week": "Week 4 — Jan 11–17 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
     "phaseRepos": "**REVISION A:** Solve 5 SQL query challenges from scratch (window functions, CTEs, funnel queries)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Solve 5 SQL query challenges from scratch (window functions, CTEs, funnel queries)",
@@ -351,10 +351,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Nov 13: **REVISION C:** Re-explain Java concurre...",
-    "date": "2026-11-13",
+    "taskName": "Sun Jan 17: **REVISION C:** Re-explain Java concurre...",
+    "date": "2027-01-17",
     "sprint": "🔶 Sprint 1 — Foundations Blitz",
-    "week": "Week 4 — Nov 7–13 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
+    "week": "Week 4 — Jan 11–17 | SQL + Java + Striver Step 4 Finish + Step 5 Strings",
     "phaseRepos": "**REVISION C:** Re-explain Java concurrency to yourself — volatile, synchronized, atomic — differences",
     "dsaTrack": "Striver: Solve all Step 5 strings you haven't done yet",
     "morningSession": "DSA (6:00-7:30 AM): Striver: Solve all Step 5 strings you haven't done yet | Domain A (7:45-10:00 AM): **REVISION C:** Re-explain Java concurrency to yourself — volatile, synchronized, atomic — differences",
@@ -364,10 +364,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Nov 14: `backend` 01–20 (TCP server, HTTP server...",
-    "date": "2026-11-14",
+    "taskName": "Mon Jan 18: `backend` 01–20 (TCP server, HTTP server...",
+    "date": "2027-01-18",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 5 — Nov 14–20 | Backend Part 1 + Java Finish + Striver Step 6 LL",
+    "week": "Week 5 — Jan 18–24 | Backend Part 1 + Java Finish + Striver Step 6 LL",
     "phaseRepos": "`backend` 01–20 (TCP server, HTTP server, routing, validation, API contracts, error responses, middleware, DI)",
     "dsaTrack": "Striver Step 6: Reverse LL, Middle of LL, Merge Two Sorted LL",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 6: Reverse LL, Middle of LL, Merge Two Sorted LL | Domain A (7:45-10:00 AM): `backend` 01–20 (TCP server, HTTP server, routing, validation, API contracts, error responses, middleware, DI)",
@@ -377,10 +377,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Nov 15: `backend` 21–40 (business logic, Postgre...",
-    "date": "2026-11-15",
+    "taskName": "Tue Jan 19: `backend` 21–40 (business logic, Postgre...",
+    "date": "2027-01-19",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 5 — Nov 14–20 | Backend Part 1 + Java Finish + Striver Step 6 LL",
+    "week": "Week 5 — Jan 18–24 | Backend Part 1 + Java Finish + Striver Step 6 LL",
     "phaseRepos": "`backend` 21–40 (business logic, PostgreSQL, connection pooling, CRUD, transactions, pagination, auth problem)",
     "dsaTrack": "Striver Step 6: LL Cycle Detection (Floyd's), Remove Nth from End",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 6: LL Cycle Detection (Floyd's), Remove Nth from End | Domain A (7:45-10:00 AM): `backend` 21–40 (business logic, PostgreSQL, connection pooling, CRUD, transactions, pagination, auth problem)",
@@ -390,10 +390,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Nov 16: `backend` 41–60 (RBAC, API security, SQL...",
-    "date": "2026-11-16",
+    "taskName": "Wed Jan 20: `backend` 41–60 (RBAC, API security, SQL...",
+    "date": "2027-01-20",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 5 — Nov 14–20 | Backend Part 1 + Java Finish + Striver Step 6 LL",
+    "week": "Week 5 — Jan 18–24 | Backend Part 1 + Java Finish + Striver Step 6 LL",
     "phaseRepos": "`backend` 41–60 (RBAC, API security, SQL injection, CORS, CSRF, rate limiting, caching)",
     "dsaTrack": "Striver Step 6 Medium: Add Two Numbers, Delete Middle, Sort LL",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 6 Medium: Add Two Numbers, Delete Middle, Sort LL | Domain A (7:45-10:00 AM): `backend` 41–60 (RBAC, API security, SQL injection, CORS, CSRF, rate limiting, caching)",
@@ -403,10 +403,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Nov 17: `backend` 61–80 (background jobs, retry,...",
-    "date": "2026-11-17",
+    "taskName": "Thu Jan 21: `backend` 61–80 (background jobs, retry,...",
+    "date": "2027-01-21",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 5 — Nov 14–20 | Backend Part 1 + Java Finish + Striver Step 6 LL",
+    "week": "Week 5 — Jan 18–24 | Backend Part 1 + Java Finish + Striver Step 6 LL",
     "phaseRepos": "`backend` 61–80 (background jobs, retry, idempotent jobs, DLQ, scheduling, events vs commands, outbox, idempotency keys)",
     "dsaTrack": "Striver Step 6 Hard: Reverse LL in K groups, Rotate LL",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 6 Hard: Reverse LL in K groups, Rotate LL | Domain A (7:45-10:00 AM): `backend` 61–80 (background jobs, retry, idempotent jobs, DLQ, scheduling, events vs commands, outbox, idempotency keys)",
@@ -416,10 +416,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Nov 18: `backend` 81–100 (timeouts, retries, bac...",
-    "date": "2026-11-18",
+    "taskName": "Fri Jan 22: `backend` 81–100 (timeouts, retries, bac...",
+    "date": "2027-01-22",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 5 — Nov 14–20 | Backend Part 1 + Java Finish + Striver Step 6 LL",
+    "week": "Week 5 — Jan 18–24 | Backend Part 1 + Java Finish + Striver Step 6 LL",
     "phaseRepos": "`backend` 81–100 (timeouts, retries, backoff/jitter, circuit breaker, bulkheads, graceful degradation, concurrency models)",
     "dsaTrack": "Striver Step 6 Hard: Flatten LL, Clone LL with Random Pointer, LRU Cache",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 6 Hard: Flatten LL, Clone LL with Random Pointer, LRU Cache | Domain A (7:45-10:00 AM): `backend` 81–100 (timeouts, retries, backoff/jitter, circuit breaker, bulkheads, graceful degradation, concurrency models)",
@@ -429,10 +429,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Nov 19: **REVISION A:** `backend` debugging labs...",
-    "date": "2026-11-19",
+    "taskName": "Sat Jan 23: **REVISION A:** `backend` debugging labs...",
+    "date": "2027-01-23",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 5 — Nov 14–20 | Backend Part 1 + Java Finish + Striver Step 6 LL",
+    "week": "Week 5 — Jan 18–24 | Backend Part 1 + Java Finish + Striver Step 6 LL",
     "phaseRepos": "**REVISION A:** `backend` debugging labs re-do (pick 3: slow API, 500 errors, connection pool exhaustion)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** `backend` debugging labs re-do (pick 3: slow API, 500 errors, connection pool exhaustion)",
@@ -442,10 +442,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Nov 20: **REVISION C:** Re-implement LRU Cache f...",
-    "date": "2026-11-20",
+    "taskName": "Sun Jan 24: **REVISION C:** Re-implement LRU Cache f...",
+    "date": "2027-01-24",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 5 — Nov 14–20 | Backend Part 1 + Java Finish + Striver Step 6 LL",
+    "week": "Week 5 — Jan 18–24 | Backend Part 1 + Java Finish + Striver Step 6 LL",
     "phaseRepos": "**REVISION C:** Re-implement LRU Cache from scratch in Java",
     "dsaTrack": "Striver Step 6: Palindrome LL, Segregate Odd/Even, Remove Duplicates from Sorted LL",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 6: Palindrome LL, Segregate Odd/Even, Remove Duplicates from Sorted LL | Domain A (7:45-10:00 AM): **REVISION C:** Re-implement LRU Cache from scratch in Java",
@@ -455,10 +455,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Nov 21: `backend` 101–120 (load testing, profili...",
-    "date": "2026-11-21",
+    "taskName": "Mon Jan 25: `backend` 101–120 (load testing, profili...",
+    "date": "2027-01-25",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 6 — Nov 21–27 | Backend Part 2 + Docker + Kafka + Striver Step 7",
+    "week": "Week 6 — Jan 25–31 | Backend Part 2 + Docker + Kafka + Striver Step 7",
     "phaseRepos": "`backend` 101–120 (load testing, profiling, memory leaks, connection leaks, timeout cascades, failure injection)",
     "dsaTrack": "Striver Step 7: Subsets I & II, Combination Sum I & II",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 7: Subsets I & II, Combination Sum I & II | Domain A (7:45-10:00 AM): `backend` 101–120 (load testing, profiling, memory leaks, connection leaks, timeout cascades, failure injection)",
@@ -468,10 +468,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Nov 22: `backend` 121–140 (12-factor, graceful s...",
-    "date": "2026-11-22",
+    "taskName": "Tue Jan 26: `backend` 121–140 (12-factor, graceful s...",
+    "date": "2027-01-26",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 6 — Nov 21–27 | Backend Part 2 + Docker + Kafka + Striver Step 7",
+    "week": "Week 6 — Jan 25–31 | Backend Part 2 + Docker + Kafka + Striver Step 7",
     "phaseRepos": "`backend` 121–140 (12-factor, graceful shutdown, containerize, docker-compose stack, DB startup dependency)",
     "dsaTrack": "Striver Step 7: Permutations I & II (pick/not-pick approach)",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 7: Permutations I & II (pick/not-pick approach) | Domain A (7:45-10:00 AM): `backend` 121–140 (12-factor, graceful shutdown, containerize, docker-compose stack, DB startup dependency)",
@@ -481,10 +481,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Nov 23: `backend` 141–160 (zero-downtime migrati...",
-    "date": "2026-11-23",
+    "taskName": "Wed Jan 27: `backend` 141–160 (zero-downtime migrati...",
+    "date": "2027-01-27",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 6 — Nov 21–27 | Backend Part 2 + Docker + Kafka + Striver Step 7",
+    "week": "Week 6 — Jan 25–31 | Backend Part 2 + Docker + Kafka + Striver Step 7",
     "phaseRepos": "`backend` 141–160 (zero-downtime migrations, CI basics, prod readiness, multi-tenancy, soft deletes, webhooks)",
     "dsaTrack": "Striver Step 7: Letter Combinations Phone, Combination Sum III",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 7: Letter Combinations Phone, Combination Sum III | Domain A (7:45-10:00 AM): `backend` 141–160 (zero-downtime migrations, CI basics, prod readiness, multi-tenancy, soft deletes, webhooks)",
@@ -494,10 +494,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Nov 24: `backend` 161–175 (external APIs, paymen...",
-    "date": "2026-11-24",
+    "taskName": "Thu Jan 28: `backend` 161–175 (external APIs, paymen...",
+    "date": "2027-01-28",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 6 — Nov 21–27 | Backend Part 2 + Docker + Kafka + Striver Step 7",
+    "week": "Week 6 — Jan 25–31 | Backend Part 2 + Docker + Kafka + Striver Step 7",
     "phaseRepos": "`backend` 161–175 (external APIs, payment workflow, file processing, notification pipeline, search integration, monolith evolution)",
     "dsaTrack": "Striver Step 7 Hard: N-Queens, Sudoku Solver",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 7 Hard: N-Queens, Sudoku Solver | Domain A (7:45-10:00 AM): `backend` 161–175 (external APIs, payment workflow, file processing, notification pipeline, search integration, monolith evolution)",
@@ -507,10 +507,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Nov 25: `backend` 176–189 (distributed transacti...",
-    "date": "2026-11-25",
+    "taskName": "Fri Jan 29: `backend` 176–189 (distributed transacti...",
+    "date": "2027-01-29",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 6 — Nov 21–27 | Backend Part 2 + Docker + Kafka + Striver Step 7",
+    "week": "Week 6 — Jan 25–31 | Backend Part 2 + Docker + Kafka + Striver Step 7",
     "phaseRepos": "`backend` 176–189 (distributed transaction problem, API gateway, BFF, feature flags, canary rollout, error budgets, capacity estimation)",
     "dsaTrack": "Striver Step 7 Hard: Word Search, M-Coloring, Rat in a Maze",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 7 Hard: Word Search, M-Coloring, Rat in a Maze | Domain A (7:45-10:00 AM): `backend` 176–189 (distributed transaction problem, API gateway, BFF, feature flags, canary rollout, error budgets, capacity estimation)",
@@ -520,10 +520,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Nov 26: **REVISION A:** `backend` 190–205 (deep ...",
-    "date": "2026-11-26",
+    "taskName": "Sat Jan 30: **REVISION A:** `backend` 190–205 (deep ...",
+    "date": "2027-01-30",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 6 — Nov 21–27 | Backend Part 2 + Docker + Kafka + Striver Step 7",
+    "week": "Week 6 — Jan 25–31 | Backend Part 2 + Docker + Kafka + Striver Step 7",
     "phaseRepos": "**REVISION A:** `backend` 190–205 (deep dive: Raft, gRPC, LSM, B-tree, TLS/mTLS, PASETO — these are exceptional)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** `backend` 190–205 (deep dive: Raft, gRPC, LSM, B-tree, TLS/mTLS, PASETO — these are exceptional)",
@@ -533,10 +533,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Nov 27: **REVISION C:** Write Kafka producer/con...",
-    "date": "2026-11-27",
+    "taskName": "Sun Jan 31: **REVISION C:** Write Kafka producer/con...",
+    "date": "2027-01-31",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 6 — Nov 21–27 | Backend Part 2 + Docker + Kafka + Striver Step 7",
+    "week": "Week 6 — Jan 25–31 | Backend Part 2 + Docker + Kafka + Striver Step 7",
     "phaseRepos": "**REVISION C:** Write Kafka producer/consumer code from scratch",
     "dsaTrack": "Striver Step 7 Hard: Palindrome Partitioning, Expression Add Operators",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 7 Hard: Palindrome Partitioning, Expression Add Operators | Domain A (7:45-10:00 AM): **REVISION C:** Write Kafka producer/consumer code from scratch",
@@ -546,10 +546,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Nov 28: `backend` 190–206 (finish — Raft, gRPC, ...",
-    "date": "2026-11-28",
+    "taskName": "Mon Feb 1: `backend` 190–206 (finish — Raft, gRPC, ...",
+    "date": "2027-02-01",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 7 — Dec 2 – Dec 8 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
+    "week": "Week 7 — Feb 1–7 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
     "phaseRepos": "`backend` 190–206 (finish — Raft, gRPC, LSM/B-tree storage engines, TLS/mTLS, zero-trust PASETO, final mental model)",
     "dsaTrack": "Striver Step 7: K-th Permutation, Power Set",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 7: K-th Permutation, Power Set | Domain A (7:45-10:00 AM): `backend` 190–206 (finish — Raft, gRPC, LSM/B-tree storage engines, TLS/mTLS, zero-trust PASETO, final mental model)",
@@ -559,10 +559,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Nov 29: `redis` 18–34 (expiry, persistence RDB/A...",
-    "date": "2026-11-29",
+    "taskName": "Tue Feb 2: `redis` 18–34 (expiry, persistence RDB/A...",
+    "date": "2027-02-02",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 7 — Dec 2 – Dec 8 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
+    "week": "Week 7 — Feb 1–7 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
     "phaseRepos": "`redis` 18–34 (expiry, persistence RDB/AOF, pub/sub, pipelining, transactions, Lua scripts)",
     "dsaTrack": "Striver Step 8: Single Number I/II/III, Power of 2, Count Set Bits",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 8: Single Number I/II/III, Power of 2, Count Set Bits | Domain A (7:45-10:00 AM): `redis` 18–34 (expiry, persistence RDB/AOF, pub/sub, pipelining, transactions, Lua scripts)",
@@ -572,10 +572,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Nov 30: Integration deep-dive: Backend + Kafka +...",
-    "date": "2026-11-30",
+    "taskName": "Wed Feb 3: Integration deep-dive: Backend + Kafka +...",
+    "date": "2027-02-03",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 7 — Dec 2 – Dec 8 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
+    "week": "Week 7 — Feb 1–7 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
     "phaseRepos": "Integration deep-dive: Backend + Kafka + Redis working together (design a notification service end-to-end)",
     "dsaTrack": "Striver Step 8: XOR of numbers in range, Divide 2 integers, Minimum XOR",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 8: XOR of numbers in range, Divide 2 integers, Minimum XOR | Domain A (7:45-10:00 AM): Integration deep-dive: Backend + Kafka + Redis working together (design a notification service end-to-end)",
@@ -585,10 +585,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Dec 01: Behavioral: \"Tell me about a complex bac...",
-    "date": "2026-12-01",
+    "taskName": "Thu Feb 4: Behavioral: \"Tell me about a complex bac...",
+    "date": "2027-02-04",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 7 — Dec 2 – Dec 8 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
+    "week": "Week 7 — Feb 1–7 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
     "phaseRepos": "Behavioral: \"Tell me about a complex backend system you owned end-to-end\" — full STAR",
     "dsaTrack": "Striver Step 8: Find two non-repeating, Set bits operations",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 8: Find two non-repeating, Set bits operations | Domain A (7:45-10:00 AM): Behavioral: \"Tell me about a complex backend system you owned end-to-end\" — full STAR",
@@ -598,10 +598,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Dec 02: Backend capstone — push a project to Git...",
-    "date": "2026-12-02",
+    "taskName": "Fri Feb 5: Backend capstone — push a project to Git...",
+    "date": "2027-02-05",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 7 — Dec 2 – Dec 8 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
+    "week": "Week 7 — Feb 1–7 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
     "phaseRepos": "Backend capstone — push a project to GitHub with architecture README",
     "dsaTrack": "Striver Step 8: Finish all remaining bit manipulation",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 8: Finish all remaining bit manipulation | Domain A (7:45-10:00 AM): Backend capstone — push a project to GitHub with architecture README",
@@ -611,10 +611,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Dec 03: **REVISION A:** Re-do `redis` mental mod...",
-    "date": "2026-12-03",
+    "taskName": "Sat Feb 6: **REVISION A:** Re-do `redis` mental mod...",
+    "date": "2027-02-06",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 7 — Dec 2 – Dec 8 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
+    "week": "Week 7 — Feb 1–7 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
     "phaseRepos": "**REVISION A:** Re-do `redis` mental model — draw data flow for every Redis data type's use case",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Re-do `redis` mental model — draw data flow for every Redis data type's use case",
@@ -624,10 +624,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Dec 04: **REVISION C:** Implement Rate Limiter u...",
-    "date": "2026-12-04",
+    "taskName": "Sun Feb 7: **REVISION C:** Implement Rate Limiter u...",
+    "date": "2027-02-07",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 7 — Dec 2 – Dec 8 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
+    "week": "Week 7 — Feb 1–7 | Redis + Backend Finish + Striver Step 7 Finish + Step 8",
     "phaseRepos": "**REVISION C:** Implement Rate Limiter using Redis Sorted Sets from scratch",
     "dsaTrack": "Striver Step 8: All done ✅ — review all bit tricks sheet",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 8: All done ✅ — review all bit tricks sheet | Domain A (7:45-10:00 AM): **REVISION C:** Implement Rate Limiter using Redis Sorted Sets from scratch",
@@ -637,10 +637,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Dec 05: Sprint 2 review — write top 25 backend c...",
-    "date": "2026-12-05",
+    "taskName": "Mon Feb 8: Sprint 2 review — write top 25 backend c...",
+    "date": "2027-02-08",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 8 — Dec 5–Dec 11 | Consolidation + LLD Preview + Striver Step 9 Start",
+    "week": "Week 8 — Feb 8–14 | Consolidation + LLD Preview + Striver Step 9 Start",
     "phaseRepos": "Sprint 2 review — write top 25 backend concepts in your own words",
     "dsaTrack": "Striver Step 9: Implement Stack/Queue from scratch (array + LL based)",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 9: Implement Stack/Queue from scratch (array + LL based) | Domain A (7:45-10:00 AM): Sprint 2 review — write top 25 backend concepts in your own words",
@@ -650,10 +650,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Dec 06: `lld` phases 11–20 (responsibilities, en...",
-    "date": "2026-12-06",
+    "taskName": "Tue Feb 9: `lld` phases 11–20 (responsibilities, en...",
+    "date": "2027-02-09",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 8 — Dec 5–Dec 11 | Consolidation + LLD Preview + Striver Step 9 Start",
+    "week": "Week 8 — Feb 8–14 | Consolidation + LLD Preview + Striver Step 9 Start",
     "phaseRepos": "`lld` phases 11–20 (responsibilities, encapsulation, invariants, value objects, entities, composition)",
     "dsaTrack": "Striver Step 9: Valid Parentheses, Min Stack, Stack using Queue",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 9: Valid Parentheses, Min Stack, Stack using Queue | Domain A (7:45-10:00 AM): `lld` phases 11–20 (responsibilities, encapsulation, invariants, value objects, entities, composition)",
@@ -663,10 +663,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Dec 07: `lld` phases 21–30 (composition vs inher...",
-    "date": "2026-12-07",
+    "taskName": "Wed Feb 10: `lld` phases 21–30 (composition vs inher...",
+    "date": "2027-02-10",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 8 — Dec 5–Dec 11 | Consolidation + LLD Preview + Striver Step 9 Start",
+    "week": "Week 8 — Feb 8–14 | Consolidation + LLD Preview + Striver Step 9 Start",
     "phaseRepos": "`lld` phases 21–30 (composition vs inheritance, DI, SOLID — SRP, OCP, LSP, ISP, DIP deep dive)",
     "dsaTrack": "Striver Step 9: Next Greater Element I & II, Asteroid Collision",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 9: Next Greater Element I & II, Asteroid Collision | Domain A (7:45-10:00 AM): `lld` phases 21–30 (composition vs inheritance, DI, SOLID — SRP, OCP, LSP, ISP, DIP deep dive)",
@@ -676,10 +676,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Dec 08: `lld` phases 31–40 (Factory, Abstract Fa...",
-    "date": "2026-12-08",
+    "taskName": "Thu Feb 11: `lld` phases 31–40 (Factory, Abstract Fa...",
+    "date": "2027-02-11",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 8 — Dec 5–Dec 11 | Consolidation + LLD Preview + Striver Step 9 Start",
+    "week": "Week 8 — Feb 8–14 | Consolidation + LLD Preview + Striver Step 9 Start",
     "phaseRepos": "`lld` phases 31–40 (Factory, Abstract Factory, Builder, Prototype)",
     "dsaTrack": "Striver Step 9: Sum of Subarray Minimums, Stock Span Problem",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 9: Sum of Subarray Minimums, Stock Span Problem | Domain A (7:45-10:00 AM): `lld` phases 31–40 (Factory, Abstract Factory, Builder, Prototype)",
@@ -689,10 +689,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Dec 09: `lld` phases 41–50 (Singleton, Adapter, ...",
-    "date": "2026-12-09",
+    "taskName": "Fri Feb 12: `lld` phases 41–50 (Singleton, Adapter, ...",
+    "date": "2027-02-12",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 8 — Dec 5–Dec 11 | Consolidation + LLD Preview + Striver Step 9 Start",
+    "week": "Week 8 — Feb 8–14 | Consolidation + LLD Preview + Striver Step 9 Start",
     "phaseRepos": "`lld` phases 41–50 (Singleton, Adapter, Bridge, Composite, Decorator)",
     "dsaTrack": "Striver Step 9: Largest Rectangle in Histogram, Maximal Rectangle",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 9: Largest Rectangle in Histogram, Maximal Rectangle | Domain A (7:45-10:00 AM): `lld` phases 41–50 (Singleton, Adapter, Bridge, Composite, Decorator)",
@@ -702,10 +702,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Dec 10: **REVISION A:** Redo 3 SOLID principle c...",
-    "date": "2026-12-10",
+    "taskName": "Sat Feb 13: **REVISION A:** Redo 3 SOLID principle c...",
+    "date": "2027-02-13",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 8 — Dec 5–Dec 11 | Consolidation + LLD Preview + Striver Step 9 Start",
+    "week": "Week 8 — Feb 8–14 | Consolidation + LLD Preview + Striver Step 9 Start",
     "phaseRepos": "**REVISION A:** Redo 3 SOLID principle code examples from scratch",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Redo 3 SOLID principle code examples from scratch",
@@ -715,10 +715,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Dec 11: **REVISION C:** Sprint 2 weak-spot drill...",
-    "date": "2026-12-11",
+    "taskName": "Sun Feb 14: **REVISION C:** Sprint 2 weak-spot drill...",
+    "date": "2027-02-14",
     "sprint": "🔶 Sprint 2 — Backend Engineering Core",
-    "week": "Week 8 — Dec 5–Dec 11 | Consolidation + LLD Preview + Striver Step 9 Start",
+    "week": "Week 8 — Feb 8–14 | Consolidation + LLD Preview + Striver Step 9 Start",
     "phaseRepos": "**REVISION C:** Sprint 2 weak-spot drill (identify 3 topics you're least confident in, re-study them)",
     "dsaTrack": "Striver Step 9: Prefix/Postfix — Infix to Postfix, Evaluate Postfix",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 9: Prefix/Postfix — Infix to Postfix, Evaluate Postfix | Domain A (7:45-10:00 AM): **REVISION C:** Sprint 2 weak-spot drill (identify 3 topics you're least confident in, re-study them)",
@@ -728,10 +728,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Dec 12: `lld` 51–60 (Facade, Flyweight, Proxy, C...",
-    "date": "2026-12-12",
+    "taskName": "Mon Feb 15: `lld` 51–60 (Facade, Flyweight, Proxy, C...",
+    "date": "2027-02-15",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 9 — Dec 12–18 | Design Patterns Batch 2 + Striver Steps 9–10",
+    "week": "Week 9 — Feb 15–21 | Design Patterns Batch 2 + Striver Steps 9–10",
     "phaseRepos": "`lld` 51–60 (Facade, Flyweight, Proxy, Command, Iterator)",
     "dsaTrack": "Striver Step 9 Monotonic: Remove K Digits, 132 Pattern",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 9 Monotonic: Remove K Digits, 132 Pattern | Domain A (7:45-10:00 AM): `lld` 51–60 (Facade, Flyweight, Proxy, Command, Iterator)",
@@ -741,10 +741,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Dec 13: `lld` 61–70 (Mediator, Memento, Observer...",
-    "date": "2026-12-13",
+    "taskName": "Tue Feb 16: `lld` 61–70 (Mediator, Memento, Observer...",
+    "date": "2027-02-16",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 9 — Dec 12–18 | Design Patterns Batch 2 + Striver Steps 9–10",
+    "week": "Week 9 — Feb 15–21 | Design Patterns Batch 2 + Striver Steps 9–10",
     "phaseRepos": "`lld` 61–70 (Mediator, Memento, Observer, State, Strategy, Template Method, Visitor, Chain of Responsibility)",
     "dsaTrack": "Striver Step 9 Monotonic: Sliding Window Maximum, Maximum Width Ramp",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 9 Monotonic: Sliding Window Maximum, Maximum Width Ramp | Domain A (7:45-10:00 AM): `lld` 61–70 (Mediator, Memento, Observer, State, Strategy, Template Method, Visitor, Chain of Responsibility)",
@@ -754,10 +754,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Dec 14: `lld` 71–80 (configuration design, API d...",
-    "date": "2026-12-14",
+    "taskName": "Wed Feb 17: `lld` 71–80 (configuration design, API d...",
+    "date": "2027-02-17",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 9 — Dec 12–18 | Design Patterns Batch 2 + Striver Steps 9–10",
+    "week": "Week 9 — Feb 15–21 | Design Patterns Batch 2 + Striver Steps 9–10",
     "phaseRepos": "`lld` 71–80 (configuration design, API design, boolean parameter smell, method granularity, naming)",
     "dsaTrack": "Striver Step 10: Max Consecutive Ones III, Fruits into Baskets",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 10: Max Consecutive Ones III, Fruits into Baskets | Domain A (7:45-10:00 AM): `lld` 71–80 (configuration design, API design, boolean parameter smell, method granularity, naming)",
@@ -767,10 +767,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Dec 15: `lld` 81–90 (package boundaries, UML — c...",
-    "date": "2026-12-15",
+    "taskName": "Thu Feb 18: `lld` 81–90 (package boundaries, UML — c...",
+    "date": "2027-02-18",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 9 — Dec 12–18 | Design Patterns Batch 2 + Striver Steps 9–10",
+    "week": "Week 9 — Feb 15–21 | Design Patterns Batch 2 + Striver Steps 9–10",
     "phaseRepos": "`lld` 81–90 (package boundaries, UML — class/sequence/state diagrams, LLD framework)",
     "dsaTrack": "Striver Step 10: Longest Substring Without Repeating, Max Points Obtainable",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 10: Longest Substring Without Repeating, Max Points Obtainable | Domain A (7:45-10:00 AM): `lld` 81–90 (package boundaries, UML — class/sequence/state diagrams, LLD framework)",
@@ -780,10 +780,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Dec 16: `lld` 91–93 (framework + Tic-Tac-Toe + S...",
-    "date": "2026-12-16",
+    "taskName": "Fri Feb 19: `lld` 91–93 (framework + Tic-Tac-Toe + S...",
+    "date": "2027-02-19",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 9 — Dec 12–18 | Design Patterns Batch 2 + Striver Steps 9–10",
+    "week": "Week 9 — Feb 15–21 | Design Patterns Batch 2 + Striver Steps 9–10",
     "phaseRepos": "`lld` 91–93 (framework + Tic-Tac-Toe + Snake & Ladder)",
     "dsaTrack": "Striver Step 10: Binary Subarrays With Sum, Count Nice Subarrays",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 10: Binary Subarrays With Sum, Count Nice Subarrays | Domain A (7:45-10:00 AM): `lld` 91–93 (framework + Tic-Tac-Toe + Snake & Ladder)",
@@ -793,10 +793,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Dec 17: **REVISION A:** Re-do 2 design patterns ...",
-    "date": "2026-12-17",
+    "taskName": "Sat Feb 20: **REVISION A:** Re-do 2 design patterns ...",
+    "date": "2027-02-20",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 9 — Dec 12–18 | Design Patterns Batch 2 + Striver Steps 9–10",
+    "week": "Week 9 — Feb 15–21 | Design Patterns Batch 2 + Striver Steps 9–10",
     "phaseRepos": "**REVISION A:** Re-do 2 design patterns you found confusing (from memory)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Re-do 2 design patterns you found confusing (from memory)",
@@ -806,10 +806,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Dec 18: **REVISION C:** Draw all 23 GoF patterns...",
-    "date": "2026-12-18",
+    "taskName": "Sun Feb 21: **REVISION C:** Draw all 23 GoF patterns...",
+    "date": "2027-02-21",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 9 — Dec 12–18 | Design Patterns Batch 2 + Striver Steps 9–10",
+    "week": "Week 9 — Feb 15–21 | Design Patterns Batch 2 + Striver Steps 9–10",
     "phaseRepos": "**REVISION C:** Draw all 23 GoF patterns on one whiteboard (category: creational/structural/behavioral)",
     "dsaTrack": "Striver Step 10: Longest Repeating Character Replacement, Minimum Window Substring",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 10: Longest Repeating Character Replacement, Minimum Window Substring | Domain A (7:45-10:00 AM): **REVISION C:** Draw all 23 GoF patterns on one whiteboard (category: creational/structural/behavioral)",
@@ -819,10 +819,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Dec 19: `lld` phase 94 (Vending Machine)",
-    "date": "2026-12-19",
+    "taskName": "Mon Feb 22: `lld` phase 94 (Vending Machine)",
+    "date": "2027-02-22",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 10 — Dec 19–25 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
+    "week": "Week 10 — Feb 22–28 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
     "phaseRepos": "`lld` phase 94 (Vending Machine)",
     "dsaTrack": "Striver Step 10: Subarray with K Different Integers, Count Subarrays where Max ≥ K",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 10: Subarray with K Different Integers, Count Subarrays where Max ≥ K | Domain A (7:45-10:00 AM): `lld` phase 94 (Vending Machine)",
@@ -832,10 +832,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Dec 20: `lld` phase 95 (Parking Lot)",
-    "date": "2026-12-20",
+    "taskName": "Tue Feb 23: `lld` phase 95 (Parking Lot)",
+    "date": "2027-02-23",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 10 — Dec 19–25 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
+    "week": "Week 10 — Feb 22–28 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
     "phaseRepos": "`lld` phase 95 (Parking Lot)",
     "dsaTrack": "Striver Step 10 finish: Number of Substrings Containing All 3 Chars",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 10 finish: Number of Substrings Containing All 3 Chars | Domain A (7:45-10:00 AM): `lld` phase 95 (Parking Lot)",
@@ -845,10 +845,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Dec 21: `lld` phase 96 (Elevator System)",
-    "date": "2026-12-21",
+    "taskName": "Wed Feb 24: `lld` phase 96 (Elevator System)",
+    "date": "2027-02-24",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 10 — Dec 19–25 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
+    "week": "Week 10 — Feb 22–28 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
     "phaseRepos": "`lld` phase 96 (Elevator System)",
     "dsaTrack": "Striver Step 11: Implement Min Heap, Kth Largest Element in Array",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 11: Implement Min Heap, Kth Largest Element in Array | Domain A (7:45-10:00 AM): `lld` phase 96 (Elevator System)",
@@ -858,10 +858,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Dec 22: `lld` phase 97 (Library Management)",
-    "date": "2026-12-22",
+    "taskName": "Thu Feb 25: `lld` phase 97 (Library Management)",
+    "date": "2027-02-25",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 10 — Dec 19–25 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
+    "week": "Week 10 — Feb 22–28 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
     "phaseRepos": "`lld` phase 97 (Library Management)",
     "dsaTrack": "Striver Step 11: Top K Frequent Elements, Sort K Sorted Array, Find K Closest Points",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 11: Top K Frequent Elements, Sort K Sorted Array, Find K Closest Points | Domain A (7:45-10:00 AM): `lld` phase 97 (Library Management)",
@@ -871,10 +871,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Dec 23: `lld` phase 98 (Chess)",
-    "date": "2026-12-23",
+    "taskName": "Fri Feb 26: `lld` phase 98 (Chess)",
+    "date": "2027-02-26",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 10 — Dec 19–25 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
+    "week": "Week 10 — Feb 22–28 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
     "phaseRepos": "`lld` phase 98 (Chess)",
     "dsaTrack": "Striver Step 11 Medium: Task Scheduler, Hand of Straights",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 11 Medium: Task Scheduler, Hand of Straights | Domain A (7:45-10:00 AM): `lld` phase 98 (Chess)",
@@ -884,10 +884,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Dec 24: **REVISION A:** Re-do Parking Lot from s...",
-    "date": "2026-12-24",
+    "taskName": "Sat Feb 27: **REVISION A:** Re-do Parking Lot from s...",
+    "date": "2027-02-27",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 10 — Dec 19–25 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
+    "week": "Week 10 — Feb 22–28 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
     "phaseRepos": "**REVISION A:** Re-do Parking Lot from scratch in 30 min (no code reference)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Re-do Parking Lot from scratch in 30 min (no code reference)",
@@ -897,10 +897,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Dec 25: **REVISION C:** Re-do Elevator with LOOK...",
-    "date": "2026-12-25",
+    "taskName": "Sun Feb 28: **REVISION C:** Re-do Elevator with LOOK...",
+    "date": "2027-02-28",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 10 — Dec 19–25 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
+    "week": "Week 10 — Feb 22–28 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11",
     "phaseRepos": "**REVISION C:** Re-do Elevator with LOOK algorithm (variant)",
     "dsaTrack": "Striver Step 11 Hard: Merge K Sorted Lists, Find Median from Data Stream",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 11 Hard: Merge K Sorted Lists, Find Median from Data Stream | Domain A (7:45-10:00 AM): **REVISION C:** Re-do Elevator with LOOK algorithm (variant)",
@@ -910,10 +910,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Dec 26: `lld` phase 99 (Splitwise)",
-    "date": "2026-12-26",
+    "taskName": "Mon Mar 1: `lld` phase 99 (Splitwise)",
+    "date": "2027-03-01",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 11 — Dec 30 – Jan 5 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
+    "week": "Week 11 — Mar 1–7 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
     "phaseRepos": "`lld` phase 99 (Splitwise)",
     "dsaTrack": "Striver Step 11 Hard: IPO, Maximum Sum Combinations",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 11 Hard: IPO, Maximum Sum Combinations | Domain A (7:45-10:00 AM): `lld` phase 99 (Splitwise)",
@@ -923,10 +923,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Dec 27: `lld` phase 100 (Movie Ticket Booking — ...",
-    "date": "2026-12-27",
+    "taskName": "Tue Mar 2: `lld` phase 100 (Movie Ticket Booking — ...",
+    "date": "2027-03-02",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 11 — Dec 30 – Jan 5 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
+    "week": "Week 11 — Mar 1–7 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
     "phaseRepos": "`lld` phase 100 (Movie Ticket Booking — concurrent seat locking!)",
     "dsaTrack": "Striver Step 12 Easy: Assign Cookies, Jump Game I, Lemonade Change",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 12 Easy: Assign Cookies, Jump Game I, Lemonade Change | Domain A (7:45-10:00 AM): `lld` phase 100 (Movie Ticket Booking — concurrent seat locking!)",
@@ -936,10 +936,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Dec 28: `lld` phase 101 (Hotel Booking)",
-    "date": "2026-12-28",
+    "taskName": "Wed Mar 3: `lld` phase 101 (Hotel Booking)",
+    "date": "2027-03-03",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 11 — Dec 30 – Jan 5 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
+    "week": "Week 11 — Mar 1–7 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
     "phaseRepos": "`lld` phase 101 (Hotel Booking)",
     "dsaTrack": "Striver Step 12 Medium: Jump Game II, Minimum Coins",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 12 Medium: Jump Game II, Minimum Coins | Domain A (7:45-10:00 AM): `lld` phase 101 (Hotel Booking)",
@@ -949,10 +949,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Dec 29: `lld` phase 102 (Car Rental)",
-    "date": "2026-12-29",
+    "taskName": "Thu Mar 4: `lld` phase 102 (Car Rental)",
+    "date": "2027-03-04",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 11 — Dec 30 – Jan 5 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
+    "week": "Week 11 — Mar 1–7 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
     "phaseRepos": "`lld` phase 102 (Car Rental)",
     "dsaTrack": "Striver Step 12 Medium: Fractional Knapsack, Job Sequencing",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 12 Medium: Fractional Knapsack, Job Sequencing | Domain A (7:45-10:00 AM): `lld` phase 102 (Car Rental)",
@@ -962,10 +962,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Dec 30: `lld` phase 103 (Food Delivery)",
-    "date": "2026-12-30",
+    "taskName": "Fri Mar 5: `lld` phase 103 (Food Delivery)",
+    "date": "2027-03-05",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 11 — Dec 30 – Jan 5 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
+    "week": "Week 11 — Mar 1–7 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
     "phaseRepos": "`lld` phase 103 (Food Delivery)",
     "dsaTrack": "Striver Step 12 Medium: Insert Interval, Merge Intervals",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 12 Medium: Insert Interval, Merge Intervals | Domain A (7:45-10:00 AM): `lld` phase 103 (Food Delivery)",
@@ -975,10 +975,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Dec 31: **REVISION A:** Re-do Movie Ticket with ...",
-    "date": "2026-12-31",
+    "taskName": "Sat Mar 6: **REVISION A:** Re-do Movie Ticket with ...",
+    "date": "2027-03-06",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 11 — Dec 30 – Jan 5 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
+    "week": "Week 11 — Mar 1–7 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
     "phaseRepos": "**REVISION A:** Re-do Movie Ticket with thread-safety (the hardest part)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Re-do Movie Ticket with thread-safety (the hardest part)",
@@ -988,10 +988,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Jan 01: **REVISION C:** Re-do Splitwise debt sim...",
-    "date": "2027-01-01",
+    "taskName": "Sun Mar 7: **REVISION C:** Re-do Splitwise debt sim...",
+    "date": "2027-03-07",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 11 — Dec 30 – Jan 5 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
+    "week": "Week 11 — Mar 1–7 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12",
     "phaseRepos": "**REVISION C:** Re-do Splitwise debt simplification algorithm from scratch",
     "dsaTrack": "Striver Step 12 Hard: Non-Overlapping Intervals, Minimum Platforms",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 12 Hard: Non-Overlapping Intervals, Minimum Platforms | Domain A (7:45-10:00 AM): **REVISION C:** Re-do Splitwise debt simplification algorithm from scratch",
@@ -1001,10 +1001,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Jan 02: `lld` phase 104 (Ride Sharing)",
-    "date": "2027-01-02",
+    "taskName": "Mon Mar 8: `lld` phase 104 (Ride Sharing)",
+    "date": "2027-03-08",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 12 — Jan 2 – Jan 8 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
+    "week": "Week 12 — Mar 8–14 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
     "phaseRepos": "`lld` phase 104 (Ride Sharing)",
     "dsaTrack": "Striver Step 12 Hard: Valid Parenthesis String, Buy & Sell Stocks Greedy",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 12 Hard: Valid Parenthesis String, Buy & Sell Stocks Greedy | Domain A (7:45-10:00 AM): `lld` phase 104 (Ride Sharing)",
@@ -1014,10 +1014,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Jan 03: `lld` phase 105 (Logger)",
-    "date": "2027-01-03",
+    "taskName": "Tue Mar 9: `lld` phase 105 (Logger)",
+    "date": "2027-03-09",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 12 — Jan 2 – Jan 8 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
+    "week": "Week 12 — Mar 8–14 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
     "phaseRepos": "`lld` phase 105 (Logger)",
     "dsaTrack": "Striver Step 13: BT Traversals — Inorder/Preorder/Postorder (recursive + iterative)",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 13: BT Traversals — Inorder/Preorder/Postorder (recursive + iterative) | Domain A (7:45-10:00 AM): `lld` phase 105 (Logger)",
@@ -1027,10 +1027,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Jan 04: `lld` phase 106 (LRU Cache)",
-    "date": "2027-01-04",
+    "taskName": "Wed Mar 10: `lld` phase 106 (LRU Cache)",
+    "date": "2027-03-10",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 12 — Jan 2 – Jan 8 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
+    "week": "Week 12 — Mar 8–14 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
     "phaseRepos": "`lld` phase 106 (LRU Cache)",
     "dsaTrack": "Striver Step 13: Level Order, Reverse Level Order, Zigzag Traversal",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 13: Level Order, Reverse Level Order, Zigzag Traversal | Domain A (7:45-10:00 AM): `lld` phase 106 (LRU Cache)",
@@ -1040,10 +1040,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Jan 05: `lld` phase 107 (Rate Limiter)",
-    "date": "2027-01-05",
+    "taskName": "Thu Mar 11: `lld` phase 107 (Rate Limiter)",
+    "date": "2027-03-11",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 12 — Jan 2 – Jan 8 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
+    "week": "Week 12 — Mar 8–14 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
     "phaseRepos": "`lld` phase 107 (Rate Limiter)",
     "dsaTrack": "Striver Step 13: Height, Diameter, Max Path Sum, Check Balanced",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 13: Height, Diameter, Max Path Sum, Check Balanced | Domain A (7:45-10:00 AM): `lld` phase 107 (Rate Limiter)",
@@ -1053,10 +1053,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Jan 06: `lld` phase 108 (Task Scheduler)",
-    "date": "2027-01-06",
+    "taskName": "Fri Mar 12: `lld` phase 108 (Task Scheduler)",
+    "date": "2027-03-12",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 12 — Jan 2 – Jan 8 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
+    "week": "Week 12 — Mar 8–14 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
     "phaseRepos": "`lld` phase 108 (Task Scheduler)",
     "dsaTrack": "Striver Step 13: Identical Trees, Symmetric Tree, Root to Node Path",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 13: Identical Trees, Symmetric Tree, Root to Node Path | Domain A (7:45-10:00 AM): `lld` phase 108 (Task Scheduler)",
@@ -1066,10 +1066,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Jan 07: **REVISION A:** Re-do LRU Cache from scr...",
-    "date": "2027-01-07",
+    "taskName": "Sat Mar 13: **REVISION A:** Re-do LRU Cache from scr...",
+    "date": "2027-03-13",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 12 — Jan 2 – Jan 8 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
+    "week": "Week 12 — Mar 8–14 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
     "phaseRepos": "**REVISION A:** Re-do LRU Cache from scratch (30 min no reference)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Re-do LRU Cache from scratch (30 min no reference)",
@@ -1079,10 +1079,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Jan 08: **REVISION C:** Re-do Rate Limiter with ...",
-    "date": "2027-01-08",
+    "taskName": "Sun Mar 14: **REVISION C:** Re-do Rate Limiter with ...",
+    "date": "2027-03-14",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 12 — Jan 2 – Jan 8 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
+    "week": "Week 12 — Mar 8–14 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start",
     "phaseRepos": "**REVISION C:** Re-do Rate Limiter with all 3 algorithms, compare trade-offs verbally",
     "dsaTrack": "Striver Step 13: Maximum Width, Serialize/Deserialize BT",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 13: Maximum Width, Serialize/Deserialize BT | Domain A (7:45-10:00 AM): **REVISION C:** Re-do Rate Limiter with all 3 algorithms, compare trade-offs verbally",
@@ -1092,10 +1092,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Jan 09: `lld` 109–120 (advanced problems: paymen...",
-    "date": "2027-01-09",
+    "taskName": "Mon Mar 15: `lld` 109–120 (advanced problems: paymen...",
+    "date": "2027-03-15",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 13 — Jan 9–15 | LLD Capstone + Striver Step 13 Hard + SD Preview",
+    "week": "Week 13 — Mar 15–21 | LLD Capstone + Striver Step 13 Hard + SD Preview",
     "phaseRepos": "`lld` 109–120 (advanced problems: payment, inventory, shopping cart, order mgmt, file storage, in-memory DB, message queue, pub-sub, metrics lib, feature flags, access control)",
     "dsaTrack": "Striver Step 13: Morris Traversal, Flatten BT to LL",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 13: Morris Traversal, Flatten BT to LL | Domain A (7:45-10:00 AM): `lld` 109–120 (advanced problems: payment, inventory, shopping cart, order mgmt, file storage, in-memory DB, message queue, pub-sub, metrics lib, feature flags, access control)",
@@ -1105,10 +1105,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Jan 10: `lld` 121–132 (refactoring challenges, t...",
-    "date": "2027-01-10",
+    "taskName": "Tue Mar 16: `lld` 121–132 (refactoring challenges, t...",
+    "date": "2027-03-16",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 13 — Jan 9–15 | LLD Capstone + Striver Step 13 Hard + SD Preview",
+    "week": "Week 13 — Mar 15–21 | LLD Capstone + Striver Step 13 Hard + SD Preview",
     "phaseRepos": "`lld` 121–132 (refactoring challenges, testing challenge, concurrency challenge, persistence, API evolution, design review skill, tradeoff thinking, pattern selection, anti-patterns catalog, when-not-to-abstract)",
     "dsaTrack": "Striver Step 13 Hard: Count Nodes Complete BT, Burning Tree",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 13 Hard: Count Nodes Complete BT, Burning Tree | Domain A (7:45-10:00 AM): `lld` 121–132 (refactoring challenges, testing challenge, concurrency challenge, persistence, API evolution, design review skill, tradeoff thinking, pattern selection, anti-patterns catalog, when-not-to-abstract)",
@@ -1118,10 +1118,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Jan 11: `lld` 133–136 (LLD ↔ DB / HTTP APIs / Ev...",
-    "date": "2027-01-11",
+    "taskName": "Wed Mar 17: `lld` 133–136 (LLD ↔ DB / HTTP APIs / Ev...",
+    "date": "2027-03-17",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 13 — Jan 9–15 | LLD Capstone + Striver Step 13 Hard + SD Preview",
+    "week": "Week 13 — Mar 15–21 | LLD Capstone + Striver Step 13 Hard + SD Preview",
     "phaseRepos": "`lld` 133–136 (LLD ↔ DB / HTTP APIs / Events / System Design integration)",
     "dsaTrack": "Striver Step 13 Hard: All Nodes Distance K, Min Time to Burn Tree",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 13 Hard: All Nodes Distance K, Min Time to Burn Tree | Domain A (7:45-10:00 AM): `lld` 133–136 (LLD ↔ DB / HTTP APIs / Events / System Design integration)",
@@ -1131,10 +1131,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Jan 12: `lld` 137–147 (interview simulations 1–3...",
-    "date": "2027-01-12",
+    "taskName": "Thu Mar 18: `lld` 137–147 (interview simulations 1–3...",
+    "date": "2027-03-18",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 13 — Jan 9–15 | LLD Capstone + Striver Step 13 Hard + SD Preview",
+    "week": "Week 13 — Mar 15–21 | LLD Capstone + Striver Step 13 Hard + SD Preview",
     "phaseRepos": "`lld` 137–147 (interview simulations 1–3, all capstones, final mental model — finish ✅)",
     "dsaTrack": "Striver Step 13 Hard: Minimum Operations to Halve Array Sum",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 13 Hard: Minimum Operations to Halve Array Sum | Domain A (7:45-10:00 AM): `lld` 137–147 (interview simulations 1–3, all capstones, final mental model — finish ✅)",
@@ -1144,10 +1144,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Jan 13: LLD master review — write personal cheat...",
-    "date": "2027-01-13",
+    "taskName": "Fri Mar 19: LLD master review — write personal cheat...",
+    "date": "2027-03-19",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 13 — Jan 9–15 | LLD Capstone + Striver Step 13 Hard + SD Preview",
+    "week": "Week 13 — Mar 15–21 | LLD Capstone + Striver Step 13 Hard + SD Preview",
     "phaseRepos": "LLD master review — write personal cheat-sheet: pattern → when to use",
     "dsaTrack": "Striver Step 13: Finish all remaining",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 13: Finish all remaining | Domain A (7:45-10:00 AM): LLD master review — write personal cheat-sheet: pattern → when to use",
@@ -1157,10 +1157,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Jan 14: **REVISION A:** Full 45-min LLD mock — \"...",
-    "date": "2027-01-14",
+    "taskName": "Sat Mar 20: **REVISION A:** Full 45-min LLD mock — \"...",
+    "date": "2027-03-20",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 13 — Jan 9–15 | LLD Capstone + Striver Step 13 Hard + SD Preview",
+    "week": "Week 13 — Mar 15–21 | LLD Capstone + Striver Step 13 Hard + SD Preview",
     "phaseRepos": "**REVISION A:** Full 45-min LLD mock — \"Design a Stock Brokerage Order Book\"",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Full 45-min LLD mock — \"Design a Stock Brokerage Order Book\"",
@@ -1170,10 +1170,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Jan 15: **REVISION C:** Re-do your weakest LLD p...",
-    "date": "2027-01-15",
+    "taskName": "Sun Mar 21: **REVISION C:** Re-do your weakest LLD p...",
+    "date": "2027-03-21",
     "sprint": "🔶 Sprint 3 — LLD Mastery",
-    "week": "Week 13 — Jan 9–15 | LLD Capstone + Striver Step 13 Hard + SD Preview",
+    "week": "Week 13 — Mar 15–21 | LLD Capstone + Striver Step 13 Hard + SD Preview",
     "phaseRepos": "**REVISION C:** Re-do your weakest LLD problem (no reference, 30 min)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION C:** Re-do your weakest LLD problem (no reference, 30 min)",
@@ -1183,10 +1183,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Jan 16: `sd` 01–20 (SD intro, start with one mac...",
-    "date": "2027-01-16",
+    "taskName": "Mon Mar 22: `sd` 01–20 (SD intro, start with one mac...",
+    "date": "2027-03-22",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 14 — Jan 16–22 | SD Scaling + Caching + Striver Step 14 BST",
+    "week": "Week 14 — Mar 22–28 | SD Scaling + Caching + Striver Step 14 BST",
     "phaseRepos": "`sd` 01–20 (SD intro, start with one machine, bottlenecks, latency/throughput/percentiles, vertical/horizontal scaling, load balancers, stateless services)",
     "dsaTrack": "Striver Step 14: Search/Insert/Delete in BST, Ceil/Floor in BST",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 14: Search/Insert/Delete in BST, Ceil/Floor in BST | Domain A (7:45-10:00 AM): `sd` 01–20 (SD intro, start with one machine, bottlenecks, latency/throughput/percentiles, vertical/horizontal scaling, load balancers, stateless services)",
@@ -1196,10 +1196,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Jan 17: `sd` 39–56 (indexes in SD, read scaling,...",
-    "date": "2027-01-17",
+    "taskName": "Tue Mar 23: `sd` 39–56 (indexes in SD, read scaling,...",
+    "date": "2027-03-23",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 14 — Jan 16–22 | SD Scaling + Caching + Striver Step 14 BST",
+    "week": "Week 14 — Mar 22–28 | SD Scaling + Caching + Striver Step 14 BST",
     "phaseRepos": "`sd` 39–56 (indexes in SD, read scaling, replication, replication lag, read-after-write, consistency models)",
     "dsaTrack": "Striver Step 14: Kth Smallest/Largest in BST, Validate BST",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 14: Kth Smallest/Largest in BST, Validate BST | Domain A (7:45-10:00 AM): `sd` 39–56 (indexes in SD, read scaling, replication, replication lag, read-after-write, consistency models)",
@@ -1209,10 +1209,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Jan 18: `sd` 66–82 (caching: cache-aside/write-t...",
-    "date": "2027-01-18",
+    "taskName": "Wed Mar 24: `sd` 66–82 (caching: cache-aside/write-t...",
+    "date": "2027-03-24",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 14 — Jan 16–22 | SD Scaling + Caching + Striver Step 14 BST",
+    "week": "Week 14 — Mar 22–28 | SD Scaling + Caching + Striver Step 14 BST",
     "phaseRepos": "`sd` 66–82 (caching: cache-aside/write-through/write-behind, invalidation, eviction, stampede, hot keys, CDN)",
     "dsaTrack": "Striver Step 14: LCA in BST, Construct BST from Preorder, BST Iterator",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 14: LCA in BST, Construct BST from Preorder, BST Iterator | Domain A (7:45-10:00 AM): `sd` 66–82 (caching: cache-aside/write-through/write-behind, invalidation, eviction, stampede, hot keys, CDN)",
@@ -1222,10 +1222,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Jan 19: `sd` 101–117 (queue vs log, consumer lag...",
-    "date": "2027-01-19",
+    "taskName": "Thu Mar 25: `sd` 101–117 (queue vs log, consumer lag...",
+    "date": "2027-03-25",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 14 — Jan 16–22 | SD Scaling + Caching + Striver Step 14 BST",
+    "week": "Week 14 — Mar 22–28 | SD Scaling + Caching + Striver Step 14 BST",
     "phaseRepos": "`sd` 101–117 (queue vs log, consumer lag, backpressure, partitioning, consistent hashing, hash slots, range partitioning, shard key selection)",
     "dsaTrack": "Striver Step 14: Size of Largest BST in BT, Recover BST, Two Sum in BST",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 14: Size of Largest BST in BT, Recover BST, Two Sum in BST | Domain A (7:45-10:00 AM): `sd` 101–117 (queue vs log, consumer lag, backpressure, partitioning, consistent hashing, hash slots, range partitioning, shard key selection)",
@@ -1235,10 +1235,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Jan 20: `sd` 127–143 (leader-based/leaderless re...",
-    "date": "2027-01-20",
+    "taskName": "Fri Mar 26: `sd` 127–143 (leader-based/leaderless re...",
+    "date": "2027-03-26",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 14 — Jan 16–22 | SD Scaling + Caching + Striver Step 14 BST",
+    "week": "Week 14 — Mar 22–28 | SD Scaling + Caching + Striver Step 14 BST",
     "phaseRepos": "`sd` 127–143 (leader-based/leaderless replication, conflict resolution, time in DS, logical clocks, vector clocks, coordination problem)",
     "dsaTrack": "Striver Step 15 Graphs: Representation (Adj Matrix/List), BFS, DFS",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 Graphs: Representation (Adj Matrix/List), BFS, DFS | Domain A (7:45-10:00 AM): `sd` 127–143 (leader-based/leaderless replication, conflict resolution, time in DS, logical clocks, vector clocks, coordination problem)",
@@ -1248,10 +1248,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Jan 21: **REVISION A:** Draw all 10 SD levers fr...",
-    "date": "2027-01-21",
+    "taskName": "Sat Mar 27: **REVISION A:** Draw all 10 SD levers fr...",
+    "date": "2027-03-27",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 14 — Jan 16–22 | SD Scaling + Caching + Striver Step 14 BST",
+    "week": "Week 14 — Mar 22–28 | SD Scaling + Caching + Striver Step 14 BST",
     "phaseRepos": "**REVISION A:** Draw all 10 SD levers from memory on paper (scaling, caching, queuing, partitioning, replication, consensus, CDN, rate limiting, resilience, observability)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Draw all 10 SD levers from memory on paper (scaling, caching, queuing, partitioning, replication, consensus, CDN, rate limiting, resilience, observability)",
@@ -1261,10 +1261,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Jan 22: **REVISION C:** Write your personal \"10-...",
-    "date": "2027-01-22",
+    "taskName": "Sun Mar 28: **REVISION C:** Write your personal \"10-...",
+    "date": "2027-03-28",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 14 — Jan 16–22 | SD Scaling + Caching + Striver Step 14 BST",
+    "week": "Week 14 — Mar 22–28 | SD Scaling + Caching + Striver Step 14 BST",
     "phaseRepos": "**REVISION C:** Write your personal \"10-step SD framework\" in your own words",
     "dsaTrack": "Striver Step 15: Detect Cycle Undirected (BFS + DFS), Bipartite Check",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15: Detect Cycle Undirected (BFS + DFS), Bipartite Check | Domain A (7:45-10:00 AM): **REVISION C:** Write your personal \"10-step SD framework\" in your own words",
@@ -1274,10 +1274,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Jan 23: `sd` 159–173 (orchestration vs choreogra...",
-    "date": "2027-01-23",
+    "taskName": "Mon Mar 29: `sd` 159–173 (orchestration vs choreogra...",
+    "date": "2027-03-29",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 15 — Jan 23–29 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
+    "week": "Week 15 — Mar 29 – Apr 4 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
     "phaseRepos": "`sd` 159–173 (orchestration vs choreography, transactional outbox, CDC, search, object storage, content delivery, rate limiting, distributed RL)",
     "dsaTrack": "Striver Step 15 Topo: Detect Cycle Directed, Topo Sort — BFS (Kahn's) + DFS",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 Topo: Detect Cycle Directed, Topo Sort — BFS (Kahn's) + DFS | Domain A (7:45-10:00 AM): `sd` 159–173 (orchestration vs choreography, transactional outbox, CDC, search, object storage, content delivery, rate limiting, distributed RL)",
@@ -1287,10 +1287,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Jan 24: `sd` 189–201 (availability, reliability,...",
-    "date": "2027-01-24",
+    "taskName": "Tue Mar 30: `sd` 189–201 (availability, reliability,...",
+    "date": "2027-03-30",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 15 — Jan 23–29 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
+    "week": "Week 15 — Mar 29 – Apr 4 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
     "phaseRepos": "`sd` 189–201 (availability, reliability, fault domains, redundancy, SPOF, multi-AZ, multi-region, DR, backups, capacity planning — finish ✅)",
     "dsaTrack": "Striver Step 15 Topo: Course Schedule I & II, Find Eventual Safe States",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 Topo: Course Schedule I & II, Find Eventual Safe States | Domain A (7:45-10:00 AM): `sd` 189–201 (availability, reliability, fault domains, redundancy, SPOF, multi-AZ, multi-region, DR, backups, capacity planning — finish ✅)",
@@ -1300,10 +1300,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Jan 25: SD deep design: Chat System (phases 153–...",
-    "date": "2027-01-25",
+    "taskName": "Wed Mar 31: SD deep design: Chat System (phases 153–...",
+    "date": "2027-03-31",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 15 — Jan 23–29 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
+    "week": "Week 15 — Mar 29 – Apr 4 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
     "phaseRepos": "SD deep design: Chat System (phases 153–154) — verbal walkthrough 60 min",
     "dsaTrack": "Striver Step 15 Topo: Alien Dictionary, Prerequisite Tasks",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 Topo: Alien Dictionary, Prerequisite Tasks | Domain A (7:45-10:00 AM): SD deep design: Chat System (phases 153–154) — verbal walkthrough 60 min",
@@ -1313,10 +1313,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Jan 26: SD deep design: News Feed / Twitter Time...",
-    "date": "2027-01-26",
+    "taskName": "Thu Apr 1: SD deep design: News Feed / Twitter Time...",
+    "date": "2027-04-01",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 15 — Jan 23–29 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
+    "week": "Week 15 — Mar 29 – Apr 4 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
     "phaseRepos": "SD deep design: News Feed / Twitter Timeline (phases 156–158)",
     "dsaTrack": "Striver Step 15 Shortest Path: Dijkstra, Bellman-Ford, Floyd-Warshall",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 Shortest Path: Dijkstra, Bellman-Ford, Floyd-Warshall | Domain A (7:45-10:00 AM): SD deep design: News Feed / Twitter Timeline (phases 156–158)",
@@ -1326,10 +1326,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Jan 27: SD deep design: YouTube / Netflix (phase...",
-    "date": "2027-01-27",
+    "taskName": "Fri Apr 2: SD deep design: YouTube / Netflix (phase...",
+    "date": "2027-04-02",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 15 — Jan 23–29 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
+    "week": "Week 15 — Mar 29 – Apr 4 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
     "phaseRepos": "SD deep design: YouTube / Netflix (phases 159–160)",
     "dsaTrack": "Striver Step 15 SP: Network Delay Time, Cheapest Flights Within K Stops",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 SP: Network Delay Time, Cheapest Flights Within K Stops | Domain A (7:45-10:00 AM): SD deep design: YouTube / Netflix (phases 159–160)",
@@ -1339,10 +1339,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Jan 28: **REVISION A:** Draw Chat System archite...",
-    "date": "2027-01-28",
+    "taskName": "Sat Apr 3: **REVISION A:** Draw Chat System archite...",
+    "date": "2027-04-03",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 15 — Jan 23–29 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
+    "week": "Week 15 — Mar 29 – Apr 4 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
     "phaseRepos": "**REVISION A:** Draw Chat System architecture from memory, identify every trade-off",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Draw Chat System architecture from memory, identify every trade-off",
@@ -1352,10 +1352,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Jan 29: **REVISION C:** Explain Raft consensus t...",
-    "date": "2027-01-29",
+    "taskName": "Sun Apr 4: **REVISION C:** Explain Raft consensus t...",
+    "date": "2027-04-04",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 15 — Jan 23–29 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
+    "week": "Week 15 — Mar 29 – Apr 4 | SD Distributed Systems + Resilience + Striver Step 15 Topo",
     "phaseRepos": "**REVISION C:** Explain Raft consensus to yourself verbally (no notes, 5 min)",
     "dsaTrack": "Striver Step 15 SP: Path with Minimum Effort, Min Operations to Make Network Connected",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 SP: Path with Minimum Effort, Min Operations to Make Network Connected | Domain A (7:45-10:00 AM): **REVISION C:** Explain Raft consensus to yourself verbally (no notes, 5 min)",
@@ -1365,10 +1365,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Jan 30: SD deep design: Dropbox / Cloud Storage ...",
-    "date": "2027-01-30",
+    "taskName": "Mon Apr 5: SD deep design: Dropbox / Cloud Storage ...",
+    "date": "2027-04-05",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 16 — Feb 1 – Feb 7 | SD Real Systems Part 1 + Striver Step 15 MST",
+    "week": "Week 16 — Apr 5–11 | SD Real Systems Part 1 + Striver Step 15 MST",
     "phaseRepos": "SD deep design: Dropbox / Cloud Storage (phase 161)",
     "dsaTrack": "Striver Step 15 MST: Prim's, Kruskal's, Min Spanning Tree",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 MST: Prim's, Kruskal's, Min Spanning Tree | Domain A (7:45-10:00 AM): SD deep design: Dropbox / Cloud Storage (phase 161)",
@@ -1378,10 +1378,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Jan 31: SD deep design: Uber / Ride Sharing (pha...",
-    "date": "2027-01-31",
+    "taskName": "Tue Apr 6: SD deep design: Uber / Ride Sharing (pha...",
+    "date": "2027-04-06",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 16 — Feb 1 – Feb 7 | SD Real Systems Part 1 + Striver Step 15 MST",
+    "week": "Week 16 — Apr 5–11 | SD Real Systems Part 1 + Striver Step 15 MST",
     "phaseRepos": "SD deep design: Uber / Ride Sharing (phase 164)",
     "dsaTrack": "Striver Step 15 DSU: Disjoint Set Union (by rank + path compression)",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 DSU: Disjoint Set Union (by rank + path compression) | Domain A (7:45-10:00 AM): SD deep design: Uber / Ride Sharing (phase 164)",
@@ -1391,10 +1391,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Feb 01: SD deep design: Search Autocomplete (pha...",
-    "date": "2027-02-01",
+    "taskName": "Wed Apr 7: SD deep design: Search Autocomplete (pha...",
+    "date": "2027-04-07",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 16 — Feb 1 – Feb 7 | SD Real Systems Part 1 + Striver Step 15 MST",
+    "week": "Week 16 — Apr 5–11 | SD Real Systems Part 1 + Striver Step 15 MST",
     "phaseRepos": "SD deep design: Search Autocomplete (phase 162)",
     "dsaTrack": "Striver Step 15 DSU: Number of Provinces, Accounts Merge, Satisfiability of Equations",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 DSU: Number of Provinces, Accounts Merge, Satisfiability of Equations | Domain A (7:45-10:00 AM): SD deep design: Search Autocomplete (phase 162)",
@@ -1404,10 +1404,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Feb 02: SD deep design: Payment / Wallet / Ledge...",
-    "date": "2027-02-02",
+    "taskName": "Thu Apr 8: SD deep design: Payment / Wallet / Ledge...",
+    "date": "2027-04-08",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 16 — Feb 1 – Feb 7 | SD Real Systems Part 1 + Striver Step 15 MST",
+    "week": "Week 16 — Apr 5–11 | SD Real Systems Part 1 + Striver Step 15 MST",
     "phaseRepos": "SD deep design: Payment / Wallet / Ledger (phases 169–171)",
     "dsaTrack": "Striver Step 15 DSU: Making a Large Island, Swim in Rising Water",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 DSU: Making a Large Island, Swim in Rising Water | Domain A (7:45-10:00 AM): SD deep design: Payment / Wallet / Ledger (phases 169–171)",
@@ -1417,10 +1417,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Feb 03: SD deep design: Ad Click Aggregation (ph...",
-    "date": "2027-02-03",
+    "taskName": "Fri Apr 9: SD deep design: Ad Click Aggregation (ph...",
+    "date": "2027-04-09",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 16 — Feb 1 – Feb 7 | SD Real Systems Part 1 + Striver Step 15 MST",
+    "week": "Week 16 — Apr 5–11 | SD Real Systems Part 1 + Striver Step 15 MST",
     "phaseRepos": "SD deep design: Ad Click Aggregation (phase 173)",
     "dsaTrack": "Striver Step 15 Hard: Bridges in Graph, Articulation Points",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 Hard: Bridges in Graph, Articulation Points | Domain A (7:45-10:00 AM): SD deep design: Ad Click Aggregation (phase 173)",
@@ -1430,10 +1430,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Feb 04: **REVISION A:** Draw Uber architecture f...",
-    "date": "2027-02-04",
+    "taskName": "Sat Apr 10: **REVISION A:** Draw Uber architecture f...",
+    "date": "2027-04-10",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 16 — Feb 1 – Feb 7 | SD Real Systems Part 1 + Striver Step 15 MST",
+    "week": "Week 16 — Apr 5–11 | SD Real Systems Part 1 + Striver Step 15 MST",
     "phaseRepos": "**REVISION A:** Draw Uber architecture from memory — geospatial, matching, pricing, state machine",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Draw Uber architecture from memory — geospatial, matching, pricing, state machine",
@@ -1443,10 +1443,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Feb 05: **REVISION C:** Explain Count-Min Sketch...",
-    "date": "2027-02-05",
+    "taskName": "Sun Apr 11: **REVISION C:** Explain Count-Min Sketch...",
+    "date": "2027-04-11",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 16 — Feb 1 – Feb 7 | SD Real Systems Part 1 + Striver Step 15 MST",
+    "week": "Week 16 — Apr 5–11 | SD Real Systems Part 1 + Striver Step 15 MST",
     "phaseRepos": "**REVISION C:** Explain Count-Min Sketch + HyperLogLog verbally — why they matter in SD",
     "dsaTrack": "Striver Step 15 Hard: SCC (Kosaraju's Algorithm)",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 Hard: SCC (Kosaraju's Algorithm) | Domain A (7:45-10:00 AM): **REVISION C:** Explain Count-Min Sketch + HyperLogLog verbally — why they matter in SD",
@@ -1456,10 +1456,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Feb 06: SD deep design: Distributed Job Schedule...",
-    "date": "2027-02-06",
+    "taskName": "Mon Apr 12: SD deep design: Distributed Job Schedule...",
+    "date": "2027-04-12",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 17 — Feb 6–Feb 12 | SD Real Systems Part 2 + Striver Step 15 Finish",
+    "week": "Week 17 — Apr 12–18 | SD Real Systems Part 2 + Striver Step 15 Finish",
     "phaseRepos": "SD deep design: Distributed Job Scheduler (phase 175)",
     "dsaTrack": "Striver Step 15: Number of Islands II (DSU), Most Stones Removed",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15: Number of Islands II (DSU), Most Stones Removed | Domain A (7:45-10:00 AM): SD deep design: Distributed Job Scheduler (phase 175)",
@@ -1469,10 +1469,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Feb 07: SD deep design: Distributed KV Store (ph...",
-    "date": "2027-02-07",
+    "taskName": "Tue Apr 13: SD deep design: Distributed KV Store (ph...",
+    "date": "2027-04-13",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 17 — Feb 6–Feb 12 | SD Real Systems Part 2 + Striver Step 15 Finish",
+    "week": "Week 17 — Apr 12–18 | SD Real Systems Part 2 + Striver Step 15 Finish",
     "phaseRepos": "SD deep design: Distributed KV Store (phase 179)",
     "dsaTrack": "Striver Step 15: Finish all remaining graph problems",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15: Finish all remaining graph problems | Domain A (7:45-10:00 AM): SD deep design: Distributed KV Store (phase 179)",
@@ -1482,10 +1482,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Feb 08: SD deep design: Stock Exchange CLOB (pha...",
-    "date": "2027-02-08",
+    "taskName": "Wed Apr 14: SD deep design: Stock Exchange CLOB (pha...",
+    "date": "2027-04-14",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 17 — Feb 6–Feb 12 | SD Real Systems Part 2 + Striver Step 15 Finish",
+    "week": "Week 17 — Apr 12–18 | SD Real Systems Part 2 + Striver Step 15 Finish",
     "phaseRepos": "SD deep design: Stock Exchange CLOB (phase 172)",
     "dsaTrack": "Striver Step 15 — All done ✅ Review all graph patterns sheet",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 15 — All done ✅ Review all graph patterns sheet | Domain A (7:45-10:00 AM): SD deep design: Stock Exchange CLOB (phase 172)",
@@ -1495,10 +1495,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Feb 09: SD interview simulations 1 & 2 (phases 1...",
-    "date": "2027-02-09",
+    "taskName": "Thu Apr 15: SD interview simulations 1 & 2 (phases 1...",
+    "date": "2027-04-15",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 17 — Feb 6–Feb 12 | SD Real Systems Part 2 + Striver Step 15 Finish",
+    "week": "Week 17 — Apr 12–18 | SD Real Systems Part 2 + Striver Step 15 Finish",
     "phaseRepos": "SD interview simulations 1 & 2 (phases 186–187) — full format",
     "dsaTrack": "Striver: Hard graph problem — Alien Dictionary revisit",
     "morningSession": "DSA (6:00-7:30 AM): Striver: Hard graph problem — Alien Dictionary revisit | Domain A (7:45-10:00 AM): SD interview simulations 1 & 2 (phases 186–187) — full format",
@@ -1508,10 +1508,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Feb 10: Refine personal SD playbook — add learni...",
-    "date": "2027-02-10",
+    "taskName": "Fri Apr 16: Refine personal SD playbook — add learni...",
+    "date": "2027-04-16",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 17 — Feb 6–Feb 12 | SD Real Systems Part 2 + Striver Step 15 Finish",
+    "week": "Week 17 — Apr 12–18 | SD Real Systems Part 2 + Striver Step 15 Finish",
     "phaseRepos": "Refine personal SD playbook — add learnings from all 4 mocks so far",
     "dsaTrack": "Striver: Company-tagged hard problem",
     "morningSession": "DSA (6:00-7:30 AM): Striver: Company-tagged hard problem | Domain A (7:45-10:00 AM): Refine personal SD playbook — add learnings from all 4 mocks so far",
@@ -1521,10 +1521,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Feb 11: **REVISION A:** SD capstones 191–196 (UR...",
-    "date": "2027-02-11",
+    "taskName": "Sat Apr 17: **REVISION A:** SD capstones 191–196 (UR...",
+    "date": "2027-04-17",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 17 — Feb 6–Feb 12 | SD Real Systems Part 2 + Striver Step 15 Finish",
+    "week": "Week 17 — Apr 12–18 | SD Real Systems Part 2 + Striver Step 15 Finish",
     "phaseRepos": "**REVISION A:** SD capstones 191–196 (URL shortener, event-driven order platform, real-time chat, distributed cache, distributed queue, tiny KV store)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** SD capstones 191–196 (URL shortener, event-driven order platform, real-time chat, distributed cache, distributed queue, tiny KV store)",
@@ -1534,10 +1534,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Feb 12: **REVISION C:** SD capstones 197–200 (so...",
-    "date": "2027-02-12",
+    "taskName": "Sun Apr 18: **REVISION C:** SD capstones 197–200 (so...",
+    "date": "2027-04-18",
     "sprint": "🔶 Sprint 4 — System Design: Foundations",
-    "week": "Week 17 — Feb 6–Feb 12 | SD Real Systems Part 2 + Striver Step 15 Finish",
+    "week": "Week 17 — Apr 12–18 | SD Real Systems Part 2 + Striver Step 15 Finish",
     "phaseRepos": "**REVISION C:** SD capstones 197–200 (social feed, failure day, architecture review, final design challenge)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION C:** SD capstones 197–200 (social feed, failure day, architecture review, final design challenge)",
@@ -1547,10 +1547,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Feb 13: `k8s` 01–22 (why K8s, desired state, rec...",
-    "date": "2027-02-13",
+    "taskName": "Mon Apr 19: `k8s` 01–22 (why K8s, desired state, rec...",
+    "date": "2027-04-19",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 18 — Feb 13–19 | K8s + Striver Step 16 DP 1D + 2D",
+    "week": "Week 18 — Apr 19–25 | K8s + Striver Step 16 DP 1D + 2D",
     "phaseRepos": "`k8s` 01–22 (why K8s, desired state, reconciliation, API server, etcd, pods, nodes, scheduling, requests/limits)",
     "dsaTrack": "Striver Step 16: Climbing Stairs, Frog Jump, Frog Jump K distances, Ninja's Training",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16: Climbing Stairs, Frog Jump, Frog Jump K distances, Ninja's Training | Domain A (7:45-10:00 AM): `k8s` 01–22 (why K8s, desired state, reconciliation, API server, etcd, pods, nodes, scheduling, requests/limits)",
@@ -1560,10 +1560,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Feb 14: `k8s` 45–66 (Services, ClusterIP, DNS, N...",
-    "date": "2027-02-14",
+    "taskName": "Tue Apr 20: `k8s` 45–66 (Services, ClusterIP, DNS, N...",
+    "date": "2027-04-20",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 18 — Feb 13–19 | K8s + Striver Step 16 DP 1D + 2D",
+    "week": "Week 18 — Apr 19–25 | K8s + Striver Step 16 DP 1D + 2D",
     "phaseRepos": "`k8s` 45–66 (Services, ClusterIP, DNS, NodePort, LoadBalancer, Ingress, CNI, ConfigMap, Secrets, Volumes, PVs, StatefulSets)",
     "dsaTrack": "Striver Step 16 1D: House Robber I & II, Maximum Alternating Subsequence Sum",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 1D: House Robber I & II, Maximum Alternating Subsequence Sum | Domain A (7:45-10:00 AM): `k8s` 45–66 (Services, ClusterIP, DNS, NodePort, LoadBalancer, Ingress, CNI, ConfigMap, Secrets, Volumes, PVs, StatefulSets)",
@@ -1573,10 +1573,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Feb 15: `k8s` 81–100 (NetworkPolicy, scheduling ...",
-    "date": "2027-02-15",
+    "taskName": "Wed Apr 21: `k8s` 81–100 (NetworkPolicy, scheduling ...",
+    "date": "2027-04-21",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 18 — Feb 13–19 | K8s + Striver Step 16 DP 1D + 2D",
+    "week": "Week 18 — Apr 19–25 | K8s + Striver Step 16 DP 1D + 2D",
     "phaseRepos": "`k8s` 81–100 (NetworkPolicy, scheduling constraints, taints/tolerations, topology spread, PDB, HPA, VPA, canary, graceful shutdown)",
     "dsaTrack": "Striver Step 16 2D: Unique Paths I & II, Minimum Path Sum, Triangle",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 2D: Unique Paths I & II, Minimum Path Sum, Triangle | Domain A (7:45-10:00 AM): `k8s` 81–100 (NetworkPolicy, scheduling constraints, taints/tolerations, topology spread, PDB, HPA, VPA, canary, graceful shutdown)",
@@ -1586,10 +1586,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Feb 16: SD verbal: \"Design a microservices platf...",
-    "date": "2027-02-16",
+    "taskName": "Thu Apr 22: SD verbal: \"Design a microservices platf...",
+    "date": "2027-04-22",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 18 — Feb 13–19 | K8s + Striver Step 16 DP 1D + 2D",
+    "week": "Week 18 — Apr 19–25 | K8s + Striver Step 16 DP 1D + 2D",
     "phaseRepos": "SD verbal: \"Design a microservices platform on K8s + AWS EKS\"",
     "dsaTrack": "Striver Step 16 2D: Minimum Falling Path Sum, Cherry Pickup II",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 2D: Minimum Falling Path Sum, Cherry Pickup II | Domain A (7:45-10:00 AM): SD verbal: \"Design a microservices platform on K8s + AWS EKS\"",
@@ -1599,10 +1599,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Feb 17: `cicd` 01–15 (CI from first principles, ...",
-    "date": "2027-02-17",
+    "taskName": "Fri Apr 23: `cicd` 01–15 (CI from first principles, ...",
+    "date": "2027-04-23",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 18 — Feb 13–19 | K8s + Striver Step 16 DP 1D + 2D",
+    "week": "Week 18 — Apr 19–25 | K8s + Striver Step 16 DP 1D + 2D",
     "phaseRepos": "`cicd` 01–15 (CI from first principles, testing pipelines, caching, dependency management)",
     "dsaTrack": "Striver Step 16 Subsequences: Subset Sum, Partition Equal Subset Sum, Count Subsets with Sum K",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 Subsequences: Subset Sum, Partition Equal Subset Sum, Count Subsets with Sum K | Domain A (7:45-10:00 AM): `cicd` 01–15 (CI from first principles, testing pipelines, caching, dependency management)",
@@ -1612,10 +1612,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Feb 18: **REVISION A:** K8s deep drill — draw th...",
-    "date": "2027-02-18",
+    "taskName": "Sat Apr 24: **REVISION A:** K8s deep drill — draw th...",
+    "date": "2027-04-24",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 18 — Feb 13–19 | K8s + Striver Step 16 DP 1D + 2D",
+    "week": "Week 18 — Apr 19–25 | K8s + Striver Step 16 DP 1D + 2D",
     "phaseRepos": "**REVISION A:** K8s deep drill — draw the full path of a request from browser → pod",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** K8s deep drill — draw the full path of a request from browser → pod",
@@ -1625,10 +1625,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Feb 19: **REVISION C:** Verbal: \"Explain how K8s...",
-    "date": "2027-02-19",
+    "taskName": "Sun Apr 25: **REVISION C:** Verbal: \"Explain how K8s...",
+    "date": "2027-04-25",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 18 — Feb 13–19 | K8s + Striver Step 16 DP 1D + 2D",
+    "week": "Week 18 — Apr 19–25 | K8s + Striver Step 16 DP 1D + 2D",
     "phaseRepos": "**REVISION C:** Verbal: \"Explain how K8s scheduler works — step by step\" (5 min, no notes)",
     "dsaTrack": "Striver Step 16 Subsequences: Partition Min Difference, Count Partitions",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 Subsequences: Partition Min Difference, Count Partitions | Domain A (7:45-10:00 AM): **REVISION C:** Verbal: \"Explain how K8s scheduler works — step by step\" (5 min, no notes)",
@@ -1638,10 +1638,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Feb 20: `es` 01–22 (why search engines, inverted...",
-    "date": "2027-02-20",
+    "taskName": "Mon Apr 26: `es` 01–22 (why search engines, inverted...",
+    "date": "2027-04-26",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 19 — Feb 21–27 | Elasticsearch + Striver Step 16 DP Strings + LIS",
+    "week": "Week 19 — Apr 26 – May 2 | Elasticsearch + Striver Step 16 DP Strings + LIS",
     "phaseRepos": "`es` 01–22 (why search engines, inverted index, tokenization, BM25, ES architecture: sharding/replication/routing)",
     "dsaTrack": "Striver Step 16 Strings: LCS, Print LCS, Longest Common Substring",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 Strings: LCS, Print LCS, Longest Common Substring | Domain A (7:45-10:00 AM): `es` 01–22 (why search engines, inverted index, tokenization, BM25, ES architecture: sharding/replication/routing)",
@@ -1651,10 +1651,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Feb 21: `es` 45–66 (performance: bulk indexing, ...",
-    "date": "2027-02-21",
+    "taskName": "Tue Apr 27: `es` 45–66 (performance: bulk indexing, ...",
+    "date": "2027-04-27",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 19 — Feb 21–27 | Elasticsearch + Striver Step 16 DP Strings + LIS",
+    "week": "Week 19 — Apr 26 – May 2 | Elasticsearch + Striver Step 16 DP Strings + LIS",
     "phaseRepos": "`es` 45–66 (performance: bulk indexing, refresh intervals, segment merging, ILM, cross-cluster search)",
     "dsaTrack": "Striver Step 16 Strings: Edit Distance, Wildcard Matching, Regular Expression Matching",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 Strings: Edit Distance, Wildcard Matching, Regular Expression Matching | Domain A (7:45-10:00 AM): `es` 45–66 (performance: bulk indexing, refresh intervals, segment merging, ILM, cross-cluster search)",
@@ -1664,10 +1664,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Feb 22: Integration: \"Design a search system usi...",
-    "date": "2027-02-22",
+    "taskName": "Wed Apr 28: Integration: \"Design a search system usi...",
+    "date": "2027-04-28",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 19 — Feb 21–27 | Elasticsearch + Striver Step 16 DP Strings + LIS",
+    "week": "Week 19 — Apr 26 – May 2 | Elasticsearch + Striver Step 16 DP Strings + LIS",
     "phaseRepos": "Integration: \"Design a search system using ES + Kafka + Redis\" verbal",
     "dsaTrack": "Striver Step 16 Strings: Distinct Subsequences, Shortest Common Supersequence",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 Strings: Distinct Subsequences, Shortest Common Supersequence | Domain A (7:45-10:00 AM): Integration: \"Design a search system using ES + Kafka + Redis\" verbal",
@@ -1677,10 +1677,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Feb 23: SD verbal: \"Design a system you've actua...",
-    "date": "2027-02-23",
+    "taskName": "Thu Apr 29: SD verbal: \"Design a system you've actua...",
+    "date": "2027-04-29",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 19 — Feb 21–27 | Elasticsearch + Striver Step 16 DP Strings + LIS",
+    "week": "Week 19 — Apr 26 – May 2 | Elasticsearch + Striver Step 16 DP Strings + LIS",
     "phaseRepos": "SD verbal: \"Design a system you've actually built at work\" (use real experience)",
     "dsaTrack": "Striver Step 16 LIS: LIS (patience sorting), Print LIS, Largest Divisible Subset",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 LIS: LIS (patience sorting), Print LIS, Largest Divisible Subset | Domain A (7:45-10:00 AM): SD verbal: \"Design a system you've actually built at work\" (use real experience)",
@@ -1690,10 +1690,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Feb 24: SD broken architecture challenges (phase...",
-    "date": "2027-02-24",
+    "taskName": "Fri Apr 30: SD broken architecture challenges (phase...",
+    "date": "2027-04-30",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 19 — Feb 21–27 | Elasticsearch + Striver Step 16 DP Strings + LIS",
+    "week": "Week 19 — Apr 26 – May 2 | Elasticsearch + Striver Step 16 DP Strings + LIS",
     "phaseRepos": "SD broken architecture challenges (phases 182–184) + tradeoff challenges (183)",
     "dsaTrack": "Striver Step 16 LIS: Video Stitching, Max Length of Pair Chain, Number of LIS",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 LIS: Video Stitching, Max Length of Pair Chain, Number of LIS | Domain A (7:45-10:00 AM): SD broken architecture challenges (phases 182–184) + tradeoff challenges (183)",
@@ -1703,10 +1703,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Feb 25: **REVISION A:** Draw Elasticsearch archi...",
-    "date": "2027-02-25",
+    "taskName": "Sat May 1: **REVISION A:** Draw Elasticsearch archi...",
+    "date": "2027-05-01",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 19 — Feb 21–27 | Elasticsearch + Striver Step 16 DP Strings + LIS",
+    "week": "Week 19 — Apr 26 – May 2 | Elasticsearch + Striver Step 16 DP Strings + LIS",
     "phaseRepos": "**REVISION A:** Draw Elasticsearch architecture from memory — sharding, replication, routing, query lifecycle",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Draw Elasticsearch architecture from memory — sharding, replication, routing, query lifecycle",
@@ -1716,10 +1716,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Feb 26: **REVISION C:** Hybrid search: re-read 3...",
-    "date": "2027-02-26",
+    "taskName": "Sun May 2: **REVISION C:** Hybrid search: re-read 3...",
+    "date": "2027-05-02",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 19 — Feb 21–27 | Elasticsearch + Striver Step 16 DP Strings + LIS",
+    "week": "Week 19 — Apr 26 – May 2 | Elasticsearch + Striver Step 16 DP Strings + LIS",
     "phaseRepos": "**REVISION C:** Hybrid search: re-read 30-min article on keyword + vector search integration",
     "dsaTrack": "Striver Step 16 LIS: All remaining",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 LIS: All remaining | Domain A (7:45-10:00 AM): **REVISION C:** Hybrid search: re-read 30-min article on keyword + vector search integration",
@@ -1729,10 +1729,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Feb 27: Infra integration review — Docker + K8s ...",
-    "date": "2027-02-27",
+    "taskName": "Mon May 3: Infra integration review — Docker + K8s ...",
+    "date": "2027-05-03",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 20 — Mar 2 – Mar 8 | Infra Review + Striver Step 16 DP Stocks + Partition",
+    "week": "Week 20 — May 3–9 | Infra Review + Striver Step 16 DP Stocks + Partition",
     "phaseRepos": "Infra integration review — Docker + K8s + CI/CD + ES: how they all connect in a real system",
     "dsaTrack": "Striver Step 16 Stocks: Buy & Sell I, II, III, IV",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 Stocks: Buy & Sell I, II, III, IV | Domain A (7:45-10:00 AM): Infra integration review — Docker + K8s + CI/CD + ES: how they all connect in a real system",
@@ -1742,10 +1742,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Feb 28: SD simulations 3 & 4 (phases 188–189) — ...",
-    "date": "2027-02-28",
+    "taskName": "Tue May 4: SD simulations 3 & 4 (phases 188–189) — ...",
+    "date": "2027-05-04",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 20 — Mar 2 – Mar 8 | Infra Review + Striver Step 16 DP Stocks + Partition",
+    "week": "Week 20 — May 3–9 | Infra Review + Striver Step 16 DP Stocks + Partition",
     "phaseRepos": "SD simulations 3 & 4 (phases 188–189) — full format timed",
     "dsaTrack": "Striver Step 16 Stocks: With Cooldown, With Transaction Fee",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 Stocks: With Cooldown, With Transaction Fee | Domain A (7:45-10:00 AM): SD simulations 3 & 4 (phases 188–189) — full format timed",
@@ -1755,10 +1755,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Mar 01: SD final design challenge (phase 200) — ...",
-    "date": "2027-03-01",
+    "taskName": "Wed May 5: SD final design challenge (phase 200) — ...",
+    "date": "2027-05-05",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 20 — Mar 2 – Mar 8 | Infra Review + Striver Step 16 DP Stocks + Partition",
+    "week": "Week 20 — May 3–9 | Infra Review + Striver Step 16 DP Stocks + Partition",
     "phaseRepos": "SD final design challenge (phase 200) — 60 min",
     "dsaTrack": "Striver Step 16 Partition DP: Matrix Chain Multiplication, Min Cost to Cut a Stick",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 Partition DP: Matrix Chain Multiplication, Min Cost to Cut a Stick | Domain A (7:45-10:00 AM): SD final design challenge (phase 200) — 60 min",
@@ -1768,10 +1768,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Mar 02: Company-specific SD: \"Design Google Maps...",
-    "date": "2027-03-02",
+    "taskName": "Thu May 6: Company-specific SD: \"Design Google Maps...",
+    "date": "2027-05-06",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 20 — Mar 2 – Mar 8 | Infra Review + Striver Step 16 DP Stocks + Partition",
+    "week": "Week 20 — May 3–9 | Infra Review + Striver Step 16 DP Stocks + Partition",
     "phaseRepos": "Company-specific SD: \"Design Google Maps routing\" (covers graphs, geospatial, real-time updates)",
     "dsaTrack": "Striver Step 16 Partition DP: Burst Balloons, Palindrome Partitioning II",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 Partition DP: Burst Balloons, Palindrome Partitioning II | Domain A (7:45-10:00 AM): Company-specific SD: \"Design Google Maps routing\" (covers graphs, geospatial, real-time updates)",
@@ -1781,10 +1781,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Mar 03: Company-specific SD: \"Design Facebook's ...",
-    "date": "2027-03-03",
+    "taskName": "Fri May 7: Company-specific SD: \"Design Facebook's ...",
+    "date": "2027-05-07",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 20 — Mar 2 – Mar 8 | Infra Review + Striver Step 16 DP Stocks + Partition",
+    "week": "Week 20 — May 3–9 | Infra Review + Striver Step 16 DP Stocks + Partition",
     "phaseRepos": "Company-specific SD: \"Design Facebook's News Feed at Meta scale\"",
     "dsaTrack": "Striver Step 16 DP Squares: Count Square Submatrices, Maximal Rectangle",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16 DP Squares: Count Square Submatrices, Maximal Rectangle | Domain A (7:45-10:00 AM): Company-specific SD: \"Design Facebook's News Feed at Meta scale\"",
@@ -1794,10 +1794,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Mar 04: **REVISION A:** Re-draw your personal SD...",
-    "date": "2027-03-04",
+    "taskName": "Sat May 8: **REVISION A:** Re-draw your personal SD...",
+    "date": "2027-05-08",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 20 — Mar 2 – Mar 8 | Infra Review + Striver Step 16 DP Stocks + Partition",
+    "week": "Week 20 — May 3–9 | Infra Review + Striver Step 16 DP Stocks + Partition",
     "phaseRepos": "**REVISION A:** Re-draw your personal SD framework — update it with learnings from all 6 mocks",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Re-draw your personal SD framework — update it with learnings from all 6 mocks",
@@ -1807,10 +1807,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Mar 05: **REVISION C:** Sprint 5 weak-spot drill...",
-    "date": "2027-03-05",
+    "taskName": "Sun May 9: **REVISION C:** Sprint 5 weak-spot drill...",
+    "date": "2027-05-09",
     "sprint": "🔶 Sprint 5 — SD Interview Mode + Infrastructure",
-    "week": "Week 20 — Mar 2 – Mar 8 | Infra Review + Striver Step 16 DP Stocks + Partition",
+    "week": "Week 20 — May 3–9 | Infra Review + Striver Step 16 DP Stocks + Partition",
     "phaseRepos": "**REVISION C:** Sprint 5 weak-spot drill (which SD topic do you fumble most — re-study it)",
     "dsaTrack": "Striver Step 16: Finish all remaining DP patterns",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 16: Finish all remaining DP patterns | Domain A (7:45-10:00 AM): **REVISION C:** Sprint 5 weak-spot drill (which SD topic do you fumble most — re-study it)",
@@ -1820,10 +1820,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Mar 06: `nosql` 01–40 (why NoSQL, access pattern...",
-    "date": "2027-03-06",
+    "taskName": "Mon May 10: `nosql` 01–40 (why NoSQL, access pattern...",
+    "date": "2027-05-10",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 21 — Mar 7–13 | NoSQL Deep-Dive + Striver Step 17 Tries",
+    "week": "Week 21 — May 10–16 | NoSQL Deep-Dive + Striver Step 17 Tries",
     "phaseRepos": "`nosql` 01–40 (why NoSQL, access patterns first, document model, MongoDB: queries, aggregation pipeline, indexing)",
     "dsaTrack": "Striver Step 17: Implement Trie I, Implement Trie II",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 17: Implement Trie I, Implement Trie II | Domain A (7:45-10:00 AM): `nosql` 01–40 (why NoSQL, access patterns first, document model, MongoDB: queries, aggregation pipeline, indexing)",
@@ -1833,10 +1833,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Mar 07: `nosql` 81–120 (Cassandra: compaction, t...",
-    "date": "2027-03-07",
+    "taskName": "Tue May 11: `nosql` 81–120 (Cassandra: compaction, t...",
+    "date": "2027-05-11",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 21 — Mar 7–13 | NoSQL Deep-Dive + Striver Step 17 Tries",
+    "week": "Week 21 — May 10–16 | NoSQL Deep-Dive + Striver Step 17 Tries",
     "phaseRepos": "`nosql` 81–120 (Cassandra: compaction, tombstones, anti-patterns; DynamoDB: partition key, sort key, GSI, LSI)",
     "dsaTrack": "Striver Step 17: Complete String, Count Distinct Substrings",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 17: Complete String, Count Distinct Substrings | Domain A (7:45-10:00 AM): `nosql` 81–120 (Cassandra: compaction, tombstones, anti-patterns; DynamoDB: partition key, sort key, GSI, LSI)",
@@ -1846,10 +1846,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Mar 08: `nosql` 161–200 (time series, InfluxDB, ...",
-    "date": "2027-03-08",
+    "taskName": "Wed May 12: `nosql` 161–200 (time series, InfluxDB, ...",
+    "date": "2027-05-12",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 21 — Mar 7–13 | NoSQL Deep-Dive + Striver Step 17 Tries",
+    "week": "Week 21 — May 10–16 | NoSQL Deep-Dive + Striver Step 17 Tries",
     "phaseRepos": "`nosql` 161–200 (time series, InfluxDB, vector DBs, pgvector, search vs NoSQL, choosing the right DB)",
     "dsaTrack": "Striver Step 17: Max XOR of Two Numbers in Array, Max XOR with Element from Array",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 17: Max XOR of Two Numbers in Array, Max XOR with Element from Array | Domain A (7:45-10:00 AM): `nosql` 161–200 (time series, InfluxDB, vector DBs, pgvector, search vs NoSQL, choosing the right DB)",
@@ -1859,10 +1859,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Mar 09: Verbal: \"When would you use Cassandra vs...",
-    "date": "2027-03-09",
+    "taskName": "Thu May 13: Verbal: \"When would you use Cassandra vs...",
+    "date": "2027-05-13",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 21 — Mar 7–13 | NoSQL Deep-Dive + Striver Step 17 Tries",
+    "week": "Week 21 — May 10–16 | NoSQL Deep-Dive + Striver Step 17 Tries",
     "phaseRepos": "Verbal: \"When would you use Cassandra vs DynamoDB vs MongoDB?\" — full trade-off answer",
     "dsaTrack": "Striver Step 17: All done ✅ — review Trie problems sheet",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 17: All done ✅ — review Trie problems sheet | Domain A (7:45-10:00 AM): Verbal: \"When would you use Cassandra vs DynamoDB vs MongoDB?\" — full trade-off answer",
@@ -1872,10 +1872,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Mar 10: `sre` 01–12 (production foundations, obs...",
-    "date": "2027-03-10",
+    "taskName": "Fri May 14: `sre` 01–12 (production foundations, obs...",
+    "date": "2027-05-14",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 21 — Mar 7–13 | NoSQL Deep-Dive + Striver Step 17 Tries",
+    "week": "Week 21 — May 10–16 | NoSQL Deep-Dive + Striver Step 17 Tries",
     "phaseRepos": "`sre` 01–12 (production foundations, observability, OpenTelemetry, Prometheus, alerting, Grafana dashboards)",
     "dsaTrack": "Striver Step 18: KMP Algorithm, Z-Algorithm",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 18: KMP Algorithm, Z-Algorithm | Domain A (7:45-10:00 AM): `sre` 01–12 (production foundations, observability, OpenTelemetry, Prometheus, alerting, Grafana dashboards)",
@@ -1885,10 +1885,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Mar 11: **REVISION A:** NoSQL cheat-sheet — draw...",
-    "date": "2027-03-11",
+    "taskName": "Sat May 15: **REVISION A:** NoSQL cheat-sheet — draw...",
+    "date": "2027-05-15",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 21 — Mar 7–13 | NoSQL Deep-Dive + Striver Step 17 Tries",
+    "week": "Week 21 — May 10–16 | NoSQL Deep-Dive + Striver Step 17 Tries",
     "phaseRepos": "**REVISION A:** NoSQL cheat-sheet — draw access pattern → DB choice decision tree",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** NoSQL cheat-sheet — draw access pattern → DB choice decision tree",
@@ -1898,10 +1898,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Mar 12: **REVISION C:** Verbal: \"How would you d...",
-    "date": "2027-03-12",
+    "taskName": "Sun May 16: **REVISION C:** Verbal: \"How would you d...",
+    "date": "2027-05-16",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 21 — Mar 7–13 | NoSQL Deep-Dive + Striver Step 17 Tries",
+    "week": "Week 21 — May 10–16 | NoSQL Deep-Dive + Striver Step 17 Tries",
     "phaseRepos": "**REVISION C:** Verbal: \"How would you design observability for a microservices system from scratch?\"",
     "dsaTrack": "Striver Step 18: Minimum Characters to Make String Palindrome, Shortest Palindrome",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 18: Minimum Characters to Make String Palindrome, Shortest Palindrome | Domain A (7:45-10:00 AM): **REVISION C:** Verbal: \"How would you design observability for a microservices system from scratch?\"",
@@ -1911,10 +1911,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Mar 13: `aws` 00–06 (cloud foundations, IAM deep...",
-    "date": "2027-03-13",
+    "taskName": "Mon May 17: `aws` 00–06 (cloud foundations, IAM deep...",
+    "date": "2027-05-17",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 22 — Mar 14–20 | AWS + AI Engineering + Striver Step 18",
+    "week": "Week 22 — May 17–23 | AWS + AI Engineering + Striver Step 18",
     "phaseRepos": "`aws` 00–06 (cloud foundations, IAM deep-dive, VPC, EC2, S3, RDS/Aurora, SQS/SNS/EventBridge)",
     "dsaTrack": "Striver Step 18: Count Occurrences of Pattern, Rabin-Karp, Interleaving Strings",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 18: Count Occurrences of Pattern, Rabin-Karp, Interleaving Strings | Domain A (7:45-10:00 AM): `aws` 00–06 (cloud foundations, IAM deep-dive, VPC, EC2, S3, RDS/Aurora, SQS/SNS/EventBridge)",
@@ -1924,10 +1924,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Mar 14: `ai-eng` 01–10 (math foundations, ML fun...",
-    "date": "2027-03-14",
+    "taskName": "Tue May 18: `ai-eng` 01–10 (math foundations, ML fun...",
+    "date": "2027-05-18",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 22 — Mar 14–20 | AWS + AI Engineering + Striver Step 18",
+    "week": "Week 22 — May 17–23 | AWS + AI Engineering + Striver Step 18",
     "phaseRepos": "`ai-eng` 01–10 (math foundations, ML fundamentals, deep learning, CV, NLP, transformers, LLMs, fine-tuning)",
     "dsaTrack": "Striver Step 18: Palindromic Substrings, Count Palindromic Substrings",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 18: Palindromic Substrings, Count Palindromic Substrings | Domain A (7:45-10:00 AM): `ai-eng` 01–10 (math foundations, ML fundamentals, deep learning, CV, NLP, transformers, LLMs, fine-tuning)",
@@ -1937,10 +1937,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Mar 15: `ai-sys` parts 01–10 (model execution, c...",
-    "date": "2027-03-15",
+    "taskName": "Wed May 19: `ai-sys` parts 01–10 (model execution, c...",
+    "date": "2027-05-19",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 22 — Mar 14–20 | AWS + AI Engineering + Striver Step 18",
+    "week": "Week 22 — May 17–23 | AWS + AI Engineering + Striver Step 18",
     "phaseRepos": "`ai-sys` parts 01–10 (model execution, compilers, GPU kernels, inference optimization, training, distributed training)",
     "dsaTrack": "Striver Step 18: Longest Palindromic Subsequence, Count Different Palindromic Subsequences",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 18: Longest Palindromic Subsequence, Count Different Palindromic Subsequences | Domain A (7:45-10:00 AM): `ai-sys` parts 01–10 (model execution, compilers, GPU kernels, inference optimization, training, distributed training)",
@@ -1950,10 +1950,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Mar 16: SD verbal: \"Design a system like ChatGPT...",
-    "date": "2027-03-16",
+    "taskName": "Thu May 20: SD verbal: \"Design a system like ChatGPT...",
+    "date": "2027-05-20",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 22 — Mar 14–20 | AWS + AI Engineering + Striver Step 18",
+    "week": "Week 22 — May 17–23 | AWS + AI Engineering + Striver Step 18",
     "phaseRepos": "SD verbal: \"Design a system like ChatGPT\" (LLM serving, RAG, vector search, token streaming, rate limiting)",
     "dsaTrack": "Striver Step 18: Finish remaining",
     "morningSession": "DSA (6:00-7:30 AM): Striver Step 18: Finish remaining | Domain A (7:45-10:00 AM): SD verbal: \"Design a system like ChatGPT\" (LLM serving, RAG, vector search, token streaming, rate limiting)",
@@ -1963,10 +1963,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Mar 17: SD verbal: \"Design a recommendation syst...",
-    "date": "2027-03-17",
+    "taskName": "Fri May 21: SD verbal: \"Design a recommendation syst...",
+    "date": "2027-05-21",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 22 — Mar 14–20 | AWS + AI Engineering + Striver Step 18",
+    "week": "Week 22 — May 17–23 | AWS + AI Engineering + Striver Step 18",
     "phaseRepos": "SD verbal: \"Design a recommendation system\" (collaborative filtering vs content-based, embedding store, serving)",
     "dsaTrack": "Striver: Company-tagged hard — Google set (2 problems)",
     "morningSession": "DSA (6:00-7:30 AM): Striver: Company-tagged hard — Google set (2 problems) | Domain A (7:45-10:00 AM): SD verbal: \"Design a recommendation system\" (collaborative filtering vs content-based, embedding store, serving)",
@@ -1976,10 +1976,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Mar 18: **REVISION A:** \"Design a RAG-based Docu...",
-    "date": "2027-03-18",
+    "taskName": "Sat May 22: **REVISION A:** \"Design a RAG-based Docu...",
+    "date": "2027-05-22",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 22 — Mar 14–20 | AWS + AI Engineering + Striver Step 18",
+    "week": "Week 22 — May 17–23 | AWS + AI Engineering + Striver Step 18",
     "phaseRepos": "**REVISION A:** \"Design a RAG-based Document Q&A system\" — draw full architecture",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** \"Design a RAG-based Document Q&A system\" — draw full architecture",
@@ -1989,10 +1989,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Mar 19: **REVISION C:** AWS architecture: draw a...",
-    "date": "2027-03-19",
+    "taskName": "Sun May 23: **REVISION C:** AWS architecture: draw a...",
+    "date": "2027-05-23",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 22 — Mar 14–20 | AWS + AI Engineering + Striver Step 18",
+    "week": "Week 22 — May 17–23 | AWS + AI Engineering + Striver Step 18",
     "phaseRepos": "**REVISION C:** AWS architecture: draw a production microservices system on AWS (EKS + RDS + S3 + CloudWatch + SQS)",
     "dsaTrack": "Striver: Company-tagged hard — Meta set (2 problems)",
     "morningSession": "DSA (6:00-7:30 AM): Striver: Company-tagged hard — Meta set (2 problems) | Domain A (7:45-10:00 AM): **REVISION C:** AWS architecture: draw a production microservices system on AWS (EKS + RDS + S3 + CloudWatch + SQS)",
@@ -2002,10 +2002,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Mar 20: `data-eng` 01–60 (what is DE, CSV/Parque...",
-    "date": "2027-03-20",
+    "taskName": "Sat May 29: `data-eng` 01–60 (what is DE, CSV/Parque...",
+    "date": "2027-05-29",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 23–24 — Mar 25 – Apr 7 | Data Engineering + Contest Mode + Final Differentiation",
+    "week": "Week 23–24 — May 29 – Jun 6 | Data Engineering + Contest Mode + Final Differentiation",
     "phaseRepos": "`data-eng` 01–60 (what is DE, CSV/Parquet, batch processing, ETL, Spark basics, data warehouses)",
     "dsaTrack": "Striver: Amazon tagged hard (2 problems)",
     "morningSession": "DSA (6:00-7:30 AM): Striver: Amazon tagged hard (2 problems) | Domain A (7:45-10:00 AM): `data-eng` 01–60 (what is DE, CSV/Parquet, batch processing, ETL, Spark basics, data warehouses)",
@@ -2015,10 +2015,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Mar 21: `data-eng` 121–201 (finish: data lakes, ...",
-    "date": "2027-03-21",
+    "taskName": "Sun May 30: `data-eng` 121–201 (finish: data lakes, ...",
+    "date": "2027-05-30",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 23–24 — Mar 25 – Apr 7 | Data Engineering + Contest Mode + Final Differentiation",
+    "week": "Week 23–24 — May 29 – Jun 6 | Data Engineering + Contest Mode + Final Differentiation",
     "phaseRepos": "`data-eng` 121–201 (finish: data lakes, Iceberg, Delta Lake, Airflow orchestration, ML pipelines, feature stores, capstones)",
     "dsaTrack": "Striver: Microsoft tagged hard (2 problems)",
     "morningSession": "DSA (6:00-7:30 AM): Striver: Microsoft tagged hard (2 problems) | Domain A (7:45-10:00 AM): `data-eng` 121–201 (finish: data lakes, Iceberg, Delta Lake, Airflow orchestration, ML pipelines, feature stores, capstones)",
@@ -2028,10 +2028,10 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Mar 22: Verbal: \"How would you design a real-tim...",
-    "date": "2027-03-22",
+    "taskName": "Mon May 31: Verbal: \"How would you design a real-tim...",
+    "date": "2027-05-31",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 23–24 — Mar 25 – Apr 7 | Data Engineering + Contest Mode + Final Differentiation",
+    "week": "Week 23–24 — May 29 – Jun 6 | Data Engineering + Contest Mode + Final Differentiation",
     "phaseRepos": "Verbal: \"How would you design a real-time analytics pipeline for an e-commerce platform?\"",
     "dsaTrack": "Striver: Stripe/Uber tagged hard (2 problems)",
     "morningSession": "DSA (6:00-7:30 AM): Striver: Stripe/Uber tagged hard (2 problems) | Domain A (7:45-10:00 AM): Verbal: \"How would you design a real-time analytics pipeline for an e-commerce platform?\"",
@@ -2041,10 +2041,10 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Mar 23: Differentiation summary: write \"5 techni...",
-    "date": "2027-03-23",
+    "taskName": "Tue Jun 1: Differentiation summary: write \"5 techni...",
+    "date": "2027-06-01",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 23–24 — Mar 25 – Apr 7 | Data Engineering + Contest Mode + Final Differentiation",
+    "week": "Week 23–24 — May 29 – Jun 6 | Data Engineering + Contest Mode + Final Differentiation",
     "phaseRepos": "Differentiation summary: write \"5 technical things I know that most SDE candidates don't\"",
     "dsaTrack": "Striver: 90-min contest simulation (2 med + 1 hard)",
     "morningSession": "DSA (6:00-7:30 AM): Striver: 90-min contest simulation (2 med + 1 hard) | Domain A (7:45-10:00 AM): Differentiation summary: write \"5 technical things I know that most SDE candidates don't\"",
@@ -2054,10 +2054,10 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Mar 24: `linux` deep revisit: eBPF/bpftrace, io_...",
-    "date": "2027-03-24",
+    "taskName": "Wed Jun 2: `linux` deep revisit: eBPF/bpftrace, io_...",
+    "date": "2027-06-02",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 23–24 — Mar 25 – Apr 7 | Data Engineering + Contest Mode + Final Differentiation",
+    "week": "Week 23–24 — May 29 – Jun 6 | Data Engineering + Contest Mode + Final Differentiation",
     "phaseRepos": "`linux` deep revisit: eBPF/bpftrace, io_uring concept (30-min reads each, modern production tools)",
     "dsaTrack": "Striver: 90-min contest simulation (2 med + 1 hard)",
     "morningSession": "DSA (6:00-7:30 AM): Striver: 90-min contest simulation (2 med + 1 hard) | Domain A (7:45-10:00 AM): `linux` deep revisit: eBPF/bpftrace, io_uring concept (30-min reads each, modern production tools)",
@@ -2067,10 +2067,10 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Mar 25: **REVISION A:** Full SD verbal — \"Design...",
-    "date": "2027-03-25",
+    "taskName": "Thu Jun 3: **REVISION A:** Full SD verbal — \"Design...",
+    "date": "2027-06-03",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 23–24 — Mar 25 – Apr 7 | Data Engineering + Contest Mode + Final Differentiation",
+    "week": "Week 23–24 — May 29 – Jun 6 | Data Engineering + Contest Mode + Final Differentiation",
     "phaseRepos": "**REVISION A:** Full SD verbal — \"Design a Data Pipeline for a streaming analytics platform\"",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Full SD verbal — \"Design a Data Pipeline for a streaming analytics platform\"",
@@ -2080,10 +2080,10 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Mar 26: **REVISION C:** Sprint 6 gap drill — 2 t...",
-    "date": "2027-03-26",
+    "taskName": "Fri Jun 4: **REVISION C:** Sprint 6 gap drill — 2 t...",
+    "date": "2027-06-04",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 23–24 — Mar 25 – Apr 7 | Data Engineering + Contest Mode + Final Differentiation",
+    "week": "Week 23–24 — May 29 – Jun 6 | Data Engineering + Contest Mode + Final Differentiation",
     "phaseRepos": "**REVISION C:** Sprint 6 gap drill — 2 topics you're weakest in",
     "dsaTrack": "Striver: 90-min contest (2 med + 1 hard)",
     "morningSession": "DSA (6:00-7:30 AM): Striver: 90-min contest (2 med + 1 hard) | Domain A (7:45-10:00 AM): **REVISION C:** Sprint 6 gap drill — 2 topics you're weakest in",
@@ -2093,10 +2093,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Mar 27: Full sprint review — all 6 sprints, what...",
-    "date": "2027-03-27",
+    "taskName": "Sat Jun 5: Full sprint review — all 6 sprints, what...",
+    "date": "2027-06-05",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 23–24 — Mar 25 – Apr 7 | Data Engineering + Contest Mode + Final Differentiation",
+    "week": "Week 23–24 — May 29 – Jun 6 | Data Engineering + Contest Mode + Final Differentiation",
     "phaseRepos": "Full sprint review — all 6 sprints, what's strong, what needs more work",
     "dsaTrack": "Striver: 90-min contest (2 med + 1 hard)",
     "morningSession": "DSA (6:00-7:30 AM): Striver: 90-min contest (2 med + 1 hard) | Domain A (7:45-10:00 AM): Full sprint review — all 6 sprints, what's strong, what needs more work",
@@ -2106,10 +2106,10 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Mar 28: **REVISION A:** Full 2-hr mock loop — DS...",
-    "date": "2027-03-28",
+    "taskName": "Sun Jun 6: **REVISION A:** Full 2-hr mock loop — DS...",
+    "date": "2027-06-06",
     "sprint": "🔶 Sprint 6 — Advanced / Differentiation Track",
-    "week": "Week 23–24 — Mar 25 – Apr 7 | Data Engineering + Contest Mode + Final Differentiation",
+    "week": "Week 23–24 — May 29 – Jun 6 | Data Engineering + Contest Mode + Final Differentiation",
     "phaseRepos": "**REVISION A:** Full 2-hr mock loop — DSA (45) + SD (60) + LLD (45)",
     "dsaTrack": "Step 1 & 2 Basics",
     "morningSession": "DSA (6:00-7:30 AM): Step 1 & 2 Basics | Domain A (7:45-10:00 AM): **REVISION A:** Full 2-hr mock loop — DSA (45) + SD (60) + LLD (45)",
@@ -2119,8 +2119,8 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Mar 29: `staff` 00–15 (what changes at staff lev...",
-    "date": "2027-03-29",
+    "taskName": "Mon Jun 7: `staff` 00–15 (what changes at staff lev...",
+    "date": "2027-06-07",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 25 — Technical Vision + Architecture Leadership",
     "phaseRepos": "`staff` 00–15 (what changes at staff level, output vs outcome, force multiplier, choosing problems, technical strategy)",
@@ -2132,8 +2132,8 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Mar 30: `staff` 31–45 (roadmaps as bets, depende...",
-    "date": "2027-03-30",
+    "taskName": "Tue Jun 8: `staff` 31–45 (roadmaps as bets, depende...",
+    "date": "2027-06-08",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 25 — Technical Vision + Architecture Leadership",
     "phaseRepos": "`staff` 31–45 (roadmaps as bets, dependency mapping, critical path, project shaping, thin slices, milestones)",
@@ -2145,8 +2145,8 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Mar 31: `staff` 46–60 (risk management, probabil...",
-    "date": "2027-03-31",
+    "taskName": "Wed Jun 9: `staff` 46–60 (risk management, probabil...",
+    "date": "2027-06-09",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 25 — Technical Vision + Architecture Leadership",
     "phaseRepos": "`staff` 46–60 (risk management, probability-impact, pre-mortems, retire risk early, stakeholder mapping, understanding incentives)",
@@ -2158,8 +2158,8 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Apr 01: `staff` 61–75 (influence without authori...",
-    "date": "2027-04-01",
+    "taskName": "Thu Jun 10: `staff` 61–75 (influence without authori...",
+    "date": "2027-06-10",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 25 — Technical Vision + Architecture Leadership",
     "phaseRepos": "`staff` 61–75 (influence without authority, building trust, dissecting disagreements, disagree-and-commit, escalation)",
@@ -2171,8 +2171,8 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Apr 02: `staff` 76–90 (meeting design, when not ...",
-    "date": "2027-04-02",
+    "taskName": "Fri Jun 11: `staff` 76–90 (meeting design, when not ...",
+    "date": "2027-06-11",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 25 — Technical Vision + Architecture Leadership",
     "phaseRepos": "`staff` 76–90 (meeting design, when not to meet, technical writing, executive summary, audience adaptation, RFC authoring)",
@@ -2184,8 +2184,8 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Apr 03: **REVISION A:** `staff` 91–100 (RFC fail...",
-    "date": "2027-04-03",
+    "taskName": "Sat Jun 12: **REVISION A:** `staff` 91–100 (RFC fail...",
+    "date": "2027-06-12",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 25 — Technical Vision + Architecture Leadership",
     "phaseRepos": "**REVISION A:** `staff` 91–100 (RFC failure modes, ADRs, status reporting, bad news early)",
@@ -2197,8 +2197,8 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Apr 04: **REVISION C:** Rewrite your weakest 2 S...",
-    "date": "2027-04-04",
+    "taskName": "Sun Jun 13: **REVISION C:** Rewrite your weakest 2 S...",
+    "date": "2027-06-13",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 25 — Technical Vision + Architecture Leadership",
     "phaseRepos": "**REVISION C:** Rewrite your weakest 2 STAR stories — tighten the impact statement",
@@ -2210,8 +2210,8 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Apr 05: `staff` 101–115 (product partnership, di...",
-    "date": "2027-04-05",
+    "taskName": "Mon Jun 14: `staff` 101–115 (product partnership, di...",
+    "date": "2027-06-14",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 26 — Execution, Mentoring, Incidents, Product",
     "phaseRepos": "`staff` 101–115 (product partnership, discovery, support as signal, analytics, funnel, retention, devex as product, build vs buy)",
@@ -2223,8 +2223,8 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Apr 06: `staff` 116–130 (platform vs product, st...",
-    "date": "2027-04-06",
+    "taskName": "Tue Jun 15: `staff` 116–130 (platform vs product, st...",
+    "date": "2027-06-15",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 26 — Execution, Mentoring, Incidents, Product",
     "phaseRepos": "`staff` 116–130 (platform vs product, standardization, paved roads, migration leadership, migration strategy, adoption, deprecation)",
@@ -2236,8 +2236,8 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Apr 07: `staff` 131–145 (execution, single owner...",
-    "date": "2027-04-07",
+    "taskName": "Wed Jun 16: `staff` 131–145 (execution, single owner...",
+    "date": "2027-06-16",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 26 — Execution, Mentoring, Incidents, Product",
     "phaseRepos": "`staff` 131–145 (execution, single ownership, delegation with context, context distribution, decision bottlenecks, guardrails)",
@@ -2249,8 +2249,8 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Apr 08: `staff` 146–160 (mentoring, sponsorship,...",
-    "date": "2027-04-08",
+    "taskName": "Thu Jun 17: `staff` 146–160 (mentoring, sponsorship,...",
+    "date": "2027-06-17",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 26 — Execution, Mentoring, Incidents, Product",
     "phaseRepos": "`staff` 146–160 (mentoring, sponsorship, staff code reviews, design reviews, teaching questions, creating leaders)",
@@ -2262,8 +2262,8 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Apr 09: `staff` 161–175 (incident leadership, in...",
-    "date": "2027-04-09",
+    "taskName": "Fri Jun 18: `staff` 161–175 (incident leadership, in...",
+    "date": "2027-06-18",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 26 — Execution, Mentoring, Incidents, Product",
     "phaseRepos": "`staff` 161–175 (incident leadership, incident priorities, communication, decisions under pressure, blameless postmortems)",
@@ -2275,8 +2275,8 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Apr 10: **REVISION A:** `staff` 176–190 (RCA, co...",
-    "date": "2027-04-10",
+    "taskName": "Sat Jun 19: **REVISION A:** `staff` 176–190 (RCA, co...",
+    "date": "2027-06-19",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 26 — Execution, Mentoring, Incidents, Product",
     "phaseRepos": "**REVISION A:** `staff` 176–190 (RCA, contributing factors, corrective actions, reliability investments, security trade-offs, cloud cost architecture)",
@@ -2288,8 +2288,8 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Apr 11: **REVISION C:** Re-tell your top 3 stori...",
-    "date": "2027-04-11",
+    "taskName": "Sun Jun 20: **REVISION C:** Re-tell your top 3 stori...",
+    "date": "2027-06-20",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 26 — Execution, Mentoring, Incidents, Product",
     "phaseRepos": "**REVISION C:** Re-tell your top 3 stories — is the impact quantified? Is the \"I\" vs \"we\" balance right?",
@@ -2301,8 +2301,8 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Apr 12: `staff` 191–200 (FinOps, cloud cost arch...",
-    "date": "2027-04-12",
+    "taskName": "Mon Jun 21: `staff` 191–200 (FinOps, cloud cost arch...",
+    "date": "2027-06-21",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 27 — Case Studies + Decision Drills + Company Research",
     "phaseRepos": "`staff` 191–200 (FinOps, cloud cost architecture, case: strategy/product/platform/architecture/migration)",
@@ -2314,8 +2314,8 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Apr 13: `staff` decision drills + stakeholder sc...",
-    "date": "2027-04-13",
+    "taskName": "Tue Jun 22: `staff` decision drills + stakeholder sc...",
+    "date": "2027-06-22",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 27 — Case Studies + Decision Drills + Company Research",
     "phaseRepos": "`staff` decision drills + stakeholder scenarios + writing drills (all)",
@@ -2327,8 +2327,8 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Apr 14: `staff` capstone phases 195–200 + final ...",
-    "date": "2027-04-14",
+    "taskName": "Wed Jun 23: `staff` capstone phases 195–200 + final ...",
+    "date": "2027-06-23",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 27 — Case Studies + Decision Drills + Company Research",
     "phaseRepos": "`staff` capstone phases 195–200 + final challenge 200 (finish — all staff phases complete ✅)",
@@ -2340,8 +2340,8 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Apr 15: Staff simulation: \"You're leading a team...",
-    "date": "2027-04-15",
+    "taskName": "Thu Jun 24: Staff simulation: \"You're leading a team...",
+    "date": "2027-06-24",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 27 — Case Studies + Decision Drills + Company Research",
     "phaseRepos": "Staff simulation: \"You're leading a team. A critical service is down. 3 engineers disagree on root cause. What do you do?\"",
@@ -2353,8 +2353,8 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Apr 16: Company research: Read engineering blogs...",
-    "date": "2027-04-16",
+    "taskName": "Fri Jun 25: Company research: Read engineering blogs...",
+    "date": "2027-06-25",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 27 — Case Studies + Decision Drills + Company Research",
     "phaseRepos": "Company research: Read engineering blogs of your top 5 targets. What problems are they solving?",
@@ -2366,8 +2366,8 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Apr 17: **REVISION A:** Full 4-hr mock loop — DS...",
-    "date": "2027-04-17",
+    "taskName": "Sat Jun 26: **REVISION A:** Full 4-hr mock loop — DS...",
+    "date": "2027-06-26",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 27 — Case Studies + Decision Drills + Company Research",
     "phaseRepos": "**REVISION A:** Full 4-hr mock loop — DSA (45) + LLD (45) + SD (60) + Behavioral (30)",
@@ -2379,8 +2379,8 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Apr 18: **REVISION C:** Weakest section from moc...",
-    "date": "2027-04-18",
+    "taskName": "Sun Jun 27: **REVISION C:** Weakest section from moc...",
+    "date": "2027-06-27",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 27 — Case Studies + Decision Drills + Company Research",
     "phaseRepos": "**REVISION C:** Weakest section from mock — targeted drill",
@@ -2392,8 +2392,8 @@
     "notes": ""
   },
   {
-    "taskName": "Mon Apr 19: Final weak-area SD re-drill (top 3 you f...",
-    "date": "2027-04-19",
+    "taskName": "Mon Jun 28: Final weak-area SD re-drill (top 3 you f...",
+    "date": "2027-06-28",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 28 — Final Polish + Resume + Apply",
     "phaseRepos": "Final weak-area SD re-drill (top 3 you fumble)",
@@ -2405,8 +2405,8 @@
     "notes": ""
   },
   {
-    "taskName": "Tue Apr 20: Full SD mock — self-recorded, play back ...",
-    "date": "2027-04-20",
+    "taskName": "Tue Jun 29: Full SD mock — self-recorded, play back ...",
+    "date": "2027-06-29",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 28 — Final Polish + Resume + Apply",
     "phaseRepos": "Full SD mock — self-recorded, play back and critique",
@@ -2418,8 +2418,8 @@
     "notes": ""
   },
   {
-    "taskName": "Wed Apr 21: Resume polish — every bullet = scope + m...",
-    "date": "2027-04-21",
+    "taskName": "Wed Jun 30: Resume polish — every bullet = scope + m...",
+    "date": "2027-06-30",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 28 — Final Polish + Resume + Apply",
     "phaseRepos": "Resume polish — every bullet = scope + metric + impact",
@@ -2431,8 +2431,8 @@
     "notes": ""
   },
   {
-    "taskName": "Thu Apr 22: \"Introduce yourself\" — 2-min version + 4...",
-    "date": "2027-04-22",
+    "taskName": "Thu Jul 1: \"Introduce yourself\" — 2-min version + 4...",
+    "date": "2027-07-01",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 28 — Final Polish + Resume + Apply",
     "phaseRepos": "\"Introduce yourself\" — 2-min version + 4-min version",
@@ -2444,8 +2444,8 @@
     "notes": ""
   },
   {
-    "taskName": "Fri Apr 23: Final Striver review — company-tagged fr...",
-    "date": "2027-04-23",
+    "taskName": "Fri Jul 2: Final Striver review — company-tagged fr...",
+    "date": "2027-07-02",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 28 — Final Polish + Resume + Apply",
     "phaseRepos": "Final Striver review — company-tagged from top 3 targets (10 problems)",
@@ -2457,8 +2457,8 @@
     "notes": ""
   },
   {
-    "taskName": "Sat Apr 24: **4-hour full mock interview loop** with...",
-    "date": "2027-04-24",
+    "taskName": "Sat Jul 3: **4-hour full mock interview loop** with...",
+    "date": "2027-07-03",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 28 — Final Polish + Resume + Apply",
     "phaseRepos": "**4-hour full mock interview loop** with a peer (DSA + LLD + SD + Behavioral)",
@@ -2470,8 +2470,8 @@
     "notes": ""
   },
   {
-    "taskName": "Sun Apr 25: Rest",
-    "date": "2027-04-25",
+    "taskName": "Sun Jul 4: Rest",
+    "date": "2027-07-04",
     "sprint": "🔶 Sprint 7 — Staff Engineering + Behavioral",
     "week": "Week 28 — Final Polish + Resume + Apply",
     "phaseRepos": "Rest",

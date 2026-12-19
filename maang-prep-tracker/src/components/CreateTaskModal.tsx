@@ -136,7 +136,7 @@ export const CreateTaskModal: React.FC<CreateTaskModalProps> = ({
               type="text"
               value={week}
               onChange={(e) => setWeek(e.target.value)}
-              placeholder="e.g. Week 1 — Oct 17–23 | OS + Linux + Striver Steps 1–2"
+              placeholder="e.g. Week 1 — Dec 21–27 | OS + Linux + Striver Steps 1–2"
               className="w-full px-3 py-2 bg-zinc-950 border border-zinc-800 rounded-xl text-xs text-zinc-200 placeholder-zinc-600 focus:outline-none focus:border-blue-500"
             />
           </div>

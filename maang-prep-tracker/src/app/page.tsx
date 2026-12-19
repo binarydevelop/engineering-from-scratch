@@ -197,7 +197,7 @@ export default function TrackerDashboard() {
 
   const handleReseed = async () => {
     const confirmReset = window.confirm(
-      'Are you sure you want to re-seed the database? This will reset all 191 tasks back to their original schedule starting October 17, 2026.'
+      'Are you sure you want to re-seed the database? This will reset all 191 tasks back to their original schedule starting December 21, 2026.'
     )
     if (!confirmReset) return
 
