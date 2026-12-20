@@ -1,8 +1,9 @@
 # 🗺️ MAANG / Senior / Staff — Master Roadmap
 **Profile:** 6 YOE · SDE-2 → Staff target · MAANG + Top Startups  
-**Weekday Hours:** 6:00–10:00 AM (4h) + 7:00–10:00 PM (3h) = **7 hrs/day**  
-**Weekend Hours:** 6:00 AM–4:00 PM + 7:00–10:00 PM = **~10 hrs/day**  
-**DSA:** [Striver A2Z Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/) — 455+ problems, 18 Steps  
+**Weekday Hours:** 6:00–8:30 AM (2.5h) + 8:00–9:45 PM (1.75h) = **~4 hrs/day**  
+**Weekend Hours:** 7:00 AM–3:30 PM (with lunch) + 7:00–7:45 PM = **~7 hrs/day**  
+**Pace rule:** 2–3 core phases per Domain block (each = basics → build → break → notes). The rest of each range is optional — skim only if ahead.  
+**DSA:** [Striver A2Z Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/) — 455+ problems, 18 Steps; this plan does **~310** pattern-defining ones (re-solve flagged ones instead of grinding all)  
 **SD Supplement:** [systemoverflow.com](https://systemoverflow.com) — 33 Topics, 200+ Concepts, 3000+ Cards  
 **Start:** Monday, December 21, 2026 — Week 1 (Day 0 skipped on Sun Dec 20; its setup is folded into Mon Dec 21) (re-planned Dec 19, 2026 so Mon–Sun rows fall on real weekdays) · **Target:** Aug 2027
 
@@ -10,31 +11,25 @@
 
 ## ⏰ Daily Schedule
 
-### Weekdays (Mon–Fri) — 7 hours
+### Weekdays (Mon–Fri) — ~4 hours
 
 | Time | Block | Activity |
 |---|---|---|
-| 6:00–7:30 AM | 🔴 DSA | Striver A2Z — 2 problems from current step. Always read editorial after solving. |
-| 7:30–7:45 AM | Break | Walk / water / stretch |
-| 7:45–10:00 AM | 🔵 Domain A | Current repo phases — deep reading + hands-on |
-| 7:00–8:30 PM | 🔵 Domain B | Continue current repo OR adjacent repo |
-| 8:30–8:45 PM | Break | |
-| 8:45–10:00 PM | 🟢 Practice | Coding drill / Design drill / Mock / Review notes |
+| 6:00–7:00 AM | 🔴 DSA | The day's listed Striver problems (Practice column). Read the editorial after solving; flag any you couldn't do. |
+| 7:00–8:30 AM | 🔵 Domain A | The 2–3 core phases in the Domain A column — build and break, not just read |
+| 8:00–9:00 PM | 🔵 Domain B | The 1–2 core phases in the Domain B column |
+| 9:00–9:45 PM | 🟢 Practice | Finish/re-solve today's problems, or the listed drill/mock; write 3 lines of notes |
 
-### Weekends (Sat–Sun) — ~10 hours
+### Weekends (Sat–Sun) — ~7 hours
 
 | Time | Block | Activity |
 |---|---|---|
-| 6:00–7:30 AM | 🔴 DSA | 1 medium + 1 hard from current Striver step (timed, no hints) |
-| 7:30–7:45 AM | Break | |
-| 7:45–10:00 AM | 🟡 Revision A | Revisit weakest phases from the week — re-read, re-summarize |
-| 10:00–11:30 AM | 🟡 Revision B | Redo the LLD/SD problem from the week you struggled most |
-| 11:30 AM–1:00 PM | 🟠 Mock | Full timed mock — LLD (45 min) OR SD (60 min) |
-| 1:00–2:00 PM | Lunch break | |
-| 2:00–4:00 PM | 🟡 Revision C | systemoverflow.com — study 1–2 topic cards relevant to the week's SD content |
-| 7:00–8:00 PM | 🟡 Revision D | Write your own 1-page summary of the week's key learnings (in your own words) |
-| 8:00–9:00 PM | 🟢 Behavioral | STAR story practice — rehearse 1 story aloud, time it, refine it |
-| 9:00–10:00 PM | 🔴 DSA Revision | Re-solve 2–3 problems from earlier in the week that you struggled with |
+| 7:00–8:30 AM | 🔴 DSA | 1 medium from the current step, timed, no hints + re-solve 1 flagged problem |
+| 8:45–10:45 AM | 🟡 Domain A column | Sat: Revision A · Sun: Revision C |
+| 11:00 AM–12:30 PM | 🟡 Domain B column | Sat: Revision B (System Overflow cards) · Sun: Revision D (1-page summary in your own words) |
+| 12:30–2:00 PM | Lunch / rest | |
+| 2:00–3:30 PM | 🟠 Practice column | Sat: timed mock (LLD 45 min / SD 60 min) · Sun: listed Striver / drill |
+| 7:00–7:45 PM | 🟢 Behavioral | Rehearse 1 STAR story aloud, time it, refine it |
 
 > [!IMPORTANT]
 > The weekend revision blocks are non-negotiable. **Re-doing problems you struggled with** is where 80% of learning happens. Reading without revision has a 90% forgetting rate in 48 hours.
@@ -321,13 +316,13 @@
 
 ### Week 1 — Dec 21–27 | OS + Linux + Striver Steps 1–2
 
-| Day | 7:45–10:00 AM (Domain A) | 7:00–8:30 PM (Domain B) | 8:45–10:00 PM (Practice) |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `os` 01–10 (what is OS, kernel space, process lifecycle, fork, exec) | `linux` 01–10 (terminal, shell, filesystem, navigation) | Striver Step 1: TC, basic maths (GCD, prime sieve, power) |
-| **Tue** | `os` 11–20 (shell redirection, pipes, FDs, syscalls, strace lab) | `linux` 11–20 (file ops, redirection, pipes, grep) | Striver Step 1: Basic recursion (factorial, fibonacci, all subsets) |
-| **Wed** | `os` 21–30 (threads, scheduling, context switch, mutex, semaphore) | `linux` 21–30 (processes/signals/jobs, permissions, users) | Striver Step 2: Bubble, Selection, Insertion sort implementations |
-| **Thu** | `os` 31–40 (deadlock, memory layout, paging, TLB, page faults) | `linux` 31–40 (networking: curl, netstat, ss, ping, dig) | Striver Step 2: Merge Sort + Quick Sort recursive |
-| **Fri** | `os` 41–50 (demand paging, page replacement, thrashing, mmap, CoW, malloc) | `linux` 41–50 (disk: df, du, lsof, iostat, text processing: awk, sed, cut) | Striver Step 3 Easy: Two Sum, Contains Duplicate, Missing Number |
+| **Mon** | `os` 04, 06, 09 (process memory layout, fork deep-dive, build a tiny shell) · rest of 01–10 optional | `linux` 03, 10 (filesystem mental model, stdin/stdout/stderr) · rest of 01–10 optional | Striver Step 1: TC, basic maths (GCD, prime sieve, power) |
+| **Tue** | `os` 12, 14, 20 (file descriptors, strace lab, context switching) · rest of 11–20 optional | `linux` 12, 17 (pipes, awk) · rest of 11–20 optional | Striver Step 1: Basic recursion (factorial, fibonacci, all subsets) |
+| **Wed** | `os` 23, 27, 29 (race conditions, condition variables, deadlocks) · rest of 21–30 optional | `linux` 28, 30 (processes, signals) · rest of 21–30 optional | Striver Step 2: Bubble, Selection, Insertion sort implementations |
+| **Thu** | `os` 32, 37, 38 (concurrency challenge labs, page tables, TLB) · rest of 31–40 optional | `linux` 32, 33 (/proc, open files and lsof) · rest of 31–40 optional | Striver Step 2: Merge Sort + Quick Sort recursive |
+| **Fri** | `os` 43, 44, 45 (thrashing, mmap deep-dive, copy-on-write) · rest of 41–50 optional | `linux` 42, 50 (journalctl, connectivity testing) · rest of 41–50 optional | Striver Step 3 Easy: Two Sum, Contains Duplicate, Missing Number |
 | **Sat** | **REVISION A:** Re-read weakest `os` phases from the week | **REVISION B:** System Overflow — "OS & Systems Fundamentals" cards | **MOCK:** Verbal — "Explain process vs thread to an interviewer" |
 | **Sun** | **REVISION C:** Redo `linux` phases you skimmed | **REVISION D:** Write 1-page summary: OS concepts you'd explain in an interview | Striver Step 3 Easy: Max Consecutive Ones, Largest Element, Second Largest |
 
@@ -335,27 +330,27 @@
 
 ### Week 2 — Dec 28 – Jan 3 | OS Finish + Networking Start
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `os` 51–62 (files, inodes, fsync, crash consistency, journaling, I/O stack) | `linux` 51–62 (bash scripting: variables, loops, conditionals, functions) | Striver Step 3 Medium: Sort Colors, Best Time Buy/Sell Stock I |
-| **Tue** | `os` 63–74 (blocking/non-blocking I/O, select, poll, epoll, event loop) | `linux` 63–73 (cron, systemd, journalctl, service mgmt) | Striver Step 3 Medium: Rearrange +ve/-ve, Next Permutation |
-| **Wed** | `os` 75–86 (TCP server, sockets, signals, graceful shutdown, timers, interrupts) | `linux` 74–84 (perf tools: top, htop, vmstat, strace, perf intro) | Striver Step 3 Medium: Set Matrix Zeroes, Rotate Matrix, Spiral Matrix |
-| **Thu** | `os` 87–99 (procfs, sysfs, resource limits, perf profiling, namespaces, cgroups) | `linux` 85–96 (package mgmt, SSH hardening, file permission security, `bpftrace` read) | Striver Step 3 Hard: Pascal's Triangle, Majority Element I & II |
-| **Fri** | `os` 100–116 (containers from OS, capabilities, VMs vs containers, boot, systemd, cache hierarchy, false sharing) | `networking` 01–15 (why networks, bits on wire, latency, layers, encapsulation, Ethernet, MAC) | Striver Step 3 Hard: 3Sum, 4Sum |
-| **Sat** | **REVISION A:** `os` 117–132 (finish — broken labs, all capstones, OS in system design) | **REVISION B:** System Overflow — "Networking & Protocols" cards | **MOCK:** Verbal — "What happens when you type google.com in a browser?" |
+| **Mon** | `os` 54, 61, 62 (inodes, fsync and durability, crash consistency) · rest of 51–62 optional | `linux` 52, 56 (ports and sockets, network troubleshooting workflow) · rest of 51–62 optional | Striver Step 3 Medium: Sort Colors, Best Time Buy/Sell Stock I |
+| **Tue** | `os` 70, 71, 72 (epoll deep-dive, the event loop, blocking vs threads vs event loop) · rest of 63–74 optional | `linux` 70, 71 (FDs and deleted files, disk usage troubleshooting) · rest of 63–73 optional | Striver Step 3 Medium: Rearrange +ve/-ve, Next Permutation |
+| **Wed** | `os` 75, 79, 86 (listening vs connected socket, graceful shutdown, resource limits) · rest of 75–86 optional | `linux` 82, 84 (error handling, practical automation project) · rest of 74–84 optional | Striver Step 3 Medium: Set Matrix Zeroes, Rotate Matrix, Spiral Matrix |
+| **Thu** | `os` 87, 90, 99 (FD exhaustion, memory pressure, cgroups) · rest of 87–99 optional | `linux` 89, 95 (memory debugging, performance methodology) · rest of 85–96 optional | Striver Step 3 Hard: Pascal's Triangle, Majority Element I & II |
+| **Fri** | `os` 101, 102, 116 (containers from OS primitives, build a tiny container, false sharing) · rest of 100–116 optional | `networking` 03, 05 (latency components, encapsulation) · rest of 01–15 optional | Striver Step 3 Hard: 3Sum, 4Sum |
+| **Sat** | **REVISION A:** `os` 118, 123, 130 (broken systems labs, capstone event HTTP server, OS in system design) · rest of 117–132 optional | **REVISION B:** System Overflow — "Networking & Protocols" cards | **MOCK:** Verbal — "What happens when you type google.com in a browser?" |
 | **Sun** | **REVISION C:** Redo 3 `os` phases you found hardest | **REVISION D:** 1-page summary: OS primitives that matter in distributed systems | Striver Step 3 Hard: Trapping Rainwater, Product Array Except Self |
 
 ---
 
 ### Week 3 — Jan 4–10 | Networking + Striver Step 3 Hard Finish + Step 4 Binary Search
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `networking` 16–30 (ARP, IPv4, subnets, CIDR, routing tables, longest-prefix match) | `networking` 31–45 (TCP from scratch: 3-way handshake, seq/ack, flow control, congestion) | Striver Step 3 Hard: Merge Overlapping Intervals, Merge Two Sorted Arrays without extra space |
-| **Tue** | `networking` 46–60 (TCP teardown, TIME_WAIT, UDP, DNS hierarchy, recursive resolver) | `networking` 61–75 (HTTP/1.1→2→3/QUIC, TLS 1.3, certificates, mTLS concept) | Striver Step 3 Hard: Count Inversions, Reverse Pairs |
-| **Wed** | `networking` 76–90 (NAT, firewalls, proxies, load balancing L4/L7, health checks, connection pooling) | `networking` 91–99 (network namespaces, veth pairs, linux bridge, build tiny internet, tcpdump) | Striver Step 4: Binary Search on 1D — floor/ceil, first/last occurrence, count in sorted |
-| **Thu** | `networking` 100–115 (performance: latency, throughput, loss, jitter; failure labs: DNS, routing, firewall) | `networking` 116–129 (broken network labs, projects: raw TCP chat, HTTP server, DNS resolver, reverse proxy, load balancer) | Striver Step 4: Search in Rotated Sorted, Min in Rotated, Find K-th element of two sorted arrays |
-| **Fri** | `networking` 130–139 (finish: networking + Docker/K8s/AWS/SD final mental model) | `java` 01–20 (JVM, bytecode, types, primitives vs references, OOP, classes, interfaces) | Striver Step 4: Koko Eating Bananas, Aggressive Cows, Book Allocation |
+| **Mon** | `networking` 20, 21, 26 (routing tables, longest-prefix match, MTU) · rest of 16–30 optional | `networking` 38, 44 (three-way handshake, TCP congestion control) · rest of 31–45 optional | Striver Step 3 Hard: Merge Overlapping Intervals, Merge Two Sorted Arrays without extra space |
+| **Tue** | `networking` 47, 52, 57 (TIME_WAIT, ephemeral ports, DNS caching and TTL) · rest of 46–60 optional | `networking` 66, 70 (HTTP/2 concepts, TLS handshake) · rest of 61–75 optional | Striver Step 3 Hard: Count Inversions, Reverse Pairs |
+| **Wed** | `networking` 87, 88, 89 (L4 vs L7 load balancing, health checks, connection pooling) · rest of 76–90 optional | `networking` 95, 99 (build a tiny internet, packet debugging methodology) · rest of 91–99 optional | Striver Step 4: Binary Search on 1D — floor/ceil, first/last occurrence, count in sorted |
+| **Thu** | `networking` 106, 109, 110 (queueing, exponential backoff, idempotency and network retries) · rest of 100–115 optional | `networking` 127, 129 (project load balancer, production-like web path) · rest of 116–129 optional | Striver Step 4: Search in Rotated Sorted, Min in Rotated, Find K-th element of two sorted arrays |
+| **Fri** | `networking` 131, 136, 137 (networking and Kubernetes, networking and distributed systems, networking in system design) · rest of 130–139 optional | `java` 04, 09 (primitive vs reference, pass-by-value) · rest of 01–20 optional | Striver Step 4: Koko Eating Bananas, Aggressive Cows, Book Allocation |
 | **Sat** | **REVISION A:** Redraw OSI model from memory with real examples at each layer | **REVISION B:** System Overflow — "Networking & Protocols" (finish remaining cards) | **MOCK:** Verbal — "Explain how TLS handshake works end-to-end" (timed, 5 mins) |
 | **Sun** | **REVISION C:** Re-do hardest networking failure lab | **REVISION D:** 1-page: "Networking concepts that show up in system design interviews" | Striver Step 4: Median of Two Sorted Arrays, Find Peak Element, Matrix Median |
 
@@ -363,17 +358,17 @@
 
 ### Week 4 — Jan 11–17 | SQL + Java + Striver Step 4 Finish + Step 5 Strings
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `sql` 01–20 (relational model, SELECT, WHERE, NULL logic, JOINs — inner/left/right/full) | `java` 21–40 (generics, collections internals: HashMap, LinkedHashMap, TreeMap, PriorityQueue) | Striver Step 4: Search in 2D Matrix I & II, Find Peak in 2D, Row with Max 1s |
-| **Tue** | `sql` 21–47 (aggregates, GROUP BY, HAVING, window functions — ROW_NUMBER, RANK, LAG/LEAD, running totals, frames) | `java` 41–60 (threads, synchronized, ReentrantLock, volatile, atomic CAS) | Striver Step 5 Strings: Reverse Words, Largest Odd Number, Longest Common Prefix |
-| **Wed** | `sql` 48–72 (indexes B-tree/composite/partial, EXPLAIN ANALYZE, join algorithms, ACID, isolation levels, MVCC, deadlocks) | `java` 61–80 (ExecutorService, CompletableFuture, Fork/Join, concurrent collections, CyclicBarrier, CountDownLatch) | Striver Step 5 Medium: Longest Substring Without Repeating, Longest Palindromic Substring |
-| **Thu** | `sql` 73–90 (connection pools, partitioning, replication, JSON/JSONB, ORM, N+1, migrations) | `java` 81–100 (volatile vs atomic, JMM happens-before, GC algorithms — G1, ZGC, Shenandoah) | Striver Step 5 Medium: Roman to Integer, Implement ATOI, Count and Say |
-| **Fri** | `sql` 91–102 (finish: analytics projects, query rewriting, DB anti-patterns, when SQL is wrong, mini relational DB build) | `java` 101–120 (JVM flags, startup tuning, JPMS modules, service loader, annotation processing, Spring motivation) | Striver Step 5 Medium: Z-Algorithm, Anagram Groups |
+| **Mon** | `sql` 06, 19, 20 (NULL and three-valued logic, join cardinality, join debugging) · rest of 01–20 optional | `java` 30, 39 (object equality, HashMap from scratch) · rest of 21–40 optional | Striver Step 4: Search in 2D Matrix I & II, Find Peak in 2D, Row with Max 1s |
+| **Tue** | `sql` 25, 40, 43 (logical processing order, window frames, gaps and islands) · rest of 21–47 optional | `java` 51, 52 (PECS principle, type erasure) · rest of 41–60 optional | Striver Step 5 Strings: Reverse Words, Largest Odd Number, Longest Common Prefix |
+| **Wed** | `sql` 58, 68, 71 (composite indexes, isolation levels, MVCC) · rest of 48–72 optional | `java` 75, 79 (parallel streams, JVM runtime areas) · rest of 61–80 optional | Striver Step 5 Medium: Longest Substring Without Repeating, Longest Palindromic Substring |
+| **Thu** | `sql` 76, 80, 85 (keyset pagination, partitioning, N+1 queries) · rest of 73–90 optional | `java` 86, 97 (modern GC, Java memory model) · rest of 81–100 optional | Striver Step 5 Medium: Roman to Integer, Implement ATOI, Count and Say |
+| **Fri** | `sql` 94, 96, 97 (database anti-patterns, database in system design, build mini relational DB) · rest of 91–101 optional | `java` 107, 109 (thread pool sizing, CompletableFuture) · rest of 101–120 optional | Striver Step 5 Medium: Z-Algorithm, Anagram Groups |
 | **Sat** | **REVISION A:** Solve 5 SQL query challenges from scratch (window functions, CTEs, funnel queries) | **REVISION B:** System Overflow — "Database Design" cards | **MOCK:** Design a DB schema for Twitter/Instagram (entity modeling, indexing strategy) |
-| **Sun** | **REVISION C:** Re-explain Java concurrency to yourself — volatile, synchronized, atomic — differences | **REVISION D:** 1-page: "SQL patterns that show up in MAANG SQL rounds" | Striver: Solve all Step 5 strings you haven't done yet |
+| **Sun** | **REVISION C:** Re-explain Java concurrency to yourself — volatile, synchronized, atomic — differences | **REVISION D:** 1-page: "SQL patterns that show up in MAANG SQL rounds" | Striver Step 5: Re-solve 2 problems you flagged this step (no new problems) |
 
-**Sprint 1 Striver: Steps 1–5 ≈ 120 problems**
+**Sprint 1 Striver: Steps 1–5 ≈ 55 problems**
 
 ---
 
@@ -386,13 +381,13 @@
 
 ### Week 5 — Jan 18–24 | Backend Part 1 + Java Finish + Striver Step 6 LL
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `backend` 01–20 (TCP server, HTTP server, routing, validation, API contracts, error responses, middleware, DI) | `java` 121–140 (JPA, Hibernate, Spring Boot, reflection deep-dive) | Striver Step 6: Reverse LL, Middle of LL, Merge Two Sorted LL |
-| **Tue** | `backend` 21–40 (business logic, PostgreSQL, connection pooling, CRUD, transactions, pagination, auth problem) | `java` 141–160 (testing: JUnit5, Mockito, test containers; reactive: Project Reactor) | Striver Step 6: LL Cycle Detection (Floyd's), Remove Nth from End |
-| **Wed** | `backend` 41–60 (RBAC, API security, SQL injection, CORS, CSRF, rate limiting, caching) | `java` 161–170 (JVM flags, defensive security, JPMS, native boundary) | Striver Step 6 Medium: Add Two Numbers, Delete Middle, Sort LL |
-| **Thu** | `backend` 61–80 (background jobs, retry, idempotent jobs, DLQ, scheduling, events vs commands, outbox, idempotency keys) | `java` 171–186 (projects: CLI, banking domain, LRU cache, rate limiter, message queue, mini DI, mini ORM) | Striver Step 6 Hard: Reverse LL in K groups, Rotate LL |
-| **Fri** | `backend` 81–100 (timeouts, retries, backoff/jitter, circuit breaker, bulkheads, graceful degradation, concurrency models) | `java` 187–200 (finish — broken labs: deadlock, memleak, GC thrash, pool exhaust; Spring inspection; final mental model) | Striver Step 6 Hard: Flatten LL, Clone LL with Random Pointer, LRU Cache |
+| **Mon** | `backend` 03, 14, 20 (minimal HTTP server, middleware from first principles, connection pooling) · rest of 01–20 optional | `java` 124, 128 (JDBC transactions, N+1 problem) · rest of 121–140 optional | Striver Step 6: Reverse LL, Middle of LL, Merge Two Sorted LL |
+| **Tue** | `backend` 23, 25, 29 (transactions, isolation and concurrent requests, N+1 problem) · rest of 21–40 optional | `java` 149, 153 (JFR profiling, lock contention) · rest of 141–160 optional | Striver Step 6: LL Cycle Detection (Floyd's), Remove Nth from End |
+| **Wed** | `backend` 46, 50, 56 (distributed rate limiting, cache stampede, idempotent jobs) · rest of 41–60 optional | `java` 162, 165 (startup vs throughput, graceful shutdown) · rest of 161–170 optional | Striver Step 6 Medium: Add Two Numbers, Delete Middle, Sort LL |
+| **Thu** | `backend` 62, 63, 67 (transactional outbox, idempotency keys, circuit breaker) · rest of 61–80 optional | `java` 178, 179 (LRU cache project, rate limiter project) · rest of 171–186 optional | Striver Step 6 Hard: Reverse LL in K groups, Rotate LL |
+| **Fri** | `backend` 85, 92, 93 (RPC/gRPC concepts, latency percentiles, tracing) · rest of 81–100 optional | `java` 190, 191 (broken lab deadlock, broken lab memory leak) · rest of 187–200 optional | Striver Step 6 Hard: Flatten LL, Clone LL with Random Pointer, LRU Cache |
 | **Sat** | **REVISION A:** `backend` debugging labs re-do (pick 3: slow API, 500 errors, connection pool exhaustion) | **REVISION B:** System Overflow — "Rate Limiting" + "Caching Patterns" cards | **MOCK LLD #1:** "Design a Rate Limiter" — 45 min timed, no notes |
 | **Sun** | **REVISION C:** Re-implement LRU Cache from scratch in Java | **REVISION D:** 1-page: "Backend resilience patterns — circuit breaker, bulkhead, backoff" | Striver Step 6: Palindrome LL, Segregate Odd/Even, Remove Duplicates from Sorted LL |
 
@@ -400,27 +395,27 @@
 
 ### Week 6 — Jan 25–31 | Backend Part 2 + Docker + Kafka + Striver Step 7
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `backend` 101–120 (load testing, profiling, memory leaks, connection leaks, timeout cascades, failure injection) | `docker` 01–16 (containers from first principles, images/layers, Dockerfile, security, rootless containers) | Striver Step 7: Subsets I & II, Combination Sum I & II |
-| **Tue** | `backend` 121–140 (12-factor, graceful shutdown, containerize, docker-compose stack, DB startup dependency) | `docker` 17–31 (finish: docker-compose, volumes, multi-stage builds, image scanning, final mental model) | Striver Step 7: Permutations I & II (pick/not-pick approach) |
-| **Wed** | `backend` 141–160 (zero-downtime migrations, CI basics, prod readiness, multi-tenancy, soft deletes, webhooks) | `kafka` 01–20 (why Kafka, append-only log, offsets, network service, partitions, consumer groups) | Striver Step 7: Letter Combinations Phone, Combination Sum III |
-| **Thu** | `backend` 161–175 (external APIs, payment workflow, file processing, notification pipeline, search integration, monolith evolution) | `kafka` 21–40 (producers, consumers, rebalancing, exactly-once semantics, idempotent producers, transactional API) | Striver Step 7 Hard: N-Queens, Sudoku Solver |
-| **Fri** | `backend` 176–189 (distributed transaction problem, API gateway, BFF, feature flags, canary rollout, error budgets, capacity estimation) | `kafka` 41–68 (finish: Kafka Streams, compaction, retention, Schema Registry concept, Kafka vs Pulsar trade-off, anti-patterns, SD with Kafka) | Striver Step 7 Hard: Word Search, M-Coloring, Rat in a Maze |
-| **Sat** | **REVISION A:** `backend` 190–205 (deep dive: Raft, gRPC, LSM, B-tree, TLS/mTLS, PASETO — these are exceptional) | **REVISION B:** System Overflow — "Message Queues & Streaming" cards | **MOCK:** Verbal — "How does Kafka guarantee exactly-once delivery?" |
+| **Mon** | `backend` 104, 108, 109 (first bottleneck, connection leaks, timeout cascades) · rest of 101–120 optional | `docker` 06, 15 (image layers and build cache, resource limits and cgroups) · rest of 01–16 optional | Striver Step 7: Subsets I & II, Combination Sum I & II |
+| **Tue** | `backend` 123, 132, 136 (zero-downtime migrations, multi-tenancy, webhook verification) · rest of 121–140 optional | `docker` 17, 27 (signals PID 1 and lifecycle, multi-stage builds) · rest of 17–31 optional | Striver Step 7: Permutations I & II (pick/not-pick approach) |
+| **Wed** | `backend` 144, 150, 157 (data consistency across systems, distributed transaction problem, Little's law) · rest of 141–160 optional | `kafka` 10, 14 (consumer groups from first principles, at-most-once vs at-least-once) · rest of 01–20 optional | Striver Step 7: Letter Combinations Phone, Combination Sum III |
+| **Thu** | `backend` 162, 165, 167 (lab: connection pool exhaustion, lab: duplicate jobs, lab: database lock) · rest of 161–175 optional | `kafka` 21, 36 (in-sync replicas, exactly-once semantics) · rest of 21–40 optional | Striver Step 7 Hard: N-Queens, Sudoku Solver |
+| **Fri** | `backend` 182, 185, 188 (rate limiting service project, failure-driven capstone, backend in system design) · rest of 176–189 optional | `kafka` 56, 66 (build mini Kafka, system design with Kafka) · rest of 41–68 optional | Striver Step 7 Hard: Word Search, M-Coloring, Rat in a Maze |
+| **Sat** | **REVISION A:** `backend` 191, 192, 199 (Raft leader election, Raft log replication and commit index, LSM memtable and SSTable) · rest of 190–205 optional | **REVISION B:** System Overflow — "Message Queues & Streaming" cards | **MOCK:** Verbal — "How does Kafka guarantee exactly-once delivery?" |
 | **Sun** | **REVISION C:** Write Kafka producer/consumer code from scratch | **REVISION D:** 1-page: "Backend phases 190–205 key insights" (Raft, gRPC, storage engines) | Striver Step 7 Hard: Palindrome Partitioning, Expression Add Operators |
 
 ---
 
 ### Week 7 — Feb 1–7 | Redis + Backend Finish + Striver Step 7 Finish + Step 8
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `backend` 190–206 (finish — Raft, gRPC, LSM/B-tree storage engines, TLS/mTLS, zero-trust PASETO, final mental model) | `redis` 01–17 (why Redis, KV store from scratch, RESP protocol, all data types — String/Hash/List/Set/ZSet) | Striver Step 7: K-th Permutation, Power Set |
-| **Tue** | `redis` 18–34 (expiry, persistence RDB/AOF, pub/sub, pipelining, transactions, Lua scripts) | `redis` 35–51 (finish: Redis Streams XADD/XREAD, Redis Cluster, Sentinel, anti-patterns, SD with Redis, final mental model) | Striver Step 8: Single Number I/II/III, Power of 2, Count Set Bits |
+| **Mon** | `backend` 193, 201, 204 (2PC and saga orchestrator, B-tree engine and buffer pool, TLS handshake and mTLS) · rest of 190–205 optional | `redis` 02, 11 (build a tiny KV store, data structure internals) · rest of 01–17 optional | Striver Step 7: K-th Permutation, Power Set |
+| **Tue** | `redis` 21, 24, 30 (AOF rewrite and persistence trade-offs, cache stampede, distributed locks) · rest of 18–34 optional | `redis` 38, 49 (Redis Cluster, system design with Redis) · rest of 35–51 optional | Striver Step 8: Single Number I/II/III, Power of 2, Count Set Bits |
 | **Wed** | Integration deep-dive: Backend + Kafka + Redis working together (design a notification service end-to-end) | Design verbal: "Notification service using transactional outbox + Kafka + Redis + backend" | Striver Step 8: XOR of numbers in range, Divide 2 integers, Minimum XOR |
 | **Thu** | Behavioral: "Tell me about a complex backend system you owned end-to-end" — full STAR | Java concurrency review: volatile vs synchronized vs atomic — when to use each | Striver Step 8: Find two non-repeating, Set bits operations |
-| **Fri** | Backend capstone — push a project to GitHub with architecture README | Design verbal: "How would you build a Job Queue with at-least-once delivery?" | Striver Step 8: Finish all remaining bit manipulation |
+| **Fri** | Backend capstone — push a project to GitHub with architecture README | Design verbal: "How would you build a Job Queue with at-least-once delivery?" | Striver Step 8: Re-solve 2 problems you flagged this step (no new problems) |
 | **Sat** | **REVISION A:** Re-do `redis` mental model — draw data flow for every Redis data type's use case | **REVISION B:** System Overflow — "Replication & Consistency" cards (preview for Sprint 4) | **MOCK LLD #2:** "Design a Parking Lot System" — 45 min timed |
 | **Sun** | **REVISION C:** Implement Rate Limiter using Redis Sorted Sets from scratch | **REVISION D:** 1-page: "Redis vs Memcached — when to use each and why" | Striver Step 8: All done ✅ — review all bit tricks sheet |
 
@@ -428,17 +423,17 @@
 
 ### Week 8 — Feb 8–14 | Consolidation + LLD Preview + Striver Step 9 Start
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | Sprint 2 review — write top 25 backend concepts in your own words | Preview LLD: `lld` phases 01–10 (what is LLD, requirements first, use cases, entities vs behaviors) | Striver Step 9: Implement Stack/Queue from scratch (array + LL based) |
-| **Tue** | `lld` phases 11–20 (responsibilities, encapsulation, invariants, value objects, entities, composition) | Code: Clean OOP implementation of a simple Bank Account system | Striver Step 9: Valid Parentheses, Min Stack, Stack using Queue |
-| **Wed** | `lld` phases 21–30 (composition vs inheritance, DI, SOLID — SRP, OCP, LSP, ISP, DIP deep dive) | Read: DDD primer — Aggregates, Bounded Contexts, Value Objects (30-min read, supplement) | Striver Step 9: Next Greater Element I & II, Asteroid Collision |
-| **Thu** | `lld` phases 31–40 (Factory, Abstract Factory, Builder, Prototype) | Code Factory pattern — implement a notification factory (Email/SMS/Push) | Striver Step 9: Sum of Subarray Minimums, Stock Span Problem |
-| **Fri** | `lld` phases 41–50 (Singleton, Adapter, Bridge, Composite, Decorator) | Code Decorator pattern — logging + caching decorator chain (pluggable) | Striver Step 9: Largest Rectangle in Histogram, Maximal Rectangle |
+| **Mon** | Sprint 2 review — write top 25 backend concepts in your own words | Preview LLD: `lld` 02, 04 (requirements before classes, entities vs behaviors) · rest of 01–10 optional | Striver Step 9: Implement Stack/Queue from scratch (array + LL based) |
+| **Tue** | `lld` 13, 15, 17 (dependency injection, coupling, tell don't ask) · rest of 11–20 optional | Code: Clean OOP implementation of a simple Bank Account system | Striver Step 9: Valid Parentheses, Min Stack, Stack using Queue |
+| **Wed** | `lld` 22, 24, 28 (Liskov substitution, dependency inversion, design smells) · rest of 21–30 optional | Read: DDD primer — Aggregates, Bounded Contexts, Value Objects (30-min read, supplement) | Striver Step 9: Next Greater Element I & II, Asteroid Collision |
+| **Thu** | `lld` 31, 34, 35 (replace conditional with polymorphism, finite state machines, state pattern) · rest of 31–40 optional | Code Factory pattern — implement a notification factory (Email/SMS/Push) | Striver Step 9: Sum of Subarray Minimums, Stock Span Problem |
+| **Fri** | `lld` 44, 46, 47 (builder, strategy, observer) · rest of 41–50 optional | Code Decorator pattern — logging + caching decorator chain (pluggable) | Striver Step 9: Largest Rectangle in Histogram, Maximal Rectangle |
 | **Sat** | **REVISION A:** Redo 3 SOLID principle code examples from scratch | **REVISION B:** System Overflow — "Load Balancing" cards | **MOCK LLD #3:** "Design a Vending Machine" — 45 min timed |
 | **Sun** | **REVISION C:** Sprint 2 weak-spot drill (identify 3 topics you're least confident in, re-study them) | **REVISION D:** 1-page: "When to apply each design pattern" cheat-sheet | Striver Step 9: Prefix/Postfix — Infix to Postfix, Evaluate Postfix |
 
-**Sprint 2 Striver: Steps 6–9 (start) ≈ 100 problems → ~220 total**
+**Sprint 2 Striver: Steps 6–9 (start) ≈ 55 problems → ~110 total**
 
 ---
 
@@ -454,12 +449,12 @@
 
 ### Week 9 — Feb 15–21 | Design Patterns Batch 2 + Striver Steps 9–10
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `lld` 51–60 (Facade, Flyweight, Proxy, Command, Iterator) | Code Observer pattern — implement a reactive event bus | Striver Step 9 Monotonic: Remove K Digits, 132 Pattern |
-| **Tue** | `lld` 61–70 (Mediator, Memento, Observer, State, Strategy, Template Method, Visitor, Chain of Responsibility) | Code Strategy pattern — pluggable sorting + pluggable pricing | Striver Step 9 Monotonic: Sliding Window Maximum, Maximum Width Ramp |
-| **Wed** | `lld` 71–80 (configuration design, API design, boolean parameter smell, method granularity, naming) | Code: refactor a messy interface into a clean API design | Striver Step 10: Max Consecutive Ones III, Fruits into Baskets |
-| **Thu** | `lld` 81–90 (package boundaries, UML — class/sequence/state diagrams, LLD framework) | Draw UML for: UserService + OrderService + PaymentService interaction | Striver Step 10: Longest Substring Without Repeating, Max Points Obtainable |
+| **Mon** | `lld` 52, 54, 60 (decorator, chain of responsibility, aggregate boundaries) · rest of 51–60 optional | Code Observer pattern — implement a reactive event bus | Striver Step 9 Monotonic: Remove K Digits, 132 Pattern |
+| **Tue** | `lld` 61, 66, 70 (persistence boundary, test doubles, testable design) · rest of 61–70 optional | Code Strategy pattern — pluggable sorting + pluggable pricing | Striver Step 9 Monotonic: Sliding Window Maximum, Maximum Width Ramp |
+| **Wed** | `lld` 72, 74, 78 (thread safety, idempotency, retry responsibility) · rest of 71–80 optional | Code: refactor a messy interface into a clean API design | Striver Step 10: Max Consecutive Ones III, Fruits into Baskets |
+| **Thu** | `lld` 81, 87, 90 (API design, class diagrams, LLD framework) · rest of 81–90 optional | Draw UML for: UserService + OrderService + PaymentService interaction | Striver Step 10: Longest Substring Without Repeating, Max Points Obtainable |
 | **Fri** | `lld` 91–93 (framework + Tic-Tac-Toe + Snake & Ladder) | Code Tic-Tac-Toe — full OOP, board, players, win detection, draw | Striver Step 10: Binary Subarrays With Sum, Count Nice Subarrays |
 | **Sat** | **REVISION A:** Re-do 2 design patterns you found confusing (from memory) | **REVISION B:** System Overflow — "Partitioning & Sharding" cards (preview Sprint 4) | **MOCK LLD #4:** "Design Tic-Tac-Toe (for N players, NxN board)" — 45 min |
 | **Sun** | **REVISION C:** Draw all 23 GoF patterns on one whiteboard (category: creational/structural/behavioral) | **REVISION D:** 1-page: "Pattern selection guide — problem → pattern mapping" | Striver Step 10: Longest Repeating Character Replacement, Minimum Window Substring |
@@ -468,7 +463,7 @@
 
 ### Week 10 — Feb 22–28 | LLD Classic Problems Batch 1 + Striver Step 10 Finish + Step 11
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
 | **Mon** | `lld` phase 94 (Vending Machine) | Code Vending Machine — State Machine pattern, inventory, payment, change | Striver Step 10: Subarray with K Different Integers, Count Subarrays where Max ≥ K |
 | **Tue** | `lld` phase 95 (Parking Lot) | Code Parking Lot — floors, slots, different vehicle types, ticket system, fees | Striver Step 10 finish: Number of Substrings Containing All 3 Chars |
@@ -482,7 +477,7 @@
 
 ### Week 11 — Mar 1–7 | LLD Classic Problems Batch 2 + Striver Step 11 Hard + Step 12
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
 | **Mon** | `lld` phase 99 (Splitwise) | Code Splitwise — group expenses, debt simplification graph algorithm | Striver Step 11 Hard: IPO, Maximum Sum Combinations |
 | **Tue** | `lld` phase 100 (Movie Ticket Booking — concurrent seat locking!) | Code Movie Ticket — concurrent seat locking using ReentrantLock + optimistic concurrency | Striver Step 12 Easy: Assign Cookies, Jump Game I, Lemonade Change |
@@ -496,7 +491,7 @@
 
 ### Week 12 — Mar 8–14 | LLD Batch 3 + Striver Step 12 Hard + Step 13 Trees Start
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
 | **Mon** | `lld` phase 104 (Ride Sharing) | Code Ride Sharing — driver/rider matching, surge pricing, trip state machine | Striver Step 12 Hard: Valid Parenthesis String, Buy & Sell Stocks Greedy |
 | **Tue** | `lld` phase 105 (Logger) | Code Logger — Strategy + Chain of Responsibility + appenders (file, console, remote) | Striver Step 13: BT Traversals — Inorder/Preorder/Postorder (recursive + iterative) |
@@ -510,17 +505,17 @@
 
 ### Week 13 — Mar 15–21 | LLD Capstone + Striver Step 13 Hard + SD Preview
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `lld` 109–120 (advanced problems: payment, inventory, shopping cart, order mgmt, file storage, in-memory DB, message queue, pub-sub, metrics lib, feature flags, access control) | Pick 3 to implement — code end-to-end | Striver Step 13: Morris Traversal, Flatten BT to LL |
-| **Tue** | `lld` 121–132 (refactoring challenges, testing challenge, concurrency challenge, persistence, API evolution, design review skill, tradeoff thinking, pattern selection, anti-patterns catalog, when-not-to-abstract) | Verbal: "Walk me through when you would NOT abstract" — real example | Striver Step 13 Hard: Count Nodes Complete BT, Burning Tree |
-| **Wed** | `lld` 133–136 (LLD ↔ DB / HTTP APIs / Events / System Design integration) | Verbal: "Show me how your LRU Cache design changes when it's distributed" (bridges LLD → SD) | Striver Step 13 Hard: All Nodes Distance K, Min Time to Burn Tree |
-| **Thu** | `lld` 137–147 (interview simulations 1–3, all capstones, final mental model — finish ✅) | Verbal walkthrough of your 5 strongest LLD designs (timed: 3 min each) | Striver Step 13 Hard: Minimum Operations to Halve Array Sum |
-| **Fri** | LLD master review — write personal cheat-sheet: pattern → when to use | Preview `sd`: phases 01–10 (what is SD, start with one machine, bottlenecks) | Striver Step 13: Finish all remaining |
+| **Mon** | `lld` 110, 115, 116 (payment system, in-memory DB, message queue) · rest of 109–120 optional | Pick 3 to implement — code end-to-end | Striver Step 13: Morris Traversal, Flatten BT to LL |
+| **Tue** | `lld` 125, 128, 130 (concurrency challenge, design review skill, pattern selection) · rest of 121–132 optional | Verbal: "Walk me through when you would NOT abstract" — real example | Striver Step 13 Hard: Count Nodes Complete BT, Burning Tree |
+| **Wed** | `lld` 133, 135, 136 (LLD and databases, LLD and events, LLD and system design) · rest of 133–136 optional | Verbal: "Show me how your LRU Cache design changes when it's distributed" (bridges LLD → SD) | Striver Step 13 Hard: All Nodes Distance K, Min Time to Burn Tree |
+| **Thu** | `lld` 137, 141 (interview sim 1, booking engine capstone) · rest of 137–147 optional | Verbal walkthrough of your 5 strongest LLD designs (timed: 3 min each) | Striver Step 13 Hard: Minimum Operations to Halve Array Sum |
+| **Fri** | LLD master review — write personal cheat-sheet: pattern → when to use | Preview `sd` 03, 04 (identify bottlenecks, latency vs throughput) · rest of 01–10 optional | Striver Step 13: Re-solve 2 problems you flagged this step (no new problems) |
 | **Sat** | **REVISION A:** Full 45-min LLD mock — "Design a Stock Brokerage Order Book" | **REVISION B:** System Overflow — "Database Design" deeper cards | **Debrief:** What would a staff engineer critique about your design? |
 | **Sun** | **REVISION C:** Re-do your weakest LLD problem (no reference, 30 min) | **REVISION D:** Behavioral STAR: "Tell me about your best OOP design decision" | Sprint 3 complete 🎉 |
 
-**Sprint 3 Striver: Steps 9–13 ≈ 130 problems → ~350 total**
+**Sprint 3 Striver: Steps 9–13 ≈ 60 problems → ~170 total**
 
 ---
 
@@ -537,13 +532,13 @@
 
 ### Week 14 — Mar 22–28 | SD Scaling + Caching + Striver Step 14 BST
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `sd` 01–20 (SD intro, start with one machine, bottlenecks, latency/throughput/percentiles, vertical/horizontal scaling, load balancers, stateless services) | `sd` 21–38 (reverse proxy, data modeling, DB choice framework, primary keys, distributed ID generation) | Striver Step 14: Search/Insert/Delete in BST, Ceil/Floor in BST |
-| **Tue** | `sd` 39–56 (indexes in SD, read scaling, replication, replication lag, read-after-write, consistency models) | `sd` 57–65 (CAP theorem deep dive, PACELC intuition, DB failover) | Striver Step 14: Kth Smallest/Largest in BST, Validate BST |
-| **Wed** | `sd` 66–82 (caching: cache-aside/write-through/write-behind, invalidation, eviction, stampede, hot keys, CDN) | `sd` 83–100 (async: queues, at-least-once, idempotency, retry, backoff/jitter, DLQ, event-driven, pub/sub, event log) | Striver Step 14: LCA in BST, Construct BST from Preorder, BST Iterator |
-| **Thu** | `sd` 101–117 (queue vs log, consumer lag, backpressure, partitioning, consistent hashing, hash slots, range partitioning, shard key selection) | `sd` 118–126 (cross-shard queries, rebalancing, replication + partitioning, quorums) | Striver Step 14: Size of Largest BST in BT, Recover BST, Two Sum in BST |
-| **Fri** | `sd` 127–143 (leader-based/leaderless replication, conflict resolution, time in DS, logical clocks, vector clocks, coordination problem) | `sd` 144–158 (leader election, consensus, Raft, consensus vs replication, distributed locks, fencing tokens, 2PC, saga) | Striver Step 15 Graphs: Representation (Adj Matrix/List), BFS, DFS |
+| **Mon** | `sd` 05, 15, 19 (percentiles, distributed ID generation, replication lag) · rest of 01–20 optional | `sd` 22, 29 (CAP from first principles, cache stampede) · rest of 21–38 optional | Striver Step 14: Search/Insert/Delete in BST, Ceil/Floor in BST |
+| **Tue** | `sd` 43, 48, 51 (queue vs log, consistent hashing, shard key selection) · rest of 39–56 optional | `sd` 60, 65 (logical clocks, Raft mental model) · rest of 57–65 optional | Striver Step 14: Kth Smallest/Largest in BST, Validate BST |
+| **Wed** | `sd` 68, 71, 73 (fencing tokens, saga pattern, transactional outbox) · rest of 66–82 optional | `sd` 85, 86 (timeout budgets, retry amplification) · rest of 83–100 optional | Striver Step 14: LCA in BST, Construct BST from Preorder, BST Iterator |
+| **Thu** | `sd` 105, 109, 111 (authorization architecture, distributed tracing, SLI/SLO concepts) · rest of 101–117 optional | `sd` 119, 126 (tail latency amplification, CQRS) · rest of 118–126 optional | Striver Step 14: Size of Largest BST in BT, Recover BST, Two Sum in BST |
+| **Fri** | `sd` 127, 136, 141 (event sourcing, hot celebrity problem, distributed cache system) · rest of 127–143 optional | `sd` 145, 153 (distributed lock service, chat system) · rest of 144–158 optional | Striver Step 15 Graphs: Representation (Adj Matrix/List), BFS, DFS |
 | **Sat** | **REVISION A:** Draw all 10 SD levers from memory on paper (scaling, caching, queuing, partitioning, replication, consensus, CDN, rate limiting, resilience, observability) | **REVISION B:** System Overflow — "Replication & Consistency" cards + "Partitioning & Sharding" cards | **MOCK SD #1:** "Design a URL Shortener" (60 min) |
 | **Sun** | **REVISION C:** Write your personal "10-step SD framework" in your own words | **REVISION D:** Behavioral STAR: "Tell me about the biggest distributed system challenge you solved" | Striver Step 15: Detect Cycle Undirected (BFS + DFS), Bipartite Check |
 
@@ -551,10 +546,10 @@
 
 ### Week 15 — Mar 29 – Apr 4 | SD Distributed Systems + Resilience + Striver Step 15 Topo
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `sd` 159–173 (orchestration vs choreography, transactional outbox, CDC, search, object storage, content delivery, rate limiting, distributed RL) | `sd` 174–188 (load shedding, circuit breakers, bulkheads, timeout budgets, retry amplification, graceful degradation) | Striver Step 15 Topo: Detect Cycle Directed, Topo Sort — BFS (Kahn's) + DFS |
-| **Tue** | `sd` 189–201 (availability, reliability, fault domains, redundancy, SPOF, multi-AZ, multi-region, DR, backups, capacity planning — finish ✅) | Back-of-envelope practice: calculate QPS/storage/bandwidth for Twitter, YouTube, Uber | Striver Step 15 Topo: Course Schedule I & II, Find Eventual Safe States |
+| **Mon** | `sd` 166, 169, 170 (ticket booking, payment system, digital wallet ledger) · rest of 159–173 optional | `sd` 179, 185 (distributed KV store, interview framework) · rest of 174–188 optional | Striver Step 15 Topo: Detect Cycle Directed, Topo Sort — BFS (Kahn's) + DFS |
+| **Tue** | `sd` 192, 196, 198 (capstone event-driven order platform, capstone tiny distributed KV store, failure day) · rest of 189–200 optional | Back-of-envelope practice: calculate QPS/storage/bandwidth for Twitter, YouTube, Uber | Striver Step 15 Topo: Course Schedule I & II, Find Eventual Safe States |
 | **Wed** | SD deep design: Chat System (phases 153–154) — verbal walkthrough 60 min | Focus: WebSocket vs SSE, message storage, presence system, delivery receipts | Striver Step 15 Topo: Alien Dictionary, Prerequisite Tasks |
 | **Thu** | SD deep design: News Feed / Twitter Timeline (phases 156–158) | Focus: fanout on write vs read, celebrity problem (hot-celebrity), timeline storage | Striver Step 15 Shortest Path: Dijkstra, Bellman-Ford, Floyd-Warshall |
 | **Fri** | SD deep design: YouTube / Netflix (phases 159–160) | Focus: upload pipeline, transcoding, CDN strategy, recommendation (no ML needed), billing | Striver Step 15 SP: Network Delay Time, Cheapest Flights Within K Stops |
@@ -565,7 +560,7 @@
 
 ### Week 16 — Apr 5–11 | SD Real Systems Part 1 + Striver Step 15 MST
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
 | **Mon** | SD deep design: Dropbox / Cloud Storage (phase 161) | Focus: chunking, dedup, sync conflicts (CRDTs concept), metadata vs blob, versioning | Striver Step 15 MST: Prim's, Kruskal's, Min Spanning Tree |
 | **Tue** | SD deep design: Uber / Ride Sharing (phase 164) | Focus: geospatial indexing (geohash, quadtrees), driver matching, dynamic pricing, trip FSM | Striver Step 15 DSU: Disjoint Set Union (by rank + path compression) |
@@ -579,17 +574,17 @@
 
 ### Week 17 — Apr 12–18 | SD Real Systems Part 2 + Striver Step 15 Finish
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
 | **Mon** | SD deep design: Distributed Job Scheduler (phase 175) | Focus: heartbeats, leader election, at-least-once execution, idempotency, retry storms | Striver Step 15: Number of Islands II (DSU), Most Stones Removed |
-| **Tue** | SD deep design: Distributed KV Store (phase 179) | Focus: LSM tree, bloom filters, SSTables, compaction strategies, Raft integration | Striver Step 15: Finish all remaining graph problems |
+| **Tue** | SD deep design: Distributed KV Store (phase 179) | Focus: LSM tree, bloom filters, SSTables, compaction strategies, Raft integration | Striver Step 15: Re-solve 2 problems you flagged this step (no new problems) |
 | **Wed** | SD deep design: Stock Exchange CLOB (phase 172) | Focus: order book, matching engine, price-time priority, market/limit orders, clearing | Striver Step 15 — All done ✅ Review all graph patterns sheet |
 | **Thu** | SD interview simulations 1 & 2 (phases 186–187) — full format | Debrief both: what trade-offs did I miss? What did I communicate poorly? | Striver: Hard graph problem — Alien Dictionary revisit |
 | **Fri** | Refine personal SD playbook — add learnings from all 4 mocks so far | Back-of-envelope drills: 5 more systems (search engine, Dropbox, stock exchange) | Striver: Company-tagged hard problem |
 | **Sat** | **REVISION A:** SD capstones 191–196 (URL shortener, event-driven order platform, real-time chat, distributed cache, distributed queue, tiny KV store) | **REVISION B:** System Overflow — "Caching Patterns" deeper cards | **MOCK SD #4:** "Design a Distributed Cache" (60 min) |
-| **Sun** | **REVISION C:** SD capstones 197–200 (social feed, failure day, architecture review, final design challenge) | **REVISION D:** 1-page: "My SD interview playbook — 10 steps, key trade-offs per step" | Sprint 4 complete 🎉 — all 201 SD phases done! |
+| **Sun** | **REVISION C:** SD capstones 197–200 (social feed, failure day, architecture review, final design challenge) | **REVISION D:** 1-page: "My SD interview playbook — 10 steps, key trade-offs per step" | Sprint 4 complete 🎉 — SD core phases done! |
 
-**Sprint 4 Striver: Steps 14–15 ≈ 70 problems → ~420 total**
+**Sprint 4 Striver: Steps 14–15 ≈ 45 problems → ~215 total**
 
 ---
 
@@ -602,13 +597,13 @@
 
 ### Week 18 — Apr 19–25 | K8s + Striver Step 16 DP 1D + 2D
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `k8s` 01–22 (why K8s, desired state, reconciliation, API server, etcd, pods, nodes, scheduling, requests/limits) | `k8s` 23–44 (labels, selectors, ReplicaSet, Deployments, rollouts, readiness/liveness/startup probes) | Striver Step 16: Climbing Stairs, Frog Jump, Frog Jump K distances, Ninja's Training |
-| **Tue** | `k8s` 45–66 (Services, ClusterIP, DNS, NodePort, LoadBalancer, Ingress, CNI, ConfigMap, Secrets, Volumes, PVs, StatefulSets) | `k8s` 67–80 (DaemonSet, Jobs, CronJobs, Namespaces, ResourceQuota, RBAC, ServiceAccounts, admission control) | Striver Step 16 1D: House Robber I & II, Maximum Alternating Subsequence Sum |
-| **Wed** | `k8s` 81–100 (NetworkPolicy, scheduling constraints, taints/tolerations, topology spread, PDB, HPA, VPA, canary, graceful shutdown) | `k8s` 101–121 (finish: control plane deep-dive, custom resources, operators, GitOps, Helm, Kustomize, observability, security, failure labs, projects, build mini K8s) | Striver Step 16 2D: Unique Paths I & II, Minimum Path Sum, Triangle |
+| **Mon** | `k8s` 03, 10, 13 (reconciliation loops, scheduling from scratch, OOM and CPU throttling) · rest of 01–22 optional | `k8s` 25, 33 (Service from first principles, K8s networking mental model) · rest of 23–44 optional | Striver Step 16: Climbing Stairs, Frog Jump, Frog Jump K distances, Ninja's Training |
+| **Tue** | `k8s` 52, 60, 66 (RBAC, HPA, graceful shutdown) · rest of 45–66 optional | `k8s` 72, 75 (broken pod labs, control plane components) · rest of 67–80 optional | Striver Step 16 1D: House Robber I & II, Maximum Alternating Subsequence Sum |
+| **Wed** | `k8s` 84, 88, 100 (build a tiny controller, GitOps, multi-node failure lab) · rest of 81–100 optional | `k8s` 107, 119 (K8s anti-patterns, K8s in system design) · rest of 101–122 optional | Striver Step 16 2D: Unique Paths I & II, Minimum Path Sum, Triangle |
 | **Thu** | SD verbal: "Design a microservices platform on K8s + AWS EKS" | Focus: ingress (ALB), service mesh basics (Istio mTLS — 30-min read), GitOps with ArgoCD | Striver Step 16 2D: Minimum Falling Path Sum, Cherry Pickup II |
-| **Fri** | `cicd` 01–15 (CI from first principles, testing pipelines, caching, dependency management) | `cicd` 16–31 (finish: deployment strategies, blue/green, canary, feature flags, mobile/multi-service variants, failure labs, capstones) | Striver Step 16 Subsequences: Subset Sum, Partition Equal Subset Sum, Count Subsets with Sum K |
+| **Fri** | `cicd` 02, 04, 14 (CI from first principles, testing pipelines, deployment strategies) · rest of 01–15 optional | `cicd` 16, 24 (database migrations, progressive delivery) · rest of 16–30 optional | Striver Step 16 Subsequences: Subset Sum, Partition Equal Subset Sum, Count Subsets with Sum K |
 | **Sat** | **REVISION A:** K8s deep drill — draw the full path of a request from browser → pod | **REVISION B:** System Overflow — "Resilience & Service Patterns" cards (deeper pass) | **MOCK SD #5:** "Design Uber's Dispatch System" (peer mock on interviewing.io) |
 | **Sun** | **REVISION C:** Verbal: "Explain how K8s scheduler works — step by step" (5 min, no notes) | **REVISION D:** Behavioral STAR: "Tell me about a time you improved deployment speed/reliability" | Striver Step 16 Subsequences: Partition Min Difference, Count Partitions |
 
@@ -616,21 +611,21 @@
 
 ### Week 19 — Apr 26 – May 2 | Elasticsearch + Striver Step 16 DP Strings + LIS
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `es` 01–22 (why search engines, inverted index, tokenization, BM25, ES architecture: sharding/replication/routing) | `es` 23–44 (query DSL, aggregations, mappings, analyzers, relevance tuning, percolator) | Striver Step 16 Strings: LCS, Print LCS, Longest Common Substring |
-| **Tue** | `es` 45–66 (performance: bulk indexing, refresh intervals, segment merging, ILM, cross-cluster search) | `es` 67–88 (finish: vector search, hybrid search, anti-patterns, when ES is wrong, SD with ES, final mental model) | Striver Step 16 Strings: Edit Distance, Wildcard Matching, Regular Expression Matching |
+| **Mon** | `es` 02, 05, 15 (build an inverted index, analyzer pipeline, BM25) · rest of 01–22 optional | `es` 34, 42 (segments, sharding from first principles) · rest of 23–44 optional | Striver Step 16 Strings: LCS, Print LCS, Longest Common Substring |
+| **Tue** | `es` 45, 55, 57 (query then fetch, hot shards, pagination) · rest of 45–66 optional | `es` 75, 86 (aliases and zero-downtime index migration, system design with ES) · rest of 67–88 optional | Striver Step 16 Strings: Edit Distance, Wildcard Matching, Regular Expression Matching |
 | **Wed** | Integration: "Design a search system using ES + Kafka + Redis" verbal | Focus: indexing pipeline, relevance ranking, faceted search, autocomplete layer | Striver Step 16 Strings: Distinct Subsequences, Shortest Common Supersequence |
 | **Thu** | SD verbal: "Design a system you've actually built at work" (use real experience) | Write it up with actual numbers: scale, bottlenecks, decisions made | Striver Step 16 LIS: LIS (patience sorting), Print LIS, Largest Divisible Subset |
 | **Fri** | SD broken architecture challenges (phases 182–184) + tradeoff challenges (183) | Architecture comparison (phase 184) + SD interview framework (phase 185) | Striver Step 16 LIS: Video Stitching, Max Length of Pair Chain, Number of LIS |
 | **Sat** | **REVISION A:** Draw Elasticsearch architecture from memory — sharding, replication, routing, query lifecycle | **REVISION B:** System Overflow — "Search & Ranking Systems" cards | **MOCK SD #6:** "Design a Search System for an e-commerce platform" (60 min) |
-| **Sun** | **REVISION C:** Hybrid search: re-read 30-min article on keyword + vector search integration | **REVISION D:** Behavioral STAR: "Describe a time you improved system observability" | Striver Step 16 LIS: All remaining |
+| **Sun** | **REVISION C:** Hybrid search: re-read 30-min article on keyword + vector search integration | **REVISION D:** Behavioral STAR: "Describe a time you improved system observability" | Striver Step 16: Re-solve 2 problems you flagged this step (no new problems) |
 
 ---
 
 ### Week 20 — May 3–9 | Infra Review + Striver Step 16 DP Stocks + Partition
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
 | **Mon** | Infra integration review — Docker + K8s + CI/CD + ES: how they all connect in a real system | Design: "How would you migrate a monolith to microservices on K8s?" full verbal | Striver Step 16 Stocks: Buy & Sell I, II, III, IV |
 | **Tue** | SD simulations 3 & 4 (phases 188–189) — full format timed | Debrief both | Striver Step 16 Stocks: With Cooldown, With Transaction Fee |
@@ -638,9 +633,9 @@
 | **Thu** | Company-specific SD: "Design Google Maps routing" (covers graphs, geospatial, real-time updates) | Focus: road graph, Dijkstra at scale, ETA prediction, tile-based map rendering | Striver Step 16 Partition DP: Burst Balloons, Palindrome Partitioning II |
 | **Fri** | Company-specific SD: "Design Facebook's News Feed at Meta scale" | Focus: ranking model, feed generation, caching, real-time updates, privacy controls | Striver Step 16 DP Squares: Count Square Submatrices, Maximal Rectangle |
 | **Sat** | **REVISION A:** Re-draw your personal SD framework — update it with learnings from all 6 mocks | **REVISION B:** System Overflow — "Big Data Systems" cards (preview Sprint 6) | **MOCK SD #7:** Full peer mock — "Design Stripe's Payment Processing System" |
-| **Sun** | **REVISION C:** Sprint 5 weak-spot drill (which SD topic do you fumble most — re-study it) | **REVISION D:** Behavioral STAR: "Tell me about a time you dealt with technical debt" | Striver Step 16: Finish all remaining DP patterns |
+| **Sun** | **REVISION C:** Sprint 5 weak-spot drill (which SD topic do you fumble most — re-study it) | **REVISION D:** Behavioral STAR: "Tell me about a time you dealt with technical debt" | Striver Step 16: Re-solve 2 problems you flagged this step (no new problems) |
 
-**Sprint 5 Striver: Step 16 DP ≈ 100 problems → ~520 total**
+**Sprint 5 Striver: Step 16 DP ≈ 40 problems → ~255 total**
 
 ---
 
@@ -653,13 +648,13 @@
 
 ### Week 21 — May 10–16 | NoSQL Deep-Dive + Striver Step 17 Tries
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `nosql` 01–40 (why NoSQL, access patterns first, document model, MongoDB: queries, aggregation pipeline, indexing) | `nosql` 41–80 (column-family, Cassandra: data model, partition key, replication, consistency levels) | Striver Step 17: Implement Trie I, Implement Trie II |
-| **Tue** | `nosql` 81–120 (Cassandra: compaction, tombstones, anti-patterns; DynamoDB: partition key, sort key, GSI, LSI) | `nosql` 121–160 (DynamoDB: single-table design, transactions, Streams; graph DBs: Neo4j, Cypher) | Striver Step 17: Complete String, Count Distinct Substrings |
-| **Wed** | `nosql` 161–200 (time series, InfluxDB, vector DBs, pgvector, search vs NoSQL, choosing the right DB) | `nosql` 201–264 (finish: advanced patterns, multi-model, hybrid approaches, consistency trade-offs, all remaining) | Striver Step 17: Max XOR of Two Numbers in Array, Max XOR with Element from Array |
+| **Mon** | `nosql` 04, 14, 18 (access patterns, consistent hashing, quorum intuition) · rest of 01–40 optional | `nosql` 58, 75 (ESR rule, Cassandra partition key) · rest of 41–80 optional | Striver Step 17: Implement Trie I, Implement Trie II |
+| **Tue** | `nosql` 95, 96, 101 (compaction, tombstones, consistency levels) · rest of 81–120 optional | `nosql` 124, 126 (single-table design, DynamoDB hot partitions) · rest of 121–160 optional | Striver Step 17: Complete String, Count Distinct Substrings |
+| **Wed** | `nosql` 196, 197, 200 (leaderless replication, quorum reads/writes deep, vector clocks) · rest of 161–200 optional | `nosql` 204, 253 (CAP theorem correctly, project tiny distributed KV) · rest of 201–264 optional | Striver Step 17: Max XOR of Two Numbers in Array, Max XOR with Element from Array |
 | **Thu** | Verbal: "When would you use Cassandra vs DynamoDB vs MongoDB?" — full trade-off answer | Verbal: "How does Cassandra's read/write path work?" — internals | Striver Step 17: All done ✅ — review Trie problems sheet |
-| **Fri** | `sre` 01–12 (production foundations, observability, OpenTelemetry, Prometheus, alerting, Grafana dashboards) | `sre` 13–23 (finish: SLOs, error budgets, on-call, incident management, advanced observability, chaos engineering, broken production labs, capstones) | Striver Step 18: KMP Algorithm, Z-Algorithm |
+| **Fri** | `sre` 02, 05, 06 (observability from first principles, alerting, SLIs/SLOs/error budgets) · rest of 01–12 optional | `sre` 13, 20 (chaos and failure engineering, broken production labs) · rest of 13–22 optional | Striver Step 18: KMP Algorithm, Z-Algorithm |
 | **Sat** | **REVISION A:** NoSQL cheat-sheet — draw access pattern → DB choice decision tree | **REVISION B:** System Overflow — "Database Design" (advanced pass: NoSQL-specific cards) | **MOCK SD #8:** "Design a Social Graph (Facebook friends of friends)" (60 min) |
 | **Sun** | **REVISION C:** Verbal: "How would you design observability for a microservices system from scratch?" | **REVISION D:** Behavioral STAR: "Tell me about a production incident you led — full timeline" | Striver Step 18: Minimum Characters to Make String Palindrome, Shortest Palindrome |
 
@@ -667,12 +662,12 @@
 
 ### Week 22 — May 17–23 | AWS + AI Engineering + Striver Step 18
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `aws` 00–06 (cloud foundations, IAM deep-dive, VPC, EC2, S3, RDS/Aurora, SQS/SNS/EventBridge) | `aws` 07–12 (finish: Lambda, API Gateway, EKS, CloudWatch/X-Ray, CDK/Terraform concepts, reliability, cost optimization, capstones) | Striver Step 18: Count Occurrences of Pattern, Rabin-Karp, Interleaving Strings |
-| **Tue** | `ai-eng` 01–10 (math foundations, ML fundamentals, deep learning, CV, NLP, transformers, LLMs, fine-tuning) | `ai-eng` 11–19 (production ML, MLOps, multi-agent, autonomous systems, infra and production, ethics, capstones) | Striver Step 18: Palindromic Substrings, Count Palindromic Substrings |
-| **Wed** | `ai-sys` parts 01–10 (model execution, compilers, GPU kernels, inference optimization, training, distributed training) | `ai-sys` parts 11–19 (finish: serving systems, KV cache, RAG, model eval, AI performance, broken AI systems, capstones) | Striver Step 18: Longest Palindromic Subsequence, Count Different Palindromic Subsequences |
-| **Thu** | SD verbal: "Design a system like ChatGPT" (LLM serving, RAG, vector search, token streaming, rate limiting) | SD verbal: "How do you A/B test ML models safely in production?" | Striver Step 18: Finish remaining |
+| **Mon** | `aws` 01, 02, 06 (IAM and security, networking and VPC, databases and caching) · rest of 00–06 optional | `aws` 07, 11 (messaging and events, reliability and cost) · rest of 07–12 optional | Striver Step 18: Count Occurrences of Pattern, Rabin-Karp, Interleaving Strings |
+| **Tue** | `ai-eng` 07, 10 (transformers deep dive, LLMs from scratch) · rest of 01–10 optional | `ai-eng` 11, 14 (LLM engineering, agent engineering) · rest of 11–19 optional | Striver Step 18: Palindromic Substrings, Count Palindromic Substrings |
+| **Wed** | `ai-sys` parts 01, 04, 10 (model execution, inference optimization, retrieval systems) · rest of 01–10 optional | `ai-sys` parts 13, 16 (production agent reliability, AI system performance) · rest of 11–19 optional | Striver Step 18: Longest Palindromic Subsequence, Count Different Palindromic Subsequences |
+| **Thu** | SD verbal: "Design a system like ChatGPT" (LLM serving, RAG, vector search, token streaming, rate limiting) | SD verbal: "How do you A/B test ML models safely in production?" | Striver Step 18: Re-solve 2 problems you flagged this step (no new problems) |
 | **Fri** | SD verbal: "Design a recommendation system" (collaborative filtering vs content-based, embedding store, serving) | SD verbal: "How would you design cloud cost optimization for a startup spending $500K/month?" | Striver: Company-tagged hard — Google set (2 problems) |
 | **Sat** | **REVISION A:** "Design a RAG-based Document Q&A system" — draw full architecture | **REVISION B:** System Overflow — "ML System Design" cards | **MOCK SD #9:** "Design a RAG Q&A system" or "Design YouTube's Recommendation System" (60 min) |
 | **Sun** | **REVISION C:** AWS architecture: draw a production microservices system on AWS (EKS + RDS + S3 + CloudWatch + SQS) | **REVISION D:** Behavioral STAR: "Tell me about a time you improved infrastructure costs" | Striver: Company-tagged hard — Meta set (2 problems) |
@@ -687,26 +682,26 @@ No new material. Finish anything that slipped in Weeks 1–22, redo your weakest
 
 ### Week 23–24 — May 29 – Jun 6 | Data Engineering + Contest Mode + Final Differentiation
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Sun May 30** | `data-eng` 01–60 (what is DE, CSV/Parquet, batch processing, ETL, Spark basics, data warehouses) | `data-eng` 61–120 (stream processing, Flink, Lambda/Kappa, data quality, freshness, schema evolution) | Striver: Amazon tagged hard (2 problems) |
-| **Mon May 31** | `data-eng` 121–201 (finish: data lakes, Iceberg, Delta Lake, Airflow orchestration, ML pipelines, feature stores, capstones) | `olap` 01–80 (OLTP vs OLAP, columnar storage, DuckDB, ClickHouse, Druid, Pinot for real-time analytics) | Striver: Microsoft tagged hard (2 problems) |
-| **Tue Jun 1** | Verbal: "How would you design a real-time analytics pipeline for an e-commerce platform?" | Verbal: "Explain Lambda vs Kappa architecture — when to use each" | Striver: Stripe/Uber tagged hard (2 problems) |
-| **Wed Jun 2** | Differentiation summary: write "5 technical things I know that most SDE candidates don't" | Deep review: all 8 advanced topics — what are your top 3 differentiators? | Striver: 90-min contest simulation (2 med + 1 hard) |
-| **Thu Jun 3** | `linux` deep revisit: eBPF/bpftrace, io_uring concept (30-min reads each, modern production tools) | Review Java 21 virtual threads (Project Loom) — modern concurrency model | Striver: 90-min contest simulation (2 med + 1 hard) |
-| **Sat Jun 5** | **REVISION A:** Full SD verbal — "Design a Data Pipeline for a streaming analytics platform" | **REVISION B:** System Overflow — "Data Processing Patterns" + "Big Data Systems" cards | **MOCK SD #10:** Peer mock — "Design Databricks / Spark Streaming ingestion system" |
-| **Sun Jun 6** | **REVISION C:** Sprint 6 gap drill — 2 topics you're weakest in | **REVISION D:** Behavioral STAR: "Tell me about a time you handled a system with inconsistent/bad data" | Striver: 90-min contest (2 med + 1 hard) |
-| **Mon Jun 7** | Full sprint review — all 6 sprints, what's strong, what needs more work | Company-specific research: read engineering blogs of top 5 target companies | Striver: 90-min contest (2 med + 1 hard) |
-| **Sat Jun 12** | **REVISION A:** Full 2-hr mock loop — DSA (45) + SD (60) + LLD (45) | **REVISION B:** System Overflow — any 2 weak topics | Sprint 6 complete 🎉 |
+| **Sat May 29** | `data-eng` 07, 15, 25 (row vs columnar, idempotent pipelines, star schema) · rest of 01–60 optional | `data-eng` 72, 85 (CDC first principles, exactly-once semantics) · rest of 61–120 optional | Striver: Amazon tagged hard (2 problems) |
+| **Sun May 30** | `data-eng` 125, 141, 193 (event deduplication, backpressure, capstone real-time event platform) · rest of 121–200 optional | `olap` 22, 32 (build tiny column store, vectorized execution engine) · rest of 01–80 optional | Striver: Microsoft tagged hard (2 problems) |
+| **Mon May 31** | Verbal: "How would you design a real-time analytics pipeline for an e-commerce platform?" | Verbal: "Explain Lambda vs Kappa architecture — when to use each" | Striver: Stripe/Uber tagged hard (2 problems) |
+| **Tue Jun 1** | Differentiation summary: write "5 technical things I know that most SDE candidates don't" | Deep review: all 8 advanced topics — what are your top 3 differentiators? | Striver: 90-min contest simulation (2 med + 1 hard) |
+| **Wed Jun 2** | `linux` deep revisit: eBPF/bpftrace, io_uring concept (30-min reads each, modern production tools) | Review Java 21 virtual threads (Project Loom) — modern concurrency model | Striver: 90-min contest simulation (2 med + 1 hard) |
+| **Thu Jun 3** | **REVISION A:** Full SD verbal — "Design a Data Pipeline for a streaming analytics platform" | **REVISION B:** System Overflow — "Data Processing Patterns" + "Big Data Systems" cards | **MOCK SD #10:** Peer mock — "Design Databricks / Spark Streaming ingestion system" |
+| **Fri Jun 4** | **REVISION C:** Sprint 6 gap drill — 2 topics you're weakest in | **REVISION D:** Behavioral STAR: "Tell me about a time you handled a system with inconsistent/bad data" | Striver: 90-min contest (2 med + 1 hard) |
+| **Sat Jun 5** | Full sprint review — all 6 sprints, what's strong, what needs more work | Company-specific research: read engineering blogs of top 5 target companies | Striver: 90-min contest (2 med + 1 hard) |
+| **Sun Jun 6** | **REVISION A:** Full 2-hr mock loop — DSA (45) + SD (60) + LLD (45) | **REVISION B:** System Overflow — any 2 weak topics | Sprint 6 complete 🎉 |
 
-**Sprint 6 Striver: Steps 17–18 + company-tagged ≈ 60 problems → ~580 total**
+**Sprint 6 Striver: Steps 17–18 + company-tagged ≈ 40 problems → ~295 total**
 
 ---
 
 ## 🔶 Sprint 7 — Staff Engineering + Behavioral
 **Weeks 25–28 | Jun 7, 2027 – Jul 4, 2027**  
 **Repo:** `staff` (201 phases — all)  
-**Striver:** Maintenance — 8–10 company-tagged hard problems/week
+**Striver:** Maintenance — 3–4 company-tagged problems/week
 
 > [!IMPORTANT]
 > Read `staff` `phase-00-what-changes-at-staff-level` through `phase-10` on **Day 1 of Sprint 7 morning**, before anything else. This reframes your mindset for the entire sprint.
@@ -715,39 +710,39 @@ No new material. Finish anything that slipped in Weeks 1–22, redo your weakest
 
 ### Week 25 — Technical Vision + Architecture Leadership
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `staff` 00–15 (what changes at staff level, output vs outcome, force multiplier, choosing problems, technical strategy) | `staff` 16–30 (architecture leadership, tech debt taxonomy, intentional debt, debt prioritization) | Striver: Google tagged hard (2 problems) |
-| **Tue** | `staff` 31–45 (roadmaps as bets, dependency mapping, critical path, project shaping, thin slices, milestones) | Practice verbal: "Walk me through how you drive a technical strategy for your team" | Striver: Meta tagged hard (2 problems) |
-| **Wed** | `staff` 46–60 (risk management, probability-impact, pre-mortems, retire risk early, stakeholder mapping, understanding incentives) | Practice verbal: "Tell me about a time you identified risk others missed" | STAR: "biggest technical decision you drove" |
-| **Thu** | `staff` 61–75 (influence without authority, building trust, dissecting disagreements, disagree-and-commit, escalation) | Practice verbal: "How do you handle a senior engineer who disagrees with your architecture?" | STAR: "conflict with a peer engineer — outcome" |
-| **Fri** | `staff` 76–90 (meeting design, when not to meet, technical writing, executive summary, audience adaptation, RFC authoring) | Write: a mock RFC for a database migration (title, problem, proposal, alternatives, risks) | STAR: "influencing across teams without authority" |
-| **Sat** | **REVISION A:** `staff` 91–100 (RFC failure modes, ADRs, status reporting, bad news early) | **REVISION B:** Full behavioral mock #1 — 45 min, 5 STAR stories back-to-back | **Debrief:** Are your stories crisp, specific, and impact-focused? |
+| **Mon** | `staff` 00, 03, 07 (what changes at staff level, force multiplier, problem framing) · rest of 00–15 optional | `staff` 19, 23 (technical strategy, architecture reviews) · rest of 16–30 optional | Striver: Google tagged hard (2 problems) |
+| **Tue** | `staff` 33, 38, 41 (thin slices, pre-mortems, influence without authority) · rest of 31–45 optional | Practice verbal: "Walk me through how you drive a technical strategy for your team" | Striver: Meta tagged hard (2 problems) |
+| **Wed** | `staff` 48, 51, 53 (technical writing, RFC authoring, ADRs) · rest of 46–60 optional | Practice verbal: "Tell me about a time you identified risk others missed" | STAR: "biggest technical decision you drove" |
+| **Thu** | `staff` 63, 68, 71 (build vs buy, migration strategy, execution leadership) · rest of 61–75 optional | Practice verbal: "How do you handle a senior engineer who disagrees with your architecture?" | STAR: "conflict with a peer engineer — outcome" |
+| **Fri** | `staff` 80, 83, 87 (design reviews, incident leadership, blameless postmortems) · rest of 76–90 optional | Write: a mock RFC for a database migration (title, problem, proposal, alternatives, risks) | STAR: "influencing across teams without authority" |
+| **Sat** | **REVISION A:** `staff` 92, 98, 99 (cloud cost architecture, case architecture, case migration) · rest of 91–100 optional | **REVISION B:** Full behavioral mock #1 — 45 min, 5 STAR stories back-to-back | **Debrief:** Are your stories crisp, specific, and impact-focused? |
 | **Sun** | **REVISION C:** Rewrite your weakest 2 STAR stories — tighten the impact statement | **REVISION D:** 1-page: "My leadership philosophy — how I make decisions, grow teams, handle conflict" | Striver: Amazon tagged hard (2 problems) |
 
 ---
 
 ### Week 26 — Execution, Mentoring, Incidents, Product
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `staff` 101–115 (product partnership, discovery, support as signal, analytics, funnel, retention, devex as product, build vs buy) | Practice verbal: "How do you partner with a PM on a feature with unclear requirements?" | STAR: "led a platform/product initiative end-to-end" |
-| **Tue** | `staff` 116–130 (platform vs product, standardization, paved roads, migration leadership, migration strategy, adoption, deprecation) | Practice verbal: "Walk me through how you led a major migration" | STAR: "migrating a legacy system — decisions, resistance, outcome" |
-| **Wed** | `staff` 131–145 (execution, single ownership, delegation with context, context distribution, decision bottlenecks, guardrails) | Practice verbal: "How do you scale yourself as a staff engineer?" | STAR: "mentoring someone from junior to senior" |
-| **Thu** | `staff` 146–160 (mentoring, sponsorship, staff code reviews, design reviews, teaching questions, creating leaders) | Practice verbal: "Tell me about an engineer you grew significantly" | STAR: "creating a leader — specific actions" |
-| **Fri** | `staff` 161–175 (incident leadership, incident priorities, communication, decisions under pressure, blameless postmortems) | Practice verbal: "Walk me through the most complex incident you led — decision framework?" | STAR: "production incident ownership — timeline" |
-| **Sat** | **REVISION A:** `staff` 176–190 (RCA, contributing factors, corrective actions, reliability investments, security trade-offs, cloud cost architecture) | **REVISION B:** Full behavioral mock #2 — different story set, harder follow-ups | **Debrief** |
+| **Mon** | `staff` 101, 103, 106 (ask: scale, ask: rewrite, cost of delay) · rest of 101–115 optional | Practice verbal: "How do you partner with a PM on a feature with unclear requirements?" | STAR: "led a platform/product initiative end-to-end" |
+| **Tue** | `staff` 119, 120, 126 (systems thinking, Conway's law, strategy document) · rest of 116–130 optional | Practice verbal: "Walk me through how you led a major migration" | STAR: "migrating a legacy system — decisions, resistance, outcome" |
+| **Wed** | `staff` 131, 133, 134 (project rescue, saying no, negotiating scope) · rest of 131–145 optional | Practice verbal: "How do you scale yourself as a staff engineer?" | STAR: "mentoring someone from junior to senior" |
+| **Thu** | `staff` 149, 151, 155 (impact narratives, staff archetypes, when to dive deep) · rest of 146–160 optional | Practice verbal: "Tell me about an engineer you grew significantly" | STAR: "creating a leader — specific actions" |
+| **Fri** | `staff` 167, 173, 175 (confidence calibration, sim architecture conflict, sim availability dilemma) · rest of 161–175 optional | Practice verbal: "Walk me through the most complex incident you led — decision framework?" | STAR: "production incident ownership — timeline" |
+| **Sat** | **REVISION A:** `staff` 181, 185, 190 (drill architecture set, proj platform migration, proj incident command) · rest of 176–190 optional | **REVISION B:** Full behavioral mock #2 — different story set, harder follow-ups | **Debrief** |
 | **Sun** | **REVISION C:** Re-tell your top 3 stories — is the impact quantified? Is the "I" vs "we" balance right? | **REVISION D:** Behavioral STAR: "Tell me about how you improved reliability/cost significantly" | Striver: Microsoft tagged hard (2 problems) |
 
 ---
 
 ### Week 27 — Case Studies + Decision Drills + Company Research
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | `staff` 191–200 (FinOps, cloud cost architecture, case: strategy/product/platform/architecture/migration) | Practice: "You own a brittle payment service at scale. Give me your 6-month plan." (20-min verbal) | STAR: "cost optimization initiative — metrics before/after" |
+| **Mon** | `staff` 191, 195, 200 (proj architecture simplification, capstone critical program, final challenge) · rest of 191–200 optional | Practice: "You own a brittle payment service at scale. Give me your 6-month plan." (20-min verbal) | STAR: "cost optimization initiative — metrics before/after" |
 | **Tue** | `staff` decision drills + stakeholder scenarios + writing drills (all) | Analyze: 3 real architectural decisions from your work experience | Write: 1-page architecture decision document (real or mock) |
-| **Wed** | `staff` capstone phases 195–200 + final challenge 200 (finish — all staff phases complete ✅) | Write your "technical vision" document for a domain you know deeply | All 10 STAR stories — time each one (target: 2.5 min each) |
+| **Wed** | `staff` 198, 200 (capstone + final design challenge) · rest of 195–200 optional ✅ | Write your "technical vision" document for a domain you know deeply | All 10 STAR stories — time each one (target: 2.5 min each) |
 | **Thu** | Staff simulation: "You're leading a team. A critical service is down. 3 engineers disagree on root cause. What do you do?" | Full verbal answer + debrief | Striver: Stripe/Confluent tagged hard |
 | **Fri** | Company research: Read engineering blogs of your top 5 targets. What problems are they solving? | Prepare company-specific answers: "Why Google / Meta / Stripe?" | Write notes per company |
 | **Sat** | **REVISION A:** Full 4-hr mock loop — DSA (45) + LLD (45) + SD (60) + Behavioral (30) | **REVISION B:** Debrief everything — score each section | Rest, light review |
@@ -757,9 +752,9 @@ No new material. Finish anything that slipped in Weeks 1–22, redo your weakest
 
 ### Week 28 — Final Polish + Resume + Apply
 
-| Day | 7:45–10:00 AM | 7:00–8:30 PM | 8:45–10:00 PM |
+| Day | Domain A (AM) | Domain B (PM) | Practice |
 |---|---|---|---|
-| **Mon** | Final weak-area SD re-drill (top 3 you fumble) | Final weak-area Striver re-drill (top 3 problem types) | Striver: 3 targeted hard problems |
+| **Mon** | Final weak-area SD re-drill (top 3 you fumble) | Final weak-area Striver re-drill (top 3 problem types) | Striver: 2 targeted hard problems |
 | **Tue** | Full SD mock — self-recorded, play back and critique | Full LLD mock — 45 min timed | Striver: 2 problems |
 | **Wed** | Resume polish — every bullet = scope + metric + impact | LinkedIn: headline, featured, about, open to work signal | Apply to first 5 companies (practice runs) |
 | **Thu** | "Introduce yourself" — 2-min version + 4-min version | Salary negotiation scripts — competing offer leverage, equity refresh | Comp research: levels.fyi, Blind, Glassdoor |
@@ -767,7 +762,7 @@ No new material. Finish anything that slipped in Weeks 1–22, redo your weakest
 | **Sat** | **4-hour full mock interview loop** with a peer (DSA + LLD + SD + Behavioral) | Debrief — you are ready 🎉 | Celebrate Sprint 7 complete! |
 | **Sun** | Rest | Rest | Rest — you've earned it |
 
-**Sprint 7 Striver: Mixed hard, company-tagged ≈ 50 problems → 630+ total**
+**Sprint 7 Striver: Mixed hard, company-tagged ≈ 15 problems → ~310 total (+ ~55 weekend timed mediums)**
 
 ---
 
@@ -780,11 +775,11 @@ No new material. Finish anything that slipped in Weeks 1–22, redo your weakest
 |---|---|---|
 | **29–30** | Apply: 15 MAANG/Tier-1 + 15 top startups | Daily mock to stay sharp |
 | **31–32** | Process phone screens, OA rounds | Company-specific SD/behavioral prep |
-| **33–34** | Onsites (1–2/week ideally) | Stay consistent, keep Striver at 8/week |
+| **33–34** | Onsites (1–2/week ideally) | Stay consistent, keep Striver at 5/week |
 | **35–36** | Collect offers, evaluate, negotiate | Comp: base + equity + bonus + refresh + signing |
 
 **During active interviews:**
-- Striver: 8 problems/week (maintenance, company-tagged only)
+- Striver: 5 problems/week (maintenance, company-tagged only)
 - 1 SD verbal walkthrough daily (keep it sharp)
 - Behavioral story review every Sunday morning
 - System Overflow: 20 min/day spaced repetition cards
@@ -819,13 +814,13 @@ flowchart TD
 
 | Sprint | Steps | Topic | Target | Cumulative |
 |---|---|---|---|---|
-| Sprint 1 | 1–5 | Basics, Sorting, Arrays Easy/Med/Hard, Binary Search, Strings | 120 | 120 |
-| Sprint 2 | 6–9 | Linked Lists, Recursion, Bit Manipulation, Stacks/Queues | 100 | 220 |
-| Sprint 3 | 9–13 | Stack/Queue finish, Sliding Window, Heaps, Greedy, Binary Trees | 130 | 350 |
-| Sprint 4 | 14–15 | BST, Graphs (all variants: BFS/DFS/Topo/SP/MST/DSU/SCC) | 70 | 420 |
-| Sprint 5 | 16 | Dynamic Programming (all 7 pattern groups) | 100 | 520 |
-| Sprint 6 | 17–18 + company | Tries, Hard Strings, Company-tagged Hards, Contest simulations | 60 | 580 |
-| Sprint 7–8 | Mixed hard | Weak area fill, company-tagged maintenance | 50+ | **630+** |
+| Sprint 1 | 1–5 | Basics, Sorting, Arrays Easy/Med/Hard, Binary Search, Strings | 55 | 55 |
+| Sprint 2 | 6–9 | Linked Lists, Recursion, Bit Manipulation, Stacks/Queues | 55 | 110 |
+| Sprint 3 | 9–13 | Stack/Queue finish, Sliding Window, Heaps, Greedy, Binary Trees | 60 | 170 |
+| Sprint 4 | 14–15 | BST, Graphs (all variants: BFS/DFS/Topo/SP/MST/DSU/SCC) | 45 | 215 |
+| Sprint 5 | 16 | Dynamic Programming (all 7 pattern groups) | 40 | 255 |
+| Sprint 6 | 17–18 + company | Tries, Hard Strings, Company-tagged Hards, Contest simulations | 40 | 295 |
+| Sprint 7–8 | Mixed hard | Weak area fill, company-tagged maintenance | 15 | **~310** |
 
 ---
 
@@ -849,13 +844,13 @@ flowchart TD
 ## ✅ Master Milestone Checklist
 
 ```
-[ ] Jan 17, 2027 — OS + Linux + Networking + SQL + Java done · Striver Steps 1–5 (120 problems)
-[ ] Feb 14, 2027 — Backend + Docker + Kafka + Redis done · Striver Steps 6–9 (220 problems)
-[ ] Mar 21, 2027 — ALL 147 LLD phases + 15 problems coded · Striver Steps 9–13 (350 problems)
-[ ] Apr 18, 2027 — ALL 201 SD phases · 4+ SD mocks · Striver Steps 14–15 (420 problems)
-[ ] May 9, 2027 — K8s + CI/CD + ES done · 7+ SD mocks · Striver Step 16 DP (520 problems)
-[ ] Jun 6, 2027 — NoSQL + SRE + AWS + AI + Data Eng done · Striver Steps 17–18 (580 problems)
-[ ] Jul 4, 2027 — ALL staff phases done · 10 STAR stories refined · 630+ problems
+[ ] Jan 17, 2027 — OS + Linux + Networking + SQL + Java core phases done · Striver Steps 1–5 (~55 problems)
+[ ] Feb 14, 2027 — Backend + Docker + Kafka + Redis done · Striver Steps 6–9 (~110 problems)
+[ ] Mar 21, 2027 — LLD core phases + 15 problems coded · Striver Steps 9–13 (~170 problems)
+[ ] Apr 18, 2027 — SD core phases · 4+ SD mocks · Striver Steps 14–15 (~215 problems)
+[ ] May 9, 2027 — K8s + CI/CD + ES done · 7+ SD mocks · Striver Step 16 DP (~255 problems)
+[ ] Jun 6, 2027 — NoSQL + SRE + AWS + AI + Data Eng done · Striver Steps 17–18 (~295 problems)
+[ ] Jul 4, 2027 — staff core phases done · 10 STAR stories refined · ~310 problems
 [ ] Jul 5, 2027 — Resume finalized · Applications sent · Pipeline open
 [ ] Aug 29, 2027 — Offer signed 🎉
 ```
