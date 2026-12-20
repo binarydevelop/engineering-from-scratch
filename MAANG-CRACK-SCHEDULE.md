@@ -4,7 +4,7 @@
 **Weekend Hours:** 6:00 AM–4:00 PM + 7:00–10:00 PM = **~10 hrs/day**  
 **DSA:** [Striver A2Z Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/) — 455+ problems, 18 Steps  
 **SD Supplement:** [systemoverflow.com](https://systemoverflow.com) — 33 Topics, 200+ Concepts, 3000+ Cards  
-**Start:** Sunday, December 20, 2026 — Day 0 setup; Week 1 begins Mon Dec 21 (re-planned Dec 19, 2026 so Mon–Sun rows fall on real weekdays) · **Target:** Aug 2027
+**Start:** Monday, December 21, 2026 — Week 1 (Day 0 skipped on Sun Dec 20; its setup is folded into Mon Dec 21) (re-planned Dec 19, 2026 so Mon–Sun rows fall on real weekdays) · **Target:** Aug 2027
 
 ---
 
@@ -306,7 +306,9 @@
 
 ---
 
-### Day 0 — Sun Dec 20 | Setup + Baseline (not in tracker)
+### Day 0 — folded into Mon Dec 21 | Setup + Baseline (not in tracker)
+
+> Skipped on Sun Dec 20. On Mon Dec 21: do the environment setup before `os` 01, and the 3 untimed Striver problems at the start of the evening Practice block. Leave the tracker re-seed for Saturday.
 
 | Block | Task |
 |---|---|
