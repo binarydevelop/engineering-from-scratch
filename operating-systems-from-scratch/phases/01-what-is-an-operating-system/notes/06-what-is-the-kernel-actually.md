@@ -1,4 +1,4 @@
-# 03: What is the Kernel Actually?
+# 06: What is the Kernel Actually?
 
 > **"The kernel is not an ethereal concept. It is a single, compiled binary program that boots into physical RAM, runs in CPU Ring 0, and never exits."**
 
@@ -132,7 +132,7 @@ It runs the **Idle Thread (PID 0)**:
 
 ## 7. Interrogating the Living Kernel in C
 
-We wrote and executed [`code/03_kernel_mach_query.c`](file:///Users/tushar/desktop/private/repos/operating-systems-from-scratch/phases/01-what-is-an-operating-system/notes/code/03_kernel_mach_query.c) to query your live kernel:
+We wrote and executed [`code/06_kernel_mach_query.c`](code/06_kernel_mach_query.c) to query your live kernel:
 
 ```bash
 [Kernel Identity]

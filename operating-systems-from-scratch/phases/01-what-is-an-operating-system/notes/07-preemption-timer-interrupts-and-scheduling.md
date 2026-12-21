@@ -1,8 +1,8 @@
-# 09: Preemption — How the OS Takes the CPU Back (Timer Interrupts, Context Switches, the Scheduler)
+# 07: Preemption — How the OS Takes the CPU Back (Timer Interrupts, Context Switches, the Scheduler)
 
 > **One line:** a user program cannot keep the CPU, because a hardware timer interrupts it every few milliseconds and the kernel decides — not the program — who runs next.
 
-Related notes: [01 — privilege rings & syscalls](01-what-is-an-operating-system.md) · [07 — protection rings](07.%20protection-rings.md) · [04 — virtual memory](04-virtual-memory-and-page-tables.md)
+Related notes: [01 — privilege rings & syscalls](01-what-is-an-operating-system.md) · [03 — protection rings](03-protection-rings.md) · [05 — virtual memory](05-virtual-memory-and-page-tables.md) · [06 — the kernel](06-what-is-the-kernel-actually.md)
 
 ---
 
@@ -115,7 +115,7 @@ Later, `spin` gets picked again, its registers are reloaded, and it continues th
 
 ## 5. What I built
 
-`code/09_spin.c` — runs on macOS directly (no Docker needed).
+`code/07_spin.c` — runs on macOS directly (no Docker needed).
 
 ```c
 #include <stdio.h>    // gives us printf (print text to the terminal)

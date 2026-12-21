@@ -1,3 +1,5 @@
+# 03: Protection Rings (Privilege Levels)
+
 CPU rings (also called protection rings or privilege rings) are hardware-enforced layers of access control inside a processor that separate critical system code from everyday applications. They protect system stability and security by restricting what instructions and memory different programs can access. 
 On x86/x86-64 CPUs, there are four main rings numbered 0 to 3, where Ring 0 has the highest privilege and Ring 3 has the lowest.
 

@@ -1,3 +1,5 @@
+# 04: Firmware & Boot
+
 Firmware is specialized software permanently programmed into a hardware device's non-volatile memory that controls its basic functions and lets it communicate with other components. Unlike regular software that you install and run on an operating system, firmware sits right between the physical hardware and higher-level software, staying intact even when the power is turned off.
 
 How Firmware Works

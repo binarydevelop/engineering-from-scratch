@@ -1,3 +1,5 @@
+# 08: MMIO — Memory-Mapped I/O
+
 ## Executive Summary
 
 - Memory-Mapped I/O (MMIO) is an architectural hardware design strategy where the central processing unit (CPU) interacts with external peripheral devices (such as graphics cards, network chips, timers, and storage controllers) using the exact same address space and machine instructions that it uses to interact with standard system RAM.

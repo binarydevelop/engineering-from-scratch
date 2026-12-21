@@ -1,4 +1,4 @@
-# 04: Virtual Memory & Page Tables (From Ground Truth to Silicon)
+# 05: Virtual Memory & Page Tables (From Ground Truth to Silicon)
 
 > **"Virtual memory is the grand illusion that every program owns all of RAM, while a hardware chip (the MMU) dynamically maps virtual illusions to fragmented physical reality."**
 
@@ -154,7 +154,7 @@ flowchart TD
 
 ## 8. Live Demonstration: Proving Virtual Memory on Your CPU
 
-We compiled and executed [`code/04_virtual_memory_probe.c`](file:///Users/tushar/desktop/private/repos/operating-systems-from-scratch/phases/01-what-is-an-operating-system/notes/code/04_virtual_memory_probe.c) on your Apple Silicon Mac:
+We compiled and executed [`code/05_virtual_memory_probe.c`](code/05_virtual_memory_probe.c) on your Apple Silicon Mac:
 
 ```bash
 ================================================================

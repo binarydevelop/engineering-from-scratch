@@ -1,4 +1,4 @@
-# Phase 01 Deep-Dive: Resource Arbitration, Hardware Boundaries & Production Failure Modes
+# 09: Phase 01 Deep-Dive: Resource Arbitration, Hardware Boundaries & Production Failure Modes
 
 > **Key Rule:** In senior/staff interviews, do not recite definitions. Focus on:
 > 1. Physical hardware mechanisms (CPU privilege levels, MMU page tables, timer interrupts).
