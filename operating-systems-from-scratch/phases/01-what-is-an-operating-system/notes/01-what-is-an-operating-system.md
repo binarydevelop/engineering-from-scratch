@@ -150,5 +150,50 @@ int main(void) {
    - It coordinates hardware timer interrupts (typically firing 100 to 1000 times per second) to yank control away from running processes and switch between them (preemption).
 4. **Everything you do in backend/distributed engineering is constrained by this layer**:
    - High latency? You are doing too many syscalls or page faults.
-   - High memory? Your process virtual pages haven't been released to the OS page pool.
+   - High memory? Your process still has physical frames mapped (RSS) — e.g. `free()` kept memory inside malloc's heap instead of returning it to the kernel's free-frame pool (see Q&A below).
    - App crash? The CPU trapped an illegal instruction, address violation, or integer divide-by-zero.
+
+
+---
+
+## Q&A — questions I asked while reading (2026-12-21)
+
+### Q1. "What's the virtual page table that the process creates?"
+
+**Correction: the process never creates or touches its page table. The kernel does.** Writing the page-table base register (`TTBR0_EL1` / `CR3`) is forbidden at EL0 (see §3), so a process can't even see its own table.
+
+- A **page table** is a data structure in physical RAM, **one per process**, owned by the kernel (Linux: `mm_struct->pgd`). Each entry (PTE) maps one **virtual page → one physical frame**, plus permission bits (present, writable, user-accessible, executable).
+- **Created** by the kernel when the process is born: `fork()` copies the parent's table (copy-on-write); `exec()` throws it away and builds a fresh one.
+- **Filled lazily.** `malloc` → `mmap`/`brk` only records a *promise* in a **VMA** (`vm_area_struct`: "addresses X–Y are valid, read/write"). No RAM is used yet. On the **first touch** of a page:
+  1. MMU walks the table, finds no valid PTE → **page fault** (CPU traps to EL1).
+  2. Kernel checks the VMA: valid address? Then it takes a **free frame**, zeroes it, writes the PTE.
+  3. The instruction is retried and succeeds. (Invalid address → `SIGSEGV`.)
+- **Used** by the MMU on every memory access (cached in the TLB). On a context switch the kernel loads `TTBR0_EL1` with the next process's table → same virtual address, different physical RAM.
+
+```text
+ process A  VA 0x4000 ──▶ A's page table ──▶ frame #812  ┐
+ process B  VA 0x4000 ──▶ B's page table ──▶ frame #3051 ┤ physical RAM
+ not yet touched VA     ──▶ no PTE (only a VMA) ──▶ none  ┘   (page fault on first use)
+```
+
+### Q2. "What's the OS page pool?"
+
+Not an official term. What it means: **the kernel's list of free physical frames.**
+
+- Physical RAM is cut into fixed-size **frames** (4 KB on most Linux/x86; **16 KB on Apple Silicon macOS** — `pagesize` prints `16384`). The kernel tracks every frame (Linux: one `struct page` each).
+- Free frames sit in the **buddy allocator**'s free lists (blocks of 1, 2, 4, … 2^10 contiguous frames). Page faults take frames from here; unmapping gives them back.
+- Frames go **back to the pool** only when the kernel unmaps them: `munmap`, `madvise(MADV_DONTNEED)`, the heap shrinking (`brk`), process exit, or the kernel reclaiming cache/swapping.
+- **Gotcha (the "high memory" line in §6):** `free()` usually does **not** return memory to the kernel. glibc's malloc keeps freed chunks in its own heap for reuse, so the frames stay mapped and RSS stays high. Only big allocations (≥128 KB, made via `mmap`) are returned immediately.
+- "Free" RAM being low is normal: Linux uses idle frames for the **page cache** (file data) and reclaims them on demand. Watch `MemAvailable`, not `MemFree`.
+
+**See it:**
+
+| What | macOS | Linux |
+|---|---|---|
+| Page size | `pagesize` | `getconf PAGESIZE` |
+| Free frames | `vm_stat` → "Pages free" | `grep -E 'MemFree\|MemAvailable' /proc/meminfo` |
+| Free lists by block size | — | `cat /proc/buddyinfo` |
+| A process's VMAs (promises) | `vmmap <pid>` | `cat /proc/<pid>/maps` |
+| Frames actually mapped (RSS) | `ps -o rss -p <pid>` | `grep -E 'Rss\|Pss' /proc/<pid>/smaps_rollup` |
+
+Deeper: [05 — Virtual Memory & Page Tables](05-virtual-memory-and-page-tables.md).
