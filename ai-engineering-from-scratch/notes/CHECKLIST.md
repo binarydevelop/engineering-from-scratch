@@ -44,6 +44,22 @@ Paths are relative to `phases/`. Updated at the end of every session.
 ## Step 6 — AI engineering (phases 11, 13, 14, 17)
 - [ ] Expand into per-lesson rows when we reach it
 
+## Step 7 — System design practice (after step 6; warm-up: 02/19 ml-system-design)
+Answer each one out loud from a blank page, then compare with the matching lesson.
+- [ ] Numbers every AI engineer should know (latency, memory, token and cost estimates)
+- [ ] Design a RAG system (chat with your documents) — 19/08
+- [ ] Design memory for a personal AI assistant — 14/07–09
+- [ ] Design a deep research agent — 19/05
+- [ ] Design a real-time voice agent — 19/03
+- [ ] Design an LLM inference platform — 17/04, 17/08, 17/17
+- [ ] Design ChatGPT, training to serving — phases 10 + 17
+
+## Build projects (one per milestone; don't attempt all of phase 19)
+- [ ] After step 4: small neural network from scratch — 03/10
+- [ ] During step 5: mini GPT — 10/04, 19/30–36
+- [ ] During step 6: RAG app with evals — 19/64–69
+- [ ] End of step 6: coding agent — 19/20–29
+
 ---
 
 ## Deferred (skipped on purpose — re-check at every session start)
@@ -72,3 +88,20 @@ Format: lesson — **introduce when** (trigger). At the start of each session, s
 | 02/05 support-vector-machines | optional; before kernels come up | open |
 | 02/11 ensemble-methods | before gradient boosting is mentioned | open |
 | 02/13–21 pipelines, naive-bayes, time-series, anomaly, imbalance, feature-selection, system-design, monitoring, feature-stores | phase 17 (production) or on demand | open |
+| phases 08, 09, 12 generative AI, RL, multimodal | optional; after step 6, or RL basics (09/01, 09/08) before RLHF (10/07) | open |
+
+## Extra topics (thin or missing in the course)
+
+Same rule as Deferred: when the trigger matches, teach the topic from outside sources and write a note.
+
+| Topic | Introduce when | Status |
+|---|---|---|
+| Pandas basics (load, filter, group, join, missing values) | before 02/08 feature-engineering | open |
+| Paper: Attention Is All You Need | after 07/05 full-transformer | open |
+| Knowledge distillation, small language models + paper: Distilling the Knowledge in a Neural Network | after 10/11 quantization (needs 03/05 loss-functions) | open |
+| Roofline model, arithmetic intensity, compute-bound vs memory-bound | with 10/12 inference-optimization | open |
+| GPU hardware: CPU vs GPU, tensor cores, SRAM vs DRAM vs HBM | before 17/04 vllm-serving-internals | open |
+| CUDA kernels, CUDA graphs, kernel fusion (concepts only) | with 17/07 tensorrt-llm-blackwell | open |
+| NVLink vs InfiniBand; Groq LPU (concepts only) | with 17/17 disaggregated-prefill-decode | open |
+
+Skipped on purpose: TensorFlow, Keras (PyTorch is enough), Seaborn (Matplotlib is enough).
