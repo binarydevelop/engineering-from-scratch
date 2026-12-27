@@ -15,3 +15,5 @@ My personal learning notes for this course. Teaching style: see `../../teacher-p
 
 ## Index
 - 00/01 [Dev environment](../phases/00-setup-and-tooling/notes/01-dev-environment.md) (in progress)
+- 00/01 [Virtual environments](../phases/00-setup-and-tooling/notes/01-virtual-environments.md)
+- 00/01 [Package managers](../phases/00-setup-and-tooling/notes/01-package-managers.md)
