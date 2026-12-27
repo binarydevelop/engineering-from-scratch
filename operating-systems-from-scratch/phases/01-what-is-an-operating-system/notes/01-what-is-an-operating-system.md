@@ -37,7 +37,7 @@ The OS creates three software illusions so programmers don't lose their sanity:
 | Physical Reality | The OS Illusion | The Abstraction |
 |---|---|---|
 | 8 CPU cores shared by 500 apps | Every program feels like it has a dedicated CPU running uninterrupted | **The Process & Scheduler** |
-| A shared, fragmented stick of physical RAM | Every program thinks it has a private, clean address space from `0x0` to `0x7fff...` | **Virtual Memory & Page Tables** |
+| A shared, fragmented stick of physical RAM | Every program thinks it has a private, clean address space from `0x0` to `0x7fff...` | **Virtual Memory & [Page Tables](../../../notes/GLOSSARY.md#page-table)** |
 | Raw magnetic platters / NAND flash blocks & Ethernet electrical pulses | Everything is a clean, byte-stream named entity you can `open()`, `read()`, `write()` | **The File System & Sockets (File Descriptors)** |
 
 ### B. The Arbitrator (Protection & Resource Management)
@@ -72,9 +72,9 @@ Modern CPUs (ARM64 and x86_64) implement **Hardware Privilege Levels**:
 ```
 
 ### The Forbidden Instructions
-When the CPU is in **User Mode (Ring 3 / EL0)**, the silicon circuits physically reject certain CPU instructions:
-* Modifying the Page Table Base Register (`CR3` in x86_64, `TTBR0_EL1` in ARM64) -> **Forbidden**.
-* Disabling hardware interrupts (`cli`) -> **Forbidden**.
+When the CPU is in **User Mode (Ring 3 / [EL0](../../../notes/GLOSSARY.md#exception-level-el0el3))**, the silicon circuits physically reject certain CPU instructions:
+* Modifying the Page Table Base [Register](../../../notes/GLOSSARY.md#register) (`CR3` in x86_64, [`TTBR0_EL1`](../../../notes/GLOSSARY.md#ttbr0_el1) in ARM64) -> **Forbidden**.
+* Disabling hardware [interrupts](../../../notes/GLOSSARY.md#interrupt-irq) (`cli`) -> **Forbidden**.
 * Directly executing I/O port instructions (`in`, `out`) -> **Forbidden**.
 
 If a user program tries to execute any of these, the CPU triggers a **Hardware Fault (Trap)**, halts the user program, and forcibly switches to the kernel's fault handler.
@@ -109,7 +109,7 @@ sequenceDiagram
 ## 5. Live Demonstration: Proving the Hardware Enforces the Boundary
 
 What happens when user code attempts to read an unmapped physical address or write to protected memory?
-The MMU (Memory Management Unit) rejects the memory cycle and signals a **Page Fault** to the CPU, which notifies the kernel, generating a `SIGSEGV` (Segmentation Fault).
+The [MMU](../../../notes/GLOSSARY.md#mmu-memory-management-unit) (Memory Management Unit) rejects the memory cycle and signals a **[Page Fault](../../../notes/GLOSSARY.md#page-fault)** to the CPU, which notifies the kernel, generating a [`SIGSEGV`](../../../notes/GLOSSARY.md#sigsegv-segfault) (Segmentation Fault).
 
 ### Concrete C Code: Catching the Memory Trap
 ```c
@@ -147,10 +147,10 @@ int main(void) {
 2. **A process is an active organism** (allocated virtual memory, open file descriptor tables, register state, stack, and heap).
 3. **The OS is the referee and puppet-master**:
    - It maintains **Process Control Blocks (PCB)** and **Page Tables**.
-   - It coordinates hardware timer interrupts (typically firing 100 to 1000 times per second) to yank control away from running processes and switch between them (preemption).
+   - It coordinates hardware [timer interrupts](../../../notes/GLOSSARY.md#timer-interrupt-tick) (typically firing 100 to 1000 times per second) to yank control away from running processes and switch between them (preemption).
 4. **Everything you do in backend/distributed engineering is constrained by this layer**:
    - High latency? You are doing too many syscalls or page faults.
-   - High memory? Your process still has physical frames mapped (RSS) — e.g. `free()` kept memory inside malloc's heap instead of returning it to the kernel's free-frame pool (see Q&A below).
+   - High memory? Your process still has [physical frames](../../../notes/GLOSSARY.md#frame-physical-frame) mapped ([RSS](../../../notes/GLOSSARY.md#rss-resident-set-size)) — e.g. `free()` kept memory inside malloc's heap instead of returning it to the kernel's free-frame pool (see Q&A below).
    - App crash? The CPU trapped an illegal instruction, address violation, or integer divide-by-zero.
 
 
@@ -162,13 +162,13 @@ int main(void) {
 
 **Correction: the process never creates or touches its page table. The kernel does.** Writing the page-table base register (`TTBR0_EL1` / `CR3`) is forbidden at EL0 (see §3), so a process can't even see its own table.
 
-- A **page table** is a data structure in physical RAM, **one per process**, owned by the kernel (Linux: `mm_struct->pgd`). Each entry (PTE) maps one **virtual page → one physical frame**, plus permission bits (present, writable, user-accessible, executable).
+- A **page table** is a data structure in physical RAM, **one per process**, owned by the kernel (Linux: [`mm_struct->pgd`](../../../notes/GLOSSARY.md#mm_struct)). Each entry ([PTE](../../../notes/GLOSSARY.md#pte-page-table-entry)) maps one **virtual page → one physical frame**, plus permission bits (present, writable, user-accessible, executable).
 - **Created** by the kernel when the process is born: `fork()` copies the parent's table (copy-on-write); `exec()` throws it away and builds a fresh one.
-- **Filled lazily.** `malloc` → `mmap`/`brk` only records a *promise* in a **VMA** (`vm_area_struct`: "addresses X–Y are valid, read/write"). No RAM is used yet. On the **first touch** of a page:
+- **Filled lazily.** `malloc` → `mmap`/`brk` only records a *promise* in a **[VMA](../../../notes/GLOSSARY.md#vma-virtual-memory-area)** (`vm_area_struct`: "addresses X–Y are valid, read/write"). No RAM is used yet. On the **first touch** of a page:
   1. MMU walks the table, finds no valid PTE → **page fault** (CPU traps to EL1).
   2. Kernel checks the VMA: valid address? Then it takes a **free frame**, zeroes it, writes the PTE.
   3. The instruction is retried and succeeds. (Invalid address → `SIGSEGV`.)
-- **Used** by the MMU on every memory access (cached in the TLB). On a context switch the kernel loads `TTBR0_EL1` with the next process's table → same virtual address, different physical RAM.
+- **Used** by the MMU on every memory access (cached in the TLB). On a [context switch](../../../notes/GLOSSARY.md#context-switch) the kernel loads `TTBR0_EL1` with the next process's table → same virtual address, different physical RAM.
 
 ```text
  process A  VA 0x4000 ──▶ A's page table ──▶ frame #812  ┐
@@ -181,7 +181,7 @@ int main(void) {
 Not an official term. What it means: **the kernel's list of free physical frames.**
 
 - Physical RAM is cut into fixed-size **frames** (4 KB on most Linux/x86; **16 KB on Apple Silicon macOS** — `pagesize` prints `16384`). The kernel tracks every frame (Linux: one `struct page` each).
-- Free frames sit in the **buddy allocator**'s free lists (blocks of 1, 2, 4, … 2^10 contiguous frames). Page faults take frames from here; unmapping gives them back.
+- Free frames sit in the **[buddy allocator](../../../notes/GLOSSARY.md#buddy-allocator)**'s free lists (blocks of 1, 2, 4, … 2^10 contiguous frames). Page faults take frames from here; unmapping gives them back.
 - Frames go **back to the pool** only when the kernel unmaps them: `munmap`, `madvise(MADV_DONTNEED)`, the heap shrinking (`brk`), process exit, or the kernel reclaiming cache/swapping.
 - **Gotcha (the "high memory" line in §6):** `free()` usually does **not** return memory to the kernel. glibc's malloc keeps freed chunks in its own heap for reuse, so the frames stay mapped and RSS stays high. Only big allocations (≥128 KB, made via `mmap`) are returned immediately.
 - "Free" RAM being low is normal: Linux uses idle frames for the **page cache** (file data) and reclaims them on demand. Watch `MemAvailable`, not `MemFree`.

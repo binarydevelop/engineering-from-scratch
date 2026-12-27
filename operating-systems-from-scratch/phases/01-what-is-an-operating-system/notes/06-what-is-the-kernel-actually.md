@@ -30,8 +30,8 @@ How does this file transition into running the entire computer?
 1. **Power On**: The motherboard firmware (UEFI / iBoot) runs hardware diagnostics (POST).
 2. **Bootloader Hand-off**: The firmware hands execution to a bootloader (GRUB, systemd-boot, or Apple iBoot).
 3. **Copy to RAM**: The bootloader copies the kernel binary from SSD into physical memory.
-4. **The Jump to Ring 0**: The bootloader switches the CPU into its highest hardware privilege level (**Ring 0** on x86, **EL1** on ARM64), sets up the initial Page Table and Stack, and jumps the CPU Program Counter (`PC`) to the kernel’s entry function (e.g. `start_kernel()` in Linux).
-5. **The Kernel Never Exits**: Normal apps execute `main()` and call `exit()`. **The kernel never returns.** When it finishes initializing hardware, it launches **PID 1** (`launchd` on macOS, `systemd` on Linux) into unprivileged User Space (Ring 3 / EL0), and spends the rest of its existence responding to interrupts and system calls.
+4. **The Jump to Ring 0**: The bootloader switches the CPU into its highest hardware privilege level (**Ring 0** on x86, **EL1** on ARM64), sets up the initial [Page Table](../../../notes/GLOSSARY.md#page-table) and Stack, and jumps the CPU [Program Counter](../../../notes/GLOSSARY.md#program-counter-pc) (`PC`) to the kernel’s entry function (e.g. `start_kernel()` in Linux).
+5. **The Kernel Never Exits**: Normal apps execute `main()` and call `exit()`. **The kernel never returns.** When it finishes initializing hardware, it launches **PID 1** (`launchd` on macOS, `systemd` on Linux) into unprivileged User Space (Ring 3 / [EL0](../../../notes/GLOSSARY.md#exception-level-el0el3)), and spends the rest of its existence responding to [interrupts](../../../notes/GLOSSARY.md#interrupt-irq) and system calls.
 
 ---
 
@@ -42,7 +42,7 @@ When you turn on your computer, the firmware (BIOS/UEFI) and bootloader load the
 1. Physical Memory (RAM)
 
 • Fixed & Unswappable: Unlike regular apps that the OS can move around or temporarily push to the SSD (paging/swapping) when RAM gets full, the core kernel stays permanently pinned in physical RAM.
-• Hardware Protection: Using the CPU's Memory Management Unit (MMU) and page tables, the kernel marks its own memory pages as privileged (Ring 0 only). If a user program in Ring 3 tries to read or write to those addresses, the CPU triggers a page fault and crashes the offending app.
+• Hardware Protection: Using the CPU's Memory Management Unit ([MMU](../../../notes/GLOSSARY.md#mmu-memory-management-unit)) and page tables, the kernel marks its own memory pages as privileged (Ring 0 only). If a user program in Ring 3 tries to read or write to those addresses, the CPU triggers a [page fault](../../../notes/GLOSSARY.md#page-fault) and crashes the offending app.
 
 2. Virtual Memory Layout (Kernel Space vs. User Space)
 
@@ -100,11 +100,11 @@ flowchart TD
     KernelSpace -->|Direct Memory-Mapped I/O| Hardware
 ```
 
-1. **Process Scheduler**: Tracks every thread in a `struct task_struct` (Process Control Block). Every few milliseconds, a physical hardware timer interrupt fires, pausing the current thread, calculating CPU virtual runtime, and picking the next thread to run (Preemption).
-2. **Virtual Memory Manager (VMM)**: Manages physical page frames (typically 4 KB or 16 KB chunks). Handles page faults, allocates memory with the Buddy Allocator, and manages the kernel `slab` / `kmalloc` caches.
+1. **Process Scheduler**: Tracks every thread in a `struct task_struct` (Process Control Block). Every few milliseconds, a physical hardware [timer interrupt](../../../notes/GLOSSARY.md#timer-interrupt-tick) fires, pausing the current thread, calculating CPU virtual runtime, and picking the next thread to run (Preemption).
+2. **Virtual Memory Manager (VMM)**: Manages physical [page frames](../../../notes/GLOSSARY.md#frame-physical-frame) (typically 4 KB or 16 KB chunks). Handles page faults, allocates memory with the [Buddy Allocator](../../../notes/GLOSSARY.md#buddy-allocator), and manages the kernel `slab` / `kmalloc` caches.
 3. **Virtual File System (VFS)**: An abstraction layer that translates universal calls like `read(fd, buf, len)` into filesystem-specific drivers (whether APFS, ext4, ZFS, or NFS).
 4. **Network Stack**: Implements Layer 2 through Layer 4. Parses raw Ethernet frames into IP packets, maintains the TCP sliding window and state machines, and exposes standard BSD socket endpoints.
-5. **Device Drivers**: The low-level C code that writes specific bit sequences to hardware registers to make disk heads read blocks or network cards send radio pulses.
+5. **Device Drivers**: The low-level C code that writes specific bit sequences to hardware [registers](../../../notes/GLOSSARY.md#register) to make disk heads read blocks or network cards send radio pulses.
 
 ---
 
@@ -113,7 +113,7 @@ flowchart TD
 | Architecture | How It Works | Strengths | Weaknesses | Examples |
 |---|---|---|---|---|
 | **Monolithic** | Everything (drivers, network, filesystem, scheduler) runs inside Ring 0 in one giant address space. | Maximum speed (all internal communication is fast direct C function calls). | Low fault tolerance: a single null pointer in a Wi-Fi driver panics the entire machine. | **Linux**, FreeBSD |
-| **Microkernel** | Only bare minimum (IPC, basic paging, thread scheduling) runs in Ring 0. Drivers and filesystems run in User Mode (Ring 3). | Extreme stability & security: if the audio driver crashes, it restarts like any app without freezing the OS. | Slower: communicating between filesystem and disk requires expensive IPC context switches. | **seL4**, QNX, Minix |
+| **Microkernel** | Only bare minimum (IPC, basic paging, thread scheduling) runs in Ring 0. Drivers and filesystems run in User Mode (Ring 3). | Extreme stability & security: if the audio driver crashes, it restarts like any app without freezing the OS. | Slower: communicating between filesystem and disk requires expensive IPC [context switches](../../../notes/GLOSSARY.md#context-switch). | **seL4**, QNX, Minix |
 | **Hybrid** | Combines a microkernel core with monolithic performance modules in Ring 0. | Fast performance with clean message-passing abstractions. | Complexity: large code footprint in Ring 0. | **macOS XNU** (Mach + BSD), Windows NT |
 
 ---
@@ -146,4 +146,4 @@ We wrote and executed [`code/06_kernel_mach_query.c`](code/06_kernel_mach_query.
   Kernel CPU Time Used  : 0.000000 sec (CPU time spent inside Ring 0!)
 ```
 
-This output directly reads the live `task_struct` and hardware descriptors maintained inside Ring 0 by the XNU kernel on your Mac.
+This output directly reads the live [`task_struct`](../../../notes/GLOSSARY.md#task_struct) and hardware descriptors maintained inside Ring 0 by the XNU kernel on your Mac.

@@ -1,6 +1,6 @@
 # 05: Virtual Memory & Page Tables (From Ground Truth to Silicon)
 
-> **"Virtual memory is the grand illusion that every program owns all of RAM, while a hardware chip (the MMU) dynamically maps virtual illusions to fragmented physical reality."**
+> **"Virtual memory is the grand illusion that every program owns all of RAM, while a hardware chip (the [MMU](../../../notes/GLOSSARY.md#mmu-memory-management-unit)) dynamically maps virtual illusions to fragmented physical reality."**
 
 ---
 
@@ -37,7 +37,7 @@ Process A Virtual View:            Process B Virtual View:
       └──────────────────────────────────────────────────┘
 ```
 
-Both processes can access virtual address `0x1000` at the exact same time without colliding, because their **Page Tables** map `0x1000` to completely different physical hardware frames.
+Both processes can access virtual address `0x1000` at the exact same time without colliding, because their **[Page Tables](../../../notes/GLOSSARY.md#page-table)** map `0x1000` to completely different physical hardware frames.
 
 ---
 
@@ -45,7 +45,7 @@ Both processes can access virtual address `0x1000` at the exact same time withou
 
 Memory is split into fixed-size blocks:
 * **Virtual Page**: A chunk of virtual address space.
-* **Physical Frame**: A chunk of physical silicon RAM chips.
+* **[Physical Frame](../../../notes/GLOSSARY.md#frame-physical-frame)**: A chunk of physical silicon RAM chips.
 * **Page Sizes**:
   * Standard x86_64: **4 KB** ($4096 \text{ bytes} = 2^{12}$).
   * Apple Silicon ARM64: **16 KB** ($16384 \text{ bytes} = 2^{14}$) or 4 KB.
@@ -69,7 +69,7 @@ A 48-bit virtual address is split into two components:
 
 A **Page Table** is an in-memory database managed by the kernel that stores translation rules.
 
-Each entry is a **Page Table Entry (PTE)** (typically 64 bits / 8 bytes):
+Each entry is a **Page Table Entry ([PTE](../../../notes/GLOSSARY.md#pte-page-table-entry))** (typically 64 bits / 8 bytes):
 
 ```
 63  62           52 51                                12 11 10  9  8  7  6  5  4  3  2  1  0
@@ -133,7 +133,7 @@ When the MMU attempts to translate an address, and:
 1. The **Present bit is 0** (page is not in physical RAM), OR
 2. A **Permission violation** occurs (e.g., trying to write to a page marked Read-Only, or User accessing a Kernel page).
 
-The MMU halts the CPU and fires an **Interrupt / Trap to Kernel Space (Ring 0 / EL1)**:
+The MMU halts the CPU and fires an **[Interrupt](../../../notes/GLOSSARY.md#interrupt-irq) / Trap to Kernel Space (Ring 0 / EL1)**:
 
 ```mermaid
 flowchart TD
@@ -179,4 +179,4 @@ TOPIC 04: VIRTUAL MEMORY & PAGE TABLE PROBE
 ### What This Experiment Proves:
 1. **16 KB Page Size**: Unlike Intel/AMD (4 KB), Apple Silicon M-series chips use 16 KB pages by default, reducing TLB miss rates.
 2. **Address Duplication**: Both parent and child hold variable `shared_named_var` at the exact same virtual pointer `0x16dacea94`, but have completely different values (100 vs 999) because their page tables map that virtual address to two different physical silicon frames.
-3. **Demand Paging**: Calling `malloc(50MB)` **consumes zero physical RAM**. The OS merely reserves 50 MB in the virtual page table structure. Only when the loop writes `buffer[i] = 1` does the MMU trigger minor page faults that allocate real physical RAM!
+3. **Demand Paging**: Calling `malloc(50MB)` **consumes zero physical RAM**. The OS merely reserves 50 MB in the virtual page table structure. Only when the loop writes `buffer[i] = 1` does the MMU trigger minor [page faults](../../../notes/GLOSSARY.md#page-fault) that allocate real physical RAM!

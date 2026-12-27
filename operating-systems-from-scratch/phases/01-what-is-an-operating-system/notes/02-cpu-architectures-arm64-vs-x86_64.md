@@ -10,9 +10,9 @@ A physical CPU is a piece of silicon packed with billions of microscopic electri
 
 An **Instruction Set Architecture (ISA)** is the specification that defines:
 1. **The Native Vocabulary**: Which binary byte sequences correspond to instructions (add, jump, load, compare).
-2. **Registers**: How many internal hardware scratchpads exist, their bit-width, and their names.
+2. **[Registers](../../../notes/GLOSSARY.md#register)**: How many internal hardware scratchpads exist, their bit-width, and their names.
 3. **Memory Addressing**: How instructions read from and write to physical RAM.
-4. **The Execution Model**: How interrupts, exceptions, and privilege modes (User vs Kernel) function.
+4. **The Execution Model**: How [interrupts](../../../notes/GLOSSARY.md#interrupt-irq), exceptions, and privilege modes (User vs Kernel) function.
 
 If you compile a program into machine code for **x86_64**, the bytes are completely meaningless to an **ARM64** CPU. Feeding x86 bytes to an ARM chip is like feeding French grammar to someone who only understands Mandarin.
 

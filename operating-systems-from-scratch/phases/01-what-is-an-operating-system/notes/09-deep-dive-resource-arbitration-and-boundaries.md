@@ -1,7 +1,7 @@
 # 09: Phase 01 Deep-Dive: Resource Arbitration, Hardware Boundaries & Production Failure Modes
 
 > **Key Rule:** In senior/staff interviews, do not recite definitions. Focus on:
-> 1. Physical hardware mechanisms (CPU privilege levels, MMU page tables, timer interrupts).
+> 1. Physical hardware mechanisms (CPU privilege levels, [MMU](../../../notes/GLOSSARY.md#mmu-memory-management-unit) [page tables](../../../notes/GLOSSARY.md#page-table), [timer interrupts](../../../notes/GLOSSARY.md#timer-interrupt-tick)).
 > 2. Kernel multiplexing strategies (time-slicing vs space-partitioning).
 > 3. Production incident patterns when abstractions leak or limits are hit.
 
@@ -35,14 +35,14 @@
 
 ### A. The CPU (Time Multiplexing)
 - **Problem:** Millions of concurrent instructions across hundreds of processes, but finite physical CPU cores.
-- **Hardware Trigger:** Programmable Interval Timer (PIT / APIC timer) fires periodic **hardware timer interrupts** (1ms–4ms intervals).
-- **Kernel Action:** Forces the CPU into Ring 0 -> saves program counter, registers, stack pointer into process descriptor (`task_struct`) -> executes scheduler -> restores registers of the next thread -> switches execution context.
-- **Production Metric:** High involuntary context switches (`pidstat -w`) signals CPU contention and thread thrashing.
+- **Hardware Trigger:** Programmable Interval Timer (PIT / APIC timer) fires periodic **hardware timer [interrupts](../../../notes/GLOSSARY.md#interrupt-irq)** (1ms–4ms intervals).
+- **Kernel Action:** Forces the CPU into Ring 0 -> saves [program counter](../../../notes/GLOSSARY.md#program-counter-pc), [registers](../../../notes/GLOSSARY.md#register), stack pointer into process descriptor ([`task_struct`](../../../notes/GLOSSARY.md#task_struct)) -> executes scheduler -> restores registers of the next thread -> switches execution context.
+- **Production Metric:** High [involuntary context switches](../../../notes/GLOSSARY.md#involuntary-context-switch) (`pidstat -w`) signals CPU contention and thread thrashing.
 
 ### B. Physical Memory (Space Multiplexing & Protection)
 - **Problem:** Every process needs contiguous address space without knowing physical DRAM fragmentation or colliding with other processes.
 - **Hardware Trigger:** The CPU **Memory Management Unit (MMU)** intercepts every memory operand dereference.
-- **Kernel Action:** Configures multi-level Page Tables. Translates virtual addresses to physical frames.
+- **Kernel Action:** Configures multi-level Page Tables. Translates virtual addresses to [physical frames](../../../notes/GLOSSARY.md#frame-physical-frame).
 - **Arch Difference:**
   - Standard x86-64 Linux: **4 KB** page grain (4,096 bytes).
   - Apple Silicon ARM64: **16 KB** page grain (16,384 bytes).
@@ -65,7 +65,7 @@
 | Event | Origin | Synchronous? | Example |
 |---|---|---|---|
 | **Hardware Interrupt** | External device | Asynchronous (unrelated to current instruction) | NIC packet arrival, Timer tick |
-| **Hardware Trap / Fault** | CPU internal | Synchronous (caused by offending instruction) | Divide by zero, Page Fault (SIGSEGV) |
+| **Hardware Trap / Fault** | CPU internal | Synchronous (caused by offending instruction) | Divide by zero, [Page Fault](../../../notes/GLOSSARY.md#page-fault) ([SIGSEGV](../../../notes/GLOSSARY.md#sigsegv-segfault)) |
 | **System Call** | User software | Synchronous (deliberate transition to kernel) | `read()`, `write()`, `socket()`, `fork()` |
 
 ### Q2: Why and when do high-performance systems bypass the OS kernel?

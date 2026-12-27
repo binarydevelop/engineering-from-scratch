@@ -57,7 +57,7 @@ Processor architectures generally fall into two camps for handling I/O operation
 
 CPUs rely heavily on high-speed caches (L1, L2, L3) to avoid slow trips to physical memory. If the CPU reads an address once, it normally saves a copy in the cache.
 -  The Hazard: Hardware registers are highly dynamic. A status register tracking incoming data changes on its own without the CPU's intervention. If the CPU reads the cached version, it will read stale, incorrect data.
--  The Fix: Operating systems and hardware firmware must configure the Memory Management Unit (MMU) to mark all MMIO address windows as Uncacheable and Volatile. This forces the CPU to physically poll the device every single time.
+-  The Fix: Operating systems and hardware firmware must configure the Memory Management Unit ([MMU](../../../notes/GLOSSARY.md#mmu-memory-management-unit)) to mark all MMIO address windows as Uncacheable and Volatile. This forces the CPU to physically poll the device every single time.
 
 2. Instruction Reordering (Side-Effects)
 

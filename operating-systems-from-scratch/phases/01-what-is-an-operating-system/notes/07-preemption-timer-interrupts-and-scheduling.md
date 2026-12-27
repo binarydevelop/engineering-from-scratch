@@ -1,6 +1,6 @@
 # 07: Preemption — How the OS Takes the CPU Back (Timer Interrupts, Context Switches, the Scheduler)
 
-> **One line:** a user program cannot keep the CPU, because a hardware timer interrupts it every few milliseconds and the kernel decides — not the program — who runs next.
+> **One line:** a user program cannot keep the CPU, because a hardware [timer interrupts](../../../notes/GLOSSARY.md#timer-interrupt-tick) it every few milliseconds and the kernel decides — not the program — who runs next.
 
 Related notes: [01 — privilege rings & syscalls](01-what-is-an-operating-system.md) · [03 — protection rings](03-protection-rings.md) · [05 — virtual memory](05-virtual-memory-and-page-tables.md) · [06 — the kernel](06-what-is-the-kernel-actually.md)
 
@@ -10,14 +10,14 @@ Related notes: [01 — privilege rings & syscalls](01-what-is-an-operating-syste
 
 Several programs share a small number of CPU cores. What stops one program from running forever and starving everything else?
 
-Concrete failure: a program runs `while (1) { }`. It never calls the OS, never waits for anything, never "gives up" the CPU. If nothing outside the program can interrupt it, every other program on that core waits forever.
+Concrete failure: a program runs `while (1) { }`. It never calls the OS, never waits for anything, never "gives up" the CPU. If nothing outside the program can [interrupt](../../../notes/GLOSSARY.md#interrupt-irq) it, every other program on that core waits forever.
 
 **My prediction (2026-12-21):** "The running program will consume all the resources — CPU, memory, everything — and everything else has to wait."
 
 **Verdict:**
 - ✅ Correct for a machine with **no OS**, and for old **cooperative** OSes (Windows 3.1, classic Mac OS ≤ 9) — those really froze this way.
 - ❌ Wrong for a modern **preemptive** OS (Linux, macOS, Windows NT+): the loop gets at most 100% of **one core**, other programs keep running.
-- ❌ "Memory" is wrong: an empty loop allocates nothing; its memory (RSS) stays flat. A spin loop is a **CPU-only** hog.
+- ❌ "Memory" is wrong: an empty loop allocates nothing; its memory ([RSS](../../../notes/GLOSSARY.md#rss-resident-set-size)) stays flat. A spin loop is a **CPU-only** hog.
 
 ---
 
@@ -26,9 +26,9 @@ Concrete failure: a program runs `while (1) { }`. It never calls the OS, never w
 | Term | Meaning |
 |---|---|
 | **Core** | One independent instruction-executing unit. A 10-core chip can truly run 10 instruction streams at the same instant. |
-| **Register** | A tiny, ultra-fast storage slot *inside* the core (ARM64 has 31 general-purpose ones: `x0`–`x30`, plus `sp`, `pc`, `pstate`). Whatever a program is "in the middle of" lives in registers. |
-| **Program counter (PC)** | The register holding the address of the next instruction to execute. "Where the program is." |
-| **Privilege level** | The CPU's current mode. ARM64: **EL0** = user programs, **EL1** = kernel, EL2 = hypervisor, EL3 = firmware. x86: ring 3 = user, ring 0 = kernel. Some instructions only work at EL1/ring 0. |
+| **[Register](../../../notes/GLOSSARY.md#register)** | A tiny, ultra-fast storage slot *inside* the core (ARM64 has 31 general-purpose ones: `x0`–`x30`, plus `sp`, `pc`, `pstate`). Whatever a program is "in the middle of" lives in registers. |
+| **[Program counter](../../../notes/GLOSSARY.md#program-counter-pc) (PC)** | The register holding the address of the next instruction to execute. "Where the program is." |
+| **Privilege level** | The CPU's current mode. ARM64: **[EL0](../../../notes/GLOSSARY.md#exception-level-el0el3)** = user programs, **EL1** = kernel, EL2 = hypervisor, EL3 = firmware. x86: ring 3 = user, ring 0 = kernel. Some instructions only work at EL1/ring 0. |
 | **Interrupt** | A hardware signal that forces the core to stop the current instruction stream and jump to a handler the kernel registered in advance. The running program has no say. |
 | **Process / thread** | A thread = one stream of execution (its own registers + stack). A process = one or more threads + an address space. The scheduler schedules *threads*. |
 
@@ -57,7 +57,7 @@ Reprogramming the timer's EL1 registers is likewise forbidden at EL0. **Hardware
 
 ### Step 5: What the CPU does when the timer fires (in hardware, no software yet)
 On ARM64, when an IRQ arrives while `spin` is executing at EL0:
-1. Saves the interrupted `PC` into `ELR_EL1` (Exception Link Register).
+1. Saves the interrupted `PC` into [`ELR_EL1`](../../../notes/GLOSSARY.md#elr_el1--spsr_el1) (Exception Link Register).
 2. Saves `PSTATE` (flags + current EL) into `SPSR_EL1`.
 3. Switches to EL1 and masks further IRQs.
 4. Jumps to `VBAR_EL1 + offset` — the kernel's **exception vector table** (Linux: `vectors` in `arch/arm64/kernel/entry.S`), entry "IRQ from lower EL, AArch64" → `el0t_64_irq`.
@@ -65,15 +65,15 @@ On ARM64, when an IRQ arrives while `spin` is executing at EL0:
 (x86 equivalent: CPU loads the kernel stack from the TSS, pushes `SS, RSP, RFLAGS, CS, RIP`, jumps through the IDT.)
 
 ### Step 6: Kernel entry — save the rest of the registers
-The handler's first job (`kernel_entry` macro in `entry.S`) is to store `x0`–`x30`, `sp_el0`, `ELR_EL1`, `SPSR_EL1` into a **`struct pt_regs`** on that thread's **kernel stack**. Now `spin`'s entire CPU state is frozen in memory. It does not know it was stopped.
+The handler's first job (`kernel_entry` macro in `entry.S`) is to store `x0`–`x30`, `sp_el0`, `ELR_EL1`, `SPSR_EL1` into a **[`struct pt_regs`](../../../notes/GLOSSARY.md#pt_regs)** on that thread's **kernel stack**. Now `spin`'s entire CPU state is frozen in memory. It does not know it was stopped.
 
 ### Step 7: The tick — does someone else deserve the core?
-The timer handler calls the scheduler's tick (`sched_tick()`, called `scheduler_tick()` before Linux 6.10, in `kernel/sched/core.c`). The fair scheduler (**EEVDF** since Linux 6.6; **CFS** before) updates how much CPU time `spin` has consumed (its *virtual runtime*). If `spin` has used its slice (default `base_slice` 0.75 ms, scaled by CPU count — a few ms) and another thread is runnable, it sets the flag **`TIF_NEED_RESCHED`** on `spin`.
+The timer handler calls the scheduler's tick (`sched_tick()`, called `scheduler_tick()` before Linux 6.10, in `kernel/sched/core.c`). The fair scheduler (**[EEVDF](../../../notes/GLOSSARY.md#eevdf)** since Linux 6.6; **CFS** before) updates how much CPU time `spin` has consumed (its *virtual runtime*). If `spin` has used its slice (default `base_slice` 0.75 ms, scaled by CPU count — a few ms) and another thread is runnable, it sets the flag **`TIF_NEED_RESCHED`** on `spin`.
 
 ### Step 8: Context switch
 On the way back to user mode the kernel checks that flag (`exit_to_user_mode` path). Set → it calls `schedule()` → `__schedule()` → `context_switch()`:
-1. Switch address space (page-table base register `TTBR0_EL1`) if the next thread is in another process.
-2. `__switch_to()` (`arch/arm64/kernel/process.c`) → `cpu_switch_to` (`entry.S`): store `spin`'s callee-saved registers + kernel stack pointer into its **`task_struct`**, load the next thread's.
+1. Switch address space (page-table base register [`TTBR0_EL1`](../../../notes/GLOSSARY.md#ttbr0_el1)) if the next thread is in another process.
+2. `__switch_to()` (`arch/arm64/kernel/process.c`) → `cpu_switch_to` (`entry.S`): store `spin`'s callee-saved registers + kernel stack pointer into its **[`task_struct`](../../../notes/GLOSSARY.md#task_struct)**, load the next thread's.
 3. Return from exception with `eret`: restores `PC` from `ELR_EL1` and `PSTATE` from `SPSR_EL1` — of the **other** thread. It resumes mid-instruction-stream exactly where it was paused.
 
 Later, `spin` gets picked again, its registers are reloaded, and it continues the loop as if nothing happened.
@@ -81,7 +81,7 @@ Later, `spin` gets picked again, its registers are reloaded, and it continues th
 ### Step 9: Consequences
 - A single-threaded spin shows **~100% CPU** (100% of one core), never 800% on an 8-core box.
 - With N cores, you need **N** spinners to make the machine feel slow — and even then everything still runs, just slower, because the timer keeps slicing.
-- Each forced switch is an **involuntary (non-voluntary) context switch**. A thread that blocks (e.g. `read()` waiting for the network) makes a **voluntary** one.
+- Each forced switch is an **involuntary (non-voluntary) [context switch](../../../notes/GLOSSARY.md#context-switch)**. A thread that blocks (e.g. `read()` waiting for the network) makes a **voluntary** one.
 
 ---
 
@@ -200,7 +200,7 @@ taskset -c 0 ./spin & taskset -c 0 ./spin &    # pin two spinners to ONE core �
 - **High `nonvoluntary_ctxt_switches`** → threads are being preempted: CPU contention, too many busy threads, or a container hitting its CPU quota (cgroup CPU throttling — a later lesson).
 - **Busy-waiting** (spinning while waiting for something) wastes a whole core; real code blocks (`epoll`, futex, `sleep`) so it makes voluntary switches and frees the CPU.
 - **Context switches cost** ~1–several µs directly plus cache/TLB pollution — why thread-per-request servers with thousands of threads degrade, and why event loops exist.
-- **Interview question:** *Voluntary vs involuntary context switch?* Voluntary = thread blocked/yielded itself. Involuntary = timer tick + scheduler preempted it.
+- **Interview question:** *Voluntary vs [involuntary context switch](../../../notes/GLOSSARY.md#involuntary-context-switch)?* Voluntary = thread blocked/yielded itself. Involuntary = timer tick + scheduler preempted it.
 - **Interview question:** *How can the OS stop an infinite loop if the loop never calls the OS?* Timer interrupt → hardware forces entry into the kernel → scheduler → context switch. User mode can't mask interrupts.
 
 ---
