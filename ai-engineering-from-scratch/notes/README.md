@@ -4,10 +4,14 @@ My personal learning notes for this course. Teaching style: see `../../teacher-p
 
 ## Layout
 - `CHECKLIST.md` — what's covered, in progress, and deliberately deferred (with triggers).
-- `phase-XX-name/NN-lesson-name.md` — one note file per lesson: the idea in my own words, mental models, mistakes I made, homework + my answers.
+- `../phases/<phase>/notes/NN-<topic>.md` — one note file per topic, kept inside its phase.
+- `GLOSSARY.md` — every new term, one line each.
 - `review.md` — running list of shaky concepts + review questions for tomorrow.
 
 ## Session protocol
 1. **Start:** read `CHECKLIST.md`. Scan the Deferred table: does today's lesson match a trigger? If yes, teach that first, then mark it covered.
 2. **During:** one concept → check question → wait for my answer.
 3. **End:** write/update the lesson note, tick the checklist, add anything shaky to `review.md`.
+
+## Index
+- 00/01 [Dev environment](../phases/00-setup-and-tooling/notes/01-dev-environment.md) (in progress)
