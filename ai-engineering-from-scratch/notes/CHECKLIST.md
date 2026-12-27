@@ -5,8 +5,8 @@ Legend: `[ ]` not started · `[~]` in progress · `[x]` covered (understood + ho
 Paths are relative to `phases/`. Updated at the end of every session.
 
 ## Step 1 — Python & tooling (phase 00)
-- [ ] 00/13 python-for-ai-engineering
-- [~] 00/01 dev-environment
+- [~] 00/13 python-for-ai-engineering
+- [x] 00/01 dev-environment (homework skipped by choice, 2026-12-27)
 - [ ] 00/06 python-environments
 - [ ] 00/05 jupyter-notebooks
 - [ ] 00/04 apis-and-keys

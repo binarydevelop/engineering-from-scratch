@@ -1,6 +1,6 @@
 # 00/01 Dev environment
 
-Lesson: [docs/en.md](../01-dev-environment/docs/en.md) · Status: in progress · Terms: [GLOSSARY](../../../notes/GLOSSARY.md)
+Lesson: [docs/en.md](../01-dev-environment/docs/en.md) · Status: covered · Terms: [GLOSSARY](../../../notes/GLOSSARY.md)
 
 ## Problem
 
@@ -95,7 +95,7 @@ Run from the course folder.
 - Activate again in every new terminal window.
 - If the project folder moves, recreate the venv.
 
-## Homework
+## Homework (skipped for now, kept for practice)
 
 1. **Warm-up:** in my own words, what does `source .venv/bin/activate` change, and what does it not change?
 2. **Application:** make a second project with numpy 1.26.4 and show that this course still has its own version.
