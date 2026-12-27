@@ -1,6 +1,6 @@
 # 00/02 Git and collaboration
 
-Lesson: [docs/en.md](../02-git-and-collaboration/docs/en.md) · Status: in progress · Terms: [GLOSSARY](../../../notes/GLOSSARY.md)
+Lesson: [docs/en.md](../02-git-and-collaboration/docs/en.md) · Status: covered · Terms: [GLOSSARY](../../../notes/GLOSSARY.md)
 
 ## Problem
 
@@ -39,6 +39,24 @@ List them in `.gitignore`. It only affects files git is not tracking yet.
 **If a key gets pushed:** deleting the file is not enough, because old commits still contain it.
 Rotate the key first: cancel the old one and create a new one. (I got this right.)
 
+## Branches
+
+A branch is a separate line of commits, used to try something without touching `main`.
+It is only a name pointing at a commit, not a full copy of the project.
+
+```
+main:         A              lr = 0.1
+               \
+experiment:     B            lr = 0.5
+```
+
+- `git checkout main` changes which branch I am looking at. It combines nothing.
+- `git merge experiment` brings the commits from `experiment` into the branch I am on.
+- If the experiment fails, I switch back to `main`. There is nothing to undo, because `main` never changed.
+
+**What I got wrong, then fixed:** I said `main` shows `0.1` "because it was merged". Nothing had been merged.
+It shows `0.1` because `main` never received the change. After the merge it shows `0.5`.
+
 ## Commands
 
 | Command | What it does |
@@ -47,7 +65,16 @@ Rotate the key first: cancel the old one and create a new one. (I got this right
 | `git add file.py` | Stage the file as it is now |
 | `git commit -m "message"` | Save what is staged |
 | `git push` | Send commits to GitHub |
+| `git checkout -b experiment` | Create a branch and switch to it |
+| `git checkout main` | Switch to `main` |
+| `git merge experiment` | Bring `experiment` into the current branch |
 | `git log --oneline` | List commits, newest first |
+
+## Homework (optional)
+
+1. **Warm-up:** in one sentence each, what do `add`, `commit`, `push`, `checkout` and `merge` do?
+2. **Application:** in a practice folder, make a branch, change a file, commit, switch back, then merge. Check the file with `cat` at each step.
+3. **Stretch:** both `main` and `experiment` change the same line to different values. What do you think happens on merge? Try it.
 
 ## Questions I still have
 

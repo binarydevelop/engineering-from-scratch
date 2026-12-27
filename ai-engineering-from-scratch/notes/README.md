@@ -17,4 +17,4 @@ My personal learning notes for this course. Teaching style: see `../../teacher-p
 - 00/01 [Dev environment](../phases/00-setup-and-tooling/notes/01-dev-environment.md)
 - 00/01 [Virtual environments](../phases/00-setup-and-tooling/notes/01-virtual-environments.md)
 - 00/01 [Package managers](../phases/00-setup-and-tooling/notes/01-package-managers.md)
-- 00/02 [Git and collaboration](../phases/00-setup-and-tooling/notes/02-git-and-collaboration.md) (in progress)
+- 00/02 [Git and collaboration](../phases/00-setup-and-tooling/notes/02-git-and-collaboration.md)

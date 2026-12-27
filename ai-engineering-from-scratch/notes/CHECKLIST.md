@@ -8,8 +8,8 @@ Paths are relative to `phases/`. Updated at the end of every session.
 Order: by lesson number (my choice, 2026-12-27).
 
 - [x] 00/01 dev-environment (homework skipped by choice, 2026-12-27)
-- [~] 00/02 git-and-collaboration
-- [ ] 00/03 gpu-setup-and-cloud
+- [x] 00/02 git-and-collaboration (homework optional, not done)
+- [~] 00/03 gpu-setup-and-cloud
 - [ ] 00/04 apis-and-keys
 - [ ] 00/05 jupyter-notebooks
 - [ ] 00/06 python-environments
