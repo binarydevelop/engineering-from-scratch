@@ -5,13 +5,21 @@ Legend: `[ ]` not started · `[~]` in progress · `[x]` covered (understood + ho
 Paths are relative to `phases/`. Updated at the end of every session.
 
 ## Step 1 — Python & tooling (phase 00)
-- [~] 00/13 python-for-ai-engineering
+Order: by lesson number (my choice, 2026-12-27).
+
 - [x] 00/01 dev-environment (homework skipped by choice, 2026-12-27)
-- [ ] 00/06 python-environments
-- [ ] 00/05 jupyter-notebooks
+- [~] 00/02 git-and-collaboration
+- [ ] 00/03 gpu-setup-and-cloud
 - [ ] 00/04 apis-and-keys
-- [ ] 00/02 git-and-collaboration
+- [ ] 00/05 jupyter-notebooks
+- [ ] 00/06 python-environments
+- [ ] 00/07 docker-for-ai
+- [ ] 00/08 editor-setup
+- [ ] 00/09 data-management
 - [ ] 00/10 terminal-and-shell
+- [ ] 00/11 linux-for-ai
+- [ ] 00/12 debugging-and-profiling
+- [ ] 00/13 python-for-ai-engineering
 
 ## Step 2 — Math for ML (phase 01, core)
 - [ ] 01/01 linear-algebra-intuition
@@ -52,12 +60,6 @@ Format: lesson — **introduce when** (trigger). At the start of each session, s
 
 | Lesson | Introduce when | Status |
 |---|---|---|
-| 00/03 gpu-setup-and-cloud | first model that is too slow on CPU (phase 03 end / phase 07) | open |
-| 00/07 docker-for-ai | first time we deploy or package an app (phase 17) | open |
-| 00/08 editor-setup | whenever the editor becomes friction | open |
-| 00/09 data-management | first real dataset (phase 02) | open |
-| 00/11 linux-for-ai | first remote/cloud box | open |
-| 00/12 debugging-and-profiling | first confusing bug or slow training loop | open |
 | 01/09 information-theory | loss functions: cross-entropy (03/05, 02/03) | open |
 | 01/10 dimensionality-reduction | 02/07 unsupervised-learning, embeddings viz | open |
 | 01/11 singular-value-decomposition | PCA / embeddings / LoRA | open |
